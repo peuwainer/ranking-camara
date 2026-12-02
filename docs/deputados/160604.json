@@ -4,8 +4,8 @@
   "partido": "PT",
   "uf": "SC",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160604.jpg",
-  "score": 36.76,
-  "rank": 35,
+  "score": 37.3,
+  "rank": 30,
   "proposicoes": [
     {
       "id": 2650862,
@@ -123,6 +123,15 @@
       "ementa": "Emenda de Plenário.",
       "data": "2026-11-23T17:55",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2658906"
+    },
+    {
+      "id": 2660864,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Dispõe sobre o incentivo à valorização econômica dos saberes e dos produtos dos povos e das comunidades tradicionais.",
+      "data": "2026-12-01T13:51",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660864"
     }
   ],
   "discursos": [

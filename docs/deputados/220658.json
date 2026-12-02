@@ -4,8 +4,8 @@
   "partido": "PSD",
   "uf": "CE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220658.jpg",
-  "score": 32.24,
-  "rank": 75,
+  "score": 33.71,
+  "rank": 60,
   "proposicoes": [
     {
       "id": 2650762,
@@ -33,6 +33,24 @@
       "ementa": "Parecer do Relator, Dep. Luiz Gastão (PSD-CE), pela aprovação do PL 4338/23, e do Substitutivo da Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural, com substitutivo.",
       "data": "2026-11-13T14:10",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653826"
+    },
+    {
+      "id": 2660886,
+      "tipo": "SBT",
+      "numero": 2,
+      "ano": 0,
+      "ementa": "Parecer da Relatora, Dep. Coronel Fernanda (PL-MT), pela aprovação do PL 4338/23 e da Emenda 1/23 da CAPADR, com substitutivo.",
+      "data": "2026-12-01T15:05",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660886"
+    },
+    {
+      "id": 2660913,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Complementa dispositivos da Lei nº 9.433, de 8 de janeiro de 1997, no que se refere a planos estaduais de recursos, destinação do resultado da cobrança pelo uso de recursos hídricos e competências das Agências de Água.",
+      "data": "2026-12-01T15:58",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660913"
     }
   ],
   "discursos": [

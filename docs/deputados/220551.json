@@ -4,8 +4,8 @@
   "partido": "REPUBLICANOS",
   "uf": "RS",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220551.jpg",
-  "score": 29.3,
-  "rank": 130,
+  "score": 30.79,
+  "rank": 99,
   "proposicoes": [
     {
       "id": 2658930,
@@ -24,6 +24,24 @@
       "ementa": "Altera o art. 1º do Projeto de Lei Complementar nº 299, de 2026, na parte que introduz os arts. 5º, 6º-C, 6º-D, 6º-E e 6º-F à Lei Complementar nº 200, de 30 de agosto de 2023, para tornar obrigatória a adoção das medidas de contenção fiscal e de restrição à compensação tributária no caso de descumprimento do limite inferior da meta fiscal, e conferir caráter autorizativo à contenção no intervalo de tolerância.",
       "data": "2026-11-23T18:30",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2658931"
+    },
+    {
+      "id": 2660866,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, Lei de Diretrizes e Bases da Educação Nacional, para instituir protocolo de acolhimento, mapeamento e acompanhamento individualizado de estudantes neurodivergentes, com deficiência, transtornos do neurodesenvolvimento, altas habilidades ou outras necessidades educacionais específicas, antes do início do ano letivo.",
+      "data": "2026-12-01T13:57",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660866"
+    },
+    {
+      "id": 2660961,
+      "tipo": "SBT",
+      "numero": 2,
+      "ano": 0,
+      "ementa": "Institui a Lei Trajeto Seguro, que estabelece mecanismos obrigatórios de segurança preventiva em aplicativos de transporte individual de passageiros e cria protocolos tecnológicos de proteção a usuárias, especialmente mulheres, durante corridas intermediadas por plataformas digitais.",
+      "data": "2026-12-01T18:01",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660961"
     }
   ],
   "discursos": [],

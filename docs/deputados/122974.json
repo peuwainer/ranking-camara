@@ -4,9 +4,19 @@
   "partido": "UNIÃO",
   "uf": "MA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/122974.jpg",
-  "score": 22.42,
-  "rank": 376,
-  "proposicoes": [],
+  "score": 23.18,
+  "rank": 341,
+  "proposicoes": [
+    {
+      "id": 2660958,
+      "tipo": "PL",
+      "numero": 6045,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.146, de 6 de julho de 2015 (Lei Brasileira de Inclusão da Pessoa com Deficiência) para estabelecer aos provedores de redes sociais e de mensageria instantânea que operem no País a obrigatoriedade de disponibilização de recurso acessível de audiodescrição em conteúdos visuais.",
+      "data": "2026-12-01T17:47",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660958"
+    }
+  ],
   "discursos": [
     {
       "data": "2026-11-23T20:32",

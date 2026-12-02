@@ -4,8 +4,8 @@
   "partido": "PDT",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220604.jpg",
-  "score": 26.11,
-  "rank": 217,
+  "score": 27.31,
+  "rank": 170,
   "proposicoes": [
     {
       "id": 2649801,
@@ -177,6 +177,24 @@
       "ementa": "Institui a Lei Dívida Transparente e Recomeço Financeiro e altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para assegurar a transparência na composição e na cessão de créditos, estabelecer a oferta obrigatória de renegociação de dívidas inadimplidas, vedar a cobrança e a comercialização de créditos prescritos, determinar a exclusão automática de registros restritivos e impedir a perpetuação artificial do endividamento do consumidor.",
       "data": "2026-11-25T16:53",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660008"
+    },
+    {
+      "id": 2660954,
+      "tipo": "PL",
+      "numero": 6043,
+      "ano": 2026,
+      "ementa": "Institui a Lei Infância sem Dívida, estabelece mecanismos de proteção patrimonial e financeira de crianças e adolescentes contra a utilização fraudulenta ou abusiva de seus dados pessoais em operações de crédito e contratações financeiras, dispõe sobre a prevenção de fraudes, a suspensão de cobranças indevidas, a regularização cadastral e a responsabilização dos fornecedores, e dá outras providências.",
+      "data": "2026-12-01T17:39",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660954"
+    },
+    {
+      "id": 2660956,
+      "tipo": "PL",
+      "numero": 6044,
+      "ano": 2026,
+      "ementa": "Institui a Lei Acompanhante Livre, assegura a autonomia do paciente e o caráter não compulsório do acompanhamento durante a internação hospitalar ou a permanência em observação, veda o condicionamento da assistência à presença de acompanhante e a transferência indevida de responsabilidades assistenciais a familiares ou cuidadores, e estabelece medidas de proteção, continuidade do cuidado e responsabilização dos estabelecimentos de saúde.",
+      "data": "2026-12-01T17:39",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660956"
     }
   ],
   "discursos": [],

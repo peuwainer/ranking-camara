@@ -4,9 +4,19 @@
   "partido": "PL",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/141555.jpg",
-  "score": 21.87,
-  "rank": 395,
-  "proposicoes": [],
+  "score": 22.63,
+  "rank": 370,
+  "proposicoes": [
+    {
+      "id": 2660727,
+      "tipo": "EMC",
+      "numero": 1,
+      "ano": 2026,
+      "ementa": "COMISSÃO DE DEFESA DO CONSUMIDOR\n\nPROJETO DE LEI Nº 3.674, de 2026\n\nDispõe sobre a suspensão cautelar de descontos em folha de pagamento relativos a empréstimos consignados, cartões de crédito consignados, cartões de benefício consignados, Reserva de Consignável (RMC) e Reserva de Cartão Consignado (RCC), quando houver indícios de irregularidades nas financeiras ou nas operações contratadas, e dá outras providências.\n\nEMENDA SUBSTITUTIVA",
+      "data": "2026-11-30T15:40",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660727"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {

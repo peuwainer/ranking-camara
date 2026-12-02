@@ -4,8 +4,8 @@
   "partido": "MISSÃO",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204536.jpg",
-  "score": 30.26,
-  "rank": 107,
+  "score": 31.66,
+  "rank": 86,
   "proposicoes": [
     {
       "id": 2654327,
@@ -69,6 +69,24 @@
       "ementa": "Altera a Lei n.º 9.709, de 18 de novembro de 1998, para condicionar o aumento de salário e demais benefícios de deputados federais e senadores a realização de plebiscito.",
       "data": "2026-11-27T11:58",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660437"
+    },
+    {
+      "id": 2660858,
+      "tipo": "PL",
+      "numero": 6028,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para reduzir a penalidade pelo não pagamento de pedágio no sistema de livre passagem (Free Flow), afastar a atribuição de pontos à habilitação e estabelecer requisitos de sinalização e notificação dos usuários.",
+      "data": "2026-12-01T12:14",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660858"
+    },
+    {
+      "id": 2660930,
+      "tipo": "PL",
+      "numero": 6036,
+      "ano": 2026,
+      "ementa": "Revoga a Lei nº 3.373, de 12 de março de 1958, que dispõe sobre o Plano de Assistência ao Funcionário e sua Família.",
+      "data": "2026-12-01T16:23",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660930"
     }
   ],
   "discursos": [

@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204504.jpg",
-  "score": 23.92,
-  "rank": 302,
+  "score": 26.01,
+  "rank": 221,
   "proposicoes": [
     {
       "id": 2651100,
@@ -105,6 +105,33 @@
       "ementa": "Altera a Lei nº 4.117, de 27 de agosto de 1962, para assegurar a programação em Libras em canais de teledifusão para pessoas surdas.",
       "data": "2026-11-26T14:49",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660233"
+    },
+    {
+      "id": 2660724,
+      "tipo": "PL",
+      "numero": 6021,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 10.703, de 18 de julho de 2003, para tornar obrigatória a verificação biométrica por reconhecimento facial na identificação dos titulares de linhas de telefonia móvel pré-paga.",
+      "data": "2026-11-30T15:08",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660724"
+    },
+    {
+      "id": 2660725,
+      "tipo": "PL",
+      "numero": 6022,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 12.007, de 29 de julho de 2009, para assegurar aos consumidores de serviços públicos ou privados, inclusive de abastecimento de água, esgotamento sanitário, distribuição de energia elétrica e serviços de valor adicionado, o acesso eletrônico a comprovantes individualizados de quitação de faturas.",
+      "data": "2026-11-30T15:08",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660725"
+    },
+    {
+      "id": 2660952,
+      "tipo": "SBT",
+      "numero": 3,
+      "ano": 0,
+      "ementa": "Altera a Lei n° 15.117, de 2 de abril de 2025, para dispor sobre a veiculação de campanhas de saúde pública pelas emissoras de radiodifusão públicas em caso de epidemia.",
+      "data": "2026-12-01T17:42",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660952"
     }
   ],
   "discursos": [],

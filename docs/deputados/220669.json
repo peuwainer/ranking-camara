@@ -4,9 +4,19 @@
   "partido": "PP",
   "uf": "PE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220669.jpg",
-  "score": 20.92,
-  "rank": 427,
-  "proposicoes": [],
+  "score": 21.68,
+  "rank": 410,
+  "proposicoes": [
+    {
+      "id": 2660953,
+      "tipo": "PL",
+      "numero": 6042,
+      "ano": 2026,
+      "ementa": "Disciplina a investigação e a persecução penal dos crimes praticados por organizações criminosas de atuação interestadual.",
+      "data": "2026-12-01T17:32",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660953"
+    }
+  ],
   "discursos": [
     {
       "data": "2026-11-17T17:32",

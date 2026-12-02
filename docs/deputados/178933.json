@@ -4,9 +4,19 @@
   "partido": "MDB",
   "uf": "PR",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178933.jpg",
-  "score": 20.67,
-  "rank": 437,
-  "proposicoes": [],
+  "score": 21.43,
+  "rank": 415,
+  "proposicoes": [
+    {
+      "id": 2660929,
+      "tipo": "PL",
+      "numero": 6035,
+      "ano": 2026,
+      "ementa": "Acrescenta dispositivos na Lei nº 14.601, de 19 de junho de 2023, para autorizar os municípios desenvolverem ações de inclusão socioeconômica destinadas às famílias inscritas no Cadastro Único para Programas Sociais do Governo Federal (CadÚnico) e alterar a regra de transição aplicável às famílias beneficiárias do Programa Bolsa Família que ultrapassarem o limite de elegibilidade.",
+      "data": "2026-12-01T16:17",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660929"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {

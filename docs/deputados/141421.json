@@ -4,8 +4,8 @@
   "partido": "PP",
   "uf": "PE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/141421.jpg",
-  "score": 22.0,
-  "rank": 393,
+  "score": 22.74,
+  "rank": 367,
   "proposicoes": [
     {
       "id": 2655355,
@@ -15,6 +15,15 @@
       "ementa": "Proíbe a venda a pessoas naturais de arsênio e de venenos de qualquer espécie sem identificação e comprovação da necessidade de uso.",
       "data": "2026-11-18T14:32",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655355"
+    },
+    {
+      "id": 2660953,
+      "tipo": "PL",
+      "numero": 6042,
+      "ano": 2026,
+      "ementa": "Disciplina a investigação e a persecução penal dos crimes praticados por organizações criminosas de atuação interestadual.",
+      "data": "2026-12-01T17:32",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660953"
     }
   ],
   "discursos": [],

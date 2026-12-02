@@ -4,8 +4,8 @@
   "partido": "MDB",
   "uf": "GO",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160598.jpg",
-  "score": 30.16,
-  "rank": 108,
+  "score": 30.82,
+  "rank": 98,
   "proposicoes": [
     {
       "id": 2650113,
@@ -60,6 +60,15 @@
       "ementa": "Dispõe sobre diretrizes nacionais para a atuação dos Conselhos Tutelares nos casos de violência sexual contra crianças e adolescentes associada à fome ou extrema vulnerabilidade social.",
       "data": "2026-11-24T16:45",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659289"
+    },
+    {
+      "id": 2660966,
+      "tipo": "SBT",
+      "numero": 2,
+      "ano": 0,
+      "ementa": "Altera a lei orgânica do Sistema Único de Saúde - SUS, lei 8.080, de 19 de setembro de 1990, para obrigar todos os postos de saúde do país a possuírem soro contra a picada de animais peçonhentos, bem como cria a necessidade de treinamento dos profissionais de saúde para o tratamento desses casos.",
+      "data": "2026-12-01T19:06",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660966"
     }
   ],
   "discursos": [],
