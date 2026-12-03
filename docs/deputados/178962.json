@@ -4,7 +4,7 @@
   "partido": "REPUBLICANOS",
   "uf": "RS",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178962.jpg",
-  "score": 4.36,
+  "score": 4.51,
   "rank": 508,
   "proposicoes": [
     {
@@ -17,7 +17,15 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660762"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-02T17:04",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. CARLOS GOMES (Bloco/REPUBLICANOS - RS. Pela ordem. Sem revisão do orador.) - Eu vou usar menos tempo, Sr. Presidente. Obrigado pela oportunidade. Agradeço ao orador que estava me esperando na tr",
+      "transcricao": "O SR. CARLOS GOMES (Bloco/REPUBLICANOS - RS. Pela ordem. Sem revisão do orador.) - Eu vou usar menos tempo, Sr. Presidente. Obrigado pela oportunidade. Agradeço ao orador que estava me esperando na tribuna. Só quero registrar a presença do nosso Secretário de Esporte de Porto Alegre, o Sr. Lucas Elefante, que está visitando Brasília e esta Casa, em busca de recursos para investir em uma área tão nobre, que é o esporte. Segundo a Organização Mundial da Saúde, a cada 1 dólar investido em esporte significa menos 3 dólares investidos em doenças. Era só esse registro, Sr. Presidente. Obrigado pela atenção e peço carinho."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B",

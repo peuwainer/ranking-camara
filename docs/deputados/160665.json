@@ -4,8 +4,8 @@
   "partido": "REPUBLICANOS",
   "uf": "PE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160665.jpg",
-  "score": 25.75,
-  "rank": 231,
+  "score": 26.64,
+  "rank": 180,
   "proposicoes": [
     {
       "id": 2651954,
@@ -24,6 +24,24 @@
       "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano calendário de 2027, em Regime de Implementação Gradual.",
       "data": "2026-11-10T00:00",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652217"
+    },
+    {
+      "id": 2661298,
+      "tipo": "PL",
+      "numero": 6063,
+      "ano": 2026,
+      "ementa": "Altera o art. 40 da Lei nº 9.096, de 19 de setembro de 1995, para determinar a consignação da previsão orçamentária do Fundo Partidário no Anexo do Poder Executivo.",
+      "data": "2026-12-02T16:14",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661298"
+    },
+    {
+      "id": 2661520,
+      "tipo": "EMP",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 9.503, de 1997, Código de Trânsito Brasileiro, para dispor sobre os critérios para a circulação em vias públicas de tratores destinados a puxar ou arrastar maquinaria agrícola ou a executar trabalhos agrícolas.",
+      "data": "2026-12-02T17:53",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661520"
     }
   ],
   "discursos": [

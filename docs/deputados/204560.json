@@ -4,8 +4,8 @@
   "partido": "PSDB",
   "uf": "BA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204560.jpg",
-  "score": 17.55,
-  "rank": 472,
+  "score": 19.81,
+  "rank": 448,
   "proposicoes": [
     {
       "id": 2658878,
@@ -15,6 +15,33 @@
       "ementa": "Emenda de Plenário.",
       "data": "2026-11-23T16:44",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2658878"
+    },
+    {
+      "id": 2661512,
+      "tipo": "EMP",
+      "numero": 8,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
+      "data": "2026-12-02T17:51",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661512"
+    },
+    {
+      "id": 2661516,
+      "tipo": "EMP",
+      "numero": 9,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
+      "data": "2026-12-02T17:51",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661516"
+    },
+    {
+      "id": 2661517,
+      "tipo": "EMP",
+      "numero": 10,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
+      "data": "2026-12-02T17:51",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661517"
     }
   ],
   "discursos": [
@@ -32,6 +59,12 @@
       "sigla": "MERCOSUL",
       "cargo": "Suplente",
       "desde": "2023-08-23T00:00"
+    },
+    {
+      "nome": "Comissão Externa destinada a acompanhar e documentar os fatos relativos à tributação e aos impactos ambientais das operações de infraestrutura digital, compreendendo Data Centers e colocation, e dos serviços de computação em nuvem, reunindo subsídios para a adequação das Leis Complementares n.º 116/2003 e n.º 214/2025",
+      "sigla": "CEXDATAS",
+      "cargo": "Titular",
+      "desde": "2026-12-02T00:00"
     }
   ],
   "url_votacoes": "https://www.camara.leg.br/deputados/204560/votacoes-nominais-plenario/2026"

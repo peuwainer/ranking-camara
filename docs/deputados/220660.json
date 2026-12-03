@@ -4,8 +4,8 @@
   "partido": "MDB",
   "uf": "CE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220660.jpg",
-  "score": 18.43,
-  "rank": 461,
+  "score": 18.88,
+  "rank": 457,
   "proposicoes": [
     {
       "id": 2650684,
@@ -15,6 +15,15 @@
       "ementa": "Altera a Lei Complementar nº 64, de 18 de maio de 1990, para incluir entre as causas de inelegibilidade a condenação por crime praticado mediante violência contra a mulher.",
       "data": "2026-11-04T14:18",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2650684"
+    },
+    {
+      "id": 2661338,
+      "tipo": "PL",
+      "numero": 6065,
+      "ano": 2026,
+      "ementa": "Proíbe a utilização da azodicarbonamida na produção de alimentos destinados ao consumo humano e estabelece medidas de controle, fiscalização e retirada de produtos do mercado.",
+      "data": "2026-12-02T16:27",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661338"
     }
   ],
   "discursos": [],

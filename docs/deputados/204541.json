@@ -4,9 +4,19 @@
   "partido": "PV",
   "uf": "CE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204541.jpg",
-  "score": 25.11,
-  "rank": 254,
-  "proposicoes": [],
+  "score": 25.72,
+  "rank": 225,
+  "proposicoes": [
+    {
+      "id": 2661385,
+      "tipo": "PL",
+      "numero": 6067,
+      "ano": 2026,
+      "ementa": "Institui a Política Nacional de Intercâmbio Educacional Internacional (PNIEI), cria o Marco Regulatório do Intercâmbio Educacional e dá outras providências.",
+      "data": "2026-12-02T17:16",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661385"
+    }
+  ],
   "discursos": [
     {
       "data": "2026-11-26T11:32",

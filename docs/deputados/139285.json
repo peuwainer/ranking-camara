@@ -4,8 +4,8 @@
   "partido": "PSB",
   "uf": "BA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/139285.jpg",
-  "score": 29.2,
-  "rank": 131,
+  "score": 30.55,
+  "rank": 97,
   "proposicoes": [
     {
       "id": 2653814,
@@ -15,9 +15,34 @@
       "ementa": "Institui o Símbolo da Criminologia Brasileira e estabelece disposições relativas à sua representação.",
       "data": "2026-11-13T09:55",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653814"
+    },
+    {
+      "id": 2661427,
+      "tipo": "PRC",
+      "numero": 57,
+      "ano": 2026,
+      "ementa": "Altera o Código de Ética e Decoro Parlamentar da Câmara dos Deputados e o Regulamento do Conselho de Ética e Decoro Parlamentar da Câmara dos Deputados para prever o conceito de violência política de gênero e raça e outras disposições correlatas.",
+      "data": "2026-12-02T17:20",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661427"
+    },
+    {
+      "id": 2661606,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Institui o Passe Enem, benefício tarifário destinado a assegurar gratuidade no transporte público coletivo aos participantes do Exame Nacional do Ensino Médio nos dias de aplicação das provas, e dispõe sobre seu custeio pela União.",
+      "data": "2026-12-02T18:36",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661606"
     }
   ],
   "discursos": [
+    {
+      "data": "2026-12-02T18:32",
+      "fase": "Ordem do Dia",
+      "tipo": "PARECER",
+      "resumo": "A SRA. LÍDICE DA MATA (PSB - BA. Para proferir parecer. Sem revisão da oradora.) - Sr. Presidente, Sras. e Srs. Deputados, esse projeto institui o Passe Enem, benefício tarifário destinado a assegurar",
+      "transcricao": "A SRA. LÍDICE DA MATA (PSB - BA. Para proferir parecer. Sem revisão da oradora.) - Sr. Presidente, Sras. e Srs. Deputados, esse projeto institui o Passe Enem, benefício tarifário destinado a assegurar gratuidade do transporte público coletivo aos participantes, apenas aos participantes do Exame Nacional do Ensino Médio, nos dias de aplicação das provas, e dispõe sobre seu custeio pela União. É um projeto cujo mérito está claro, é beneficiar e dar oportunidade a todos aqueles que buscam a oportunidade de participar do Enem. Observa-se que não existe qualquer objeção quanto aos pressupostos de constitucionalidade do projeto de lei, atende aos preceitos constitucionais formais concernente à competência legislativa da União e às atribuições do Congresso Nacional e à legitimação da iniciativa parlamentar. Como disse, sobre o mérito, ele cria o Passe Livre Enem, que garante o uso gratuito do transporte coletivo urbano aos participantes do Enem, nos dias de prova, e ele também apresenta os seus cálculos sobre a compatibilidade e adequação financeira e orçamentária. E nós compreendemos que, justamente neste processo, foi necessário modificar a redação atual do projeto para garantir que ele possa superar o impacto de até um milésimo por cento da receita corrente líquida realizada no exercício de 2025 com a despesa obrigatória de caráter continuado. Portanto, para isso, nós elaboramos um substitutivo ao projeto de lei que garante que o orçamento do ano anterior já possa incluir os gastos com o Passe Enem. Também a União custeará o Passe Enem por meio de dotação específica consignada na Lei Orçamentária Anual. Também, no seu § 3º, o regulamento fixará o valor máximo de custeio por participação e os critérios de prioridade entre os beneficiários a serem observados, caso a demanda supere o limite de que trata o § 1º, justamente as despesas decorrentes dessa lei, incluindo os custos de que trata o art. 6º. E os de administração e controle não excederão, em cada exercício financeiro, a 1 milésimo por cento da receita corrente líquida da União realizada no exercício anterior. A concessão do benefício, portanto, fica condicionada à existência de dotação orçamentária e à disponibilidade financeira. Além disso, no art. 9º, o projeto de lei orçamentária anual deverá consignar dotações específicas para este custeio. Por último, Sr. Presidente, também acrescenta no art. 12: \"Esta lei entra em vigor após decorridos 180 dias de sua publicação oficial e produzirá efeitos financeiros a partir da primeira edição do Enem para a qual tenham sido consignados os recursos orçamentários necessários à sua execução\". Dessa maneira, nós conseguimos superar a dificuldade da redação do projeto original e garantimos que ele possa estar de acordo com a Lei de Responsabilidade Fiscal e com as suas definições. Por isso, peço o apoio dos Deputados e Deputadas desta Casa para garantir o que muitos Estados já estão garantindo, como é o caso da Bahia, que é o transporte gratuito para os estudantes que pretendem concorrer ao Enem nas datas em que esse concurso for realizado. Muito obrigada."
+    },
     {
       "data": "2026-11-24T17:48",
       "fase": "Ordem do Dia",

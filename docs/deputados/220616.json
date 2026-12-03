@@ -4,8 +4,8 @@
   "partido": "PSDB",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220616.jpg",
-  "score": 23.3,
-  "rank": 337,
+  "score": 23.9,
+  "rank": 308,
   "proposicoes": [],
   "discursos": [
     {
@@ -34,6 +34,18 @@
       "sigla": "CESPO",
       "cargo": "Titular",
       "desde": "2026-10-14T00:00"
+    },
+    {
+      "nome": "Comissão Externa destinada a acompanhar e documentar os fatos relativos à tributação e aos impactos ambientais das operações de infraestrutura digital, compreendendo Data Centers e colocation, e dos serviços de computação em nuvem, reunindo subsídios para a adequação das Leis Complementares n.º 116/2003 e n.º 214/2025",
+      "sigla": "CEXDATAS",
+      "cargo": "Coordenador",
+      "desde": "2026-12-02T00:00"
+    },
+    {
+      "nome": "Comissão Externa destinada a acompanhar e documentar os fatos relativos à tributação e aos impactos ambientais das operações de infraestrutura digital, compreendendo Data Centers e colocation, e dos serviços de computação em nuvem, reunindo subsídios para a adequação das Leis Complementares n.º 116/2003 e n.º 214/2025",
+      "sigla": "CEXDATAS",
+      "cargo": "Titular",
+      "desde": "2026-12-02T00:00"
     }
   ],
   "url_votacoes": "https://www.camara.leg.br/deputados/220616/votacoes-nominais-plenario/2026"

@@ -4,8 +4,8 @@
   "partido": "PODE",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220638.jpg",
-  "score": 24.8,
-  "rank": 260,
+  "score": 25.4,
+  "rank": 236,
   "proposicoes": [],
   "discursos": [],
   "orgaos": [
@@ -50,6 +50,12 @@
       "sigla": "CVT",
       "cargo": "Suplente",
       "desde": "2026-05-06T00:00"
+    },
+    {
+      "nome": "Comissão Externa destinada a acompanhar e documentar os fatos relativos à tributação e aos impactos ambientais das operações de infraestrutura digital, compreendendo Data Centers e colocation, e dos serviços de computação em nuvem, reunindo subsídios para a adequação das Leis Complementares n.º 116/2003 e n.º 214/2025",
+      "sigla": "CEXDATAS",
+      "cargo": "Titular",
+      "desde": "2026-12-02T00:00"
     }
   ],
   "url_votacoes": "https://www.camara.leg.br/deputados/220638/votacoes-nominais-plenario/2026"

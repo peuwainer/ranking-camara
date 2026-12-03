@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220603.jpg",
-  "score": 25.72,
-  "rank": 232,
+  "score": 26.0,
+  "rank": 216,
   "proposicoes": [
     {
       "id": 2650194,
@@ -57,6 +57,12 @@
       "sigla": "CSAUDE",
       "cargo": "Suplente",
       "desde": "2026-04-23T00:00"
+    },
+    {
+      "nome": "Comissão Externa destinada a acompanhar e documentar os fatos relativos à tributação e aos impactos ambientais das operações de infraestrutura digital, compreendendo Data Centers e colocation, e dos serviços de computação em nuvem, reunindo subsídios para a adequação das Leis Complementares n.º 116/2003 e n.º 214/2025",
+      "sigla": "CEXDATAS",
+      "cargo": "Titular",
+      "desde": "2026-12-02T00:00"
     }
   ],
   "url_votacoes": "https://www.camara.leg.br/deputados/220603/votacoes-nominais-plenario/2026"

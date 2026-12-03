@@ -4,8 +4,8 @@
   "partido": "CIDADANIA",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178972.jpg",
-  "score": 24.38,
-  "rank": 283,
+  "score": 24.93,
+  "rank": 249,
   "proposicoes": [
     {
       "id": 2650686,
@@ -78,6 +78,33 @@
       "ementa": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, a Lei Complementar nº 176, de 29 de dezembro de 2020, a Lei Complementar nº 235, de 27 de agosto de 2026, a Lei Complementar nº 224, de 26 de dezembro de 2025, a Lei nº 11.540, de 12 de novembro de 2007, e a Lei nº 9.796, de 5 de maio de 1999, para conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico; e dá outras providências.",
       "data": "2026-11-23T19:08",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2658964"
+    },
+    {
+      "id": 2661430,
+      "tipo": "EMP",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
+      "data": "2026-12-02T17:29",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661430"
+    },
+    {
+      "id": 2661461,
+      "tipo": "EMP",
+      "numero": 3,
+      "ano": 0,
+      "ementa": "Submete a designação de agente econômico de relevância sistêmica em mercados digitais à aprovação do Congresso Nacional.",
+      "data": "2026-12-02T17:37",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661461"
+    },
+    {
+      "id": 2661462,
+      "tipo": "EMP",
+      "numero": 4,
+      "ano": 0,
+      "ementa": "Altera a redação do art. 47-E da Lei nº 12.529, de 30 de novembro de 2011, na forma proposta pelo Substitutivo ao Projeto de Lei nº 4.675, de 2025, para delimitar expressamente as obrigações especiais aplicáveis aos agentes econômicos de relevância sistêmica em mercados digitais.",
+      "data": "2026-12-02T17:38",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661462"
     }
   ],
   "discursos": [],

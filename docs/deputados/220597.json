@@ -4,9 +4,19 @@
   "partido": "UNIÃO",
   "uf": "RO",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220597.jpg",
-  "score": 24.8,
-  "rank": 269,
-  "proposicoes": [],
+  "score": 25.4,
+  "rank": 243,
+  "proposicoes": [
+    {
+      "id": 2661461,
+      "tipo": "EMP",
+      "numero": 3,
+      "ano": 0,
+      "ementa": "Submete a designação de agente econômico de relevância sistêmica em mercados digitais à aprovação do Congresso Nacional.",
+      "data": "2026-12-02T17:37",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661461"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {

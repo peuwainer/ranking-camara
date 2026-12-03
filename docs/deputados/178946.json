@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178946.jpg",
-  "score": 27.01,
-  "rank": 183,
+  "score": 27.6,
+  "rank": 158,
   "proposicoes": [
     {
       "id": 2650500,
@@ -27,6 +27,13 @@
     }
   ],
   "discursos": [
+    {
+      "data": "2026-12-02T19:20",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "A SRA. SORAYA SANTOS (PL - RJ. Pela ordem. Sem revisão da oradora.) - Presidente, novamente eu queria pedir a palavra. O Líder Sóstenes ligou e determinou que a orientação do PL nesse assunto seja \"si",
+      "transcricao": "A SRA. SORAYA SANTOS (PL - RJ. Pela ordem. Sem revisão da oradora.) - Presidente, novamente eu queria pedir a palavra. O Líder Sóstenes ligou e determinou que a orientação do PL nesse assunto seja \"sim\"."
+    },
     {
       "data": "2026-11-25T19:56",
       "fase": "Breves Comunicações",
@@ -148,6 +155,12 @@
       "sigla": "SUBPL657",
       "cargo": "Titular",
       "desde": "2026-07-23T00:00"
+    },
+    {
+      "nome": "Comissão de Desenvolvimento Econômico",
+      "sigla": "CDE",
+      "cargo": "Titular",
+      "desde": "2026-12-02T00:00"
     },
     {
       "nome": "Subcomissão Especial destinada a “debater e apresentar sugestões ao setor de estética e aprimorar suas relações trabalhistas”",

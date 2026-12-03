@@ -4,10 +4,18 @@
   "partido": "PODE",
   "uf": "RO",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/233594.jpg",
-  "score": 20.07,
-  "rank": 445,
+  "score": 20.37,
+  "rank": 444,
   "proposicoes": [],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-02T16:40",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. RAFAEL FERA (Bloco/PODE - RO. Pela ordem. Sem revisão do orador.) - Sr. Presidente, nesta quarta-feira, a Polícia Federal deflagrou a terceira fase da Operação Reduto lá no meu Estado de Rondôni",
+      "transcricao": "O SR. RAFAEL FERA (Bloco/PODE - RO. Pela ordem. Sem revisão do orador.) - Sr. Presidente, nesta quarta-feira, a Polícia Federal deflagrou a terceira fase da Operação Reduto lá no meu Estado de Rondônia. A Operação Reduto foi aquela que bateu à porta do Presidente da Assembleia Legislativa do Estado de Rondônia, Alex Redano, e também bateu à porta da Prefeita, Carla Redano, levando para a cadeia o braço direito dele na época, Rogério Gago, conhecido como Tigrão, e também o seu segurança, o Biscoito. Lembro que hoje a Polícia Federal agiu novamente no Estado de Rondônia  caso sobre o qual eu fiz a denúncia na época do vazamento, quando o Presidente foi à Internet, um dia antes, uma noite antes da operação, dizendo que estava preocupado com o que iria acontecer e, de repente, a Polícia Federal bateu lá na Assembleia, à porta da Prefeitura e à porta da casa dele. Lembro ainda, Sr. Presidente, que lá no Rio de Janeiro houve um vazamento de informações de uma operação contra Presidente da Assembleia Legislativa, o que o levou para a cadeia, e lá no meu Estado de Rondônia, o Alex Redano, Presidente da Assembleia Legislativa, está solto, não está preso. Então, a Polícia Federal tem que investigar mais ainda o que vem acontecendo no meu Estado de Rondônia. No mais, Sr. Presidente, muito obrigado."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Comissão de Minas e Energia",

@@ -4,8 +4,8 @@
   "partido": "PSDB",
   "uf": "RS",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204409.jpg",
-  "score": 24.7,
-  "rank": 273,
+  "score": 24.53,
+  "rank": 272,
   "proposicoes": [
     {
       "id": 2653020,
@@ -35,7 +35,15 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653023"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-02T16:28",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. DANIEL TRZECIAK (Bloco/PSDB - RS. Pela ordem. Sem revisão do orador.) - Boa tarde, Presidente. Boa tarde a todos os colegas. Nesta quarta-feira, 2 de dezembro, a gente está recebendo aqui no ple",
+      "transcricao": "O SR. DANIEL TRZECIAK (Bloco/PSDB - RS. Pela ordem. Sem revisão do orador.) - Boa tarde, Presidente. Boa tarde a todos os colegas. Nesta quarta-feira, 2 de dezembro, a gente está recebendo aqui no plenário desta Casa o jovem Matheus Xavier, Secretário Municipal de Assistência Social de Porto Alegre, nossa capital do Rio Grande do Sul. Ele está em Brasília, justamente para poder buscar apoio para uma pauta muito importante, que é a assistência social. Ele nos traz o seguinte alerta: a capital de todos os gaúchos tem mais de 5 mil pessoas em situação de rua, pessoas essas cadastradas pela Prefeitura Municipal de Porto Alegre, que estão aptas e recebem programa social Bolsa Família. Porém, não se enquadram em nenhum critério, nenhuma situação, para poderem estar usando os equipamentos sociais da Prefeitura Municipal de Porto Alegre. Hoje, o que a gente quer é que as pessoas em situação de rua, para receber o Bolsa Família, tenham que usar os equipamentos sociais, tenham que estar lá, junto à Prefeitura, e não nas calçadas, dormindo, recebendo recurso do contribuinte. Muitas vezes, esse dinheiro do cartão do Bolsa Família é para custear a drogadição  nós não podemos mais tolerar. Inclusive, há um projeto de lei de minha autoria nesta Casa que veio através da ideia do Secretário de Assistência Social de Porto Alegre Matheus Xavier, para que a gente possa moralizar e dar as mesmas condições à dona de casa, àquela mãe que tem dois filhos, três filhos, quatro filhos e que tem que cumprir um regramento claro, seja na vacinação no posto de saúde, seja na regularidade dos filhos na escola. Agora, a pessoa em situação de rua, que popularmente é chamada de \"morador de rua\", que está lá no regramento ainda como \"prioritário\" para receber o Bolsa Família, tem direito, mas não tem que cumprir nenhuma regra. Então, quero aqui agradecer ao Secretário Matheus Xavier, agradecer e cumprimentar pelo trabalho que faz em Porto Alegre, cumprimentar também o Prefeito Sebastião Melo, pela gestão eficiente e responsável, e, também, nesta dor das grandes cidades do Brasil que enfrentam esta situação das pessoas em situação de rua, que precisam ser acolhidas, que precisam ter sim um espaço para poder progredir, porque muitas delas estão aptas ao trabalho, mas acabam ficando nas ruas, esperando o benefício social. Obrigado, Presidente. Obrigado, Secretário Matheus Xavier."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Comissão Externa destinada a apurar e acompanhar os danos causados pelas enchentes de 2023 e 2024, que atingiram o estado do Rio Grande do Sul",

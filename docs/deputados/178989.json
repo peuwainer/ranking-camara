@@ -4,9 +4,46 @@
   "partido": "PODE",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178989.jpg",
-  "score": 21.8,
-  "rank": 408,
-  "proposicoes": [],
+  "score": 24.21,
+  "rank": 287,
+  "proposicoes": [
+    {
+      "id": 2661288,
+      "tipo": "PL",
+      "numero": 6062,
+      "ano": 2026,
+      "ementa": "Altera o art. 1º da Lei nº 15.077, de 27 de dezembro de 2024, para dispor sobre o prazo de regularização do cadastro biométrico exigido para benefícios da seguridade social e vedar o indeferimento, o bloqueio e a suspensão de benefícios quando a realização ou a verificação do cadastro estiver temporariamente indisponível por motivo alheio ao interessado.",
+      "data": "2026-12-02T15:47",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661288"
+    },
+    {
+      "id": 2661632,
+      "tipo": "PL",
+      "numero": 6070,
+      "ano": 2026,
+      "ementa": "Dispõe sobre a transparência na oferta eletrônica de passagens aéreas, veda a discriminação algorítmica de preços baseada no histórico individual de pesquisa e a utilização de padrões enganosos de interface, disciplina o consentimento para rastreamento digital e dá outras providências.",
+      "data": "2026-12-02T18:39",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661632"
+    },
+    {
+      "id": 2661633,
+      "tipo": "PL",
+      "numero": 6071,
+      "ano": 2026,
+      "ementa": "Institui o Programa Nacional de Formação Técnica Agrícola e Cooperativismo Escolar – Jovem Agro.",
+      "data": "2026-12-02T18:39",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661633"
+    },
+    {
+      "id": 2661637,
+      "tipo": "PL",
+      "numero": 6072,
+      "ano": 2026,
+      "ementa": "Institui o regime permanente de renegociação de dívidas rurais de produtores afetados por eventos climáticos adversos, denominado Refis Rural Climático, e estabelece direitos de reprogramação, proteção temporária e critérios para sua aplicação.",
+      "data": "2026-12-02T18:40",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661637"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {

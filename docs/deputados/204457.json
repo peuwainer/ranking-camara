@@ -4,9 +4,19 @@
   "partido": "PSDB",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204457.jpg",
-  "score": 23.0,
-  "rank": 356,
-  "proposicoes": [],
+  "score": 24.2,
+  "rank": 296,
+  "proposicoes": [
+    {
+      "id": 2661461,
+      "tipo": "EMP",
+      "numero": 3,
+      "ano": 0,
+      "ementa": "Submete a designação de agente econômico de relevância sistêmica em mercados digitais à aprovação do Congresso Nacional.",
+      "data": "2026-12-02T17:37",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661461"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {
@@ -26,6 +36,12 @@
       "sigla": "CESPO",
       "cargo": "Suplente",
       "desde": "2026-04-17T00:00"
+    },
+    {
+      "nome": "Comissão Externa destinada a acompanhar e documentar os fatos relativos à tributação e aos impactos ambientais das operações de infraestrutura digital, compreendendo Data Centers e colocation, e dos serviços de computação em nuvem, reunindo subsídios para a adequação das Leis Complementares n.º 116/2003 e n.º 214/2025",
+      "sigla": "CEXDATAS",
+      "cargo": "Titular",
+      "desde": "2026-12-02T00:00"
     }
   ],
   "url_votacoes": "https://www.camara.leg.br/deputados/204457/votacoes-nominais-plenario/2026"
