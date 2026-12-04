@@ -4,9 +4,37 @@
   "partido": "PV",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220605.jpg",
-  "score": 24.2,
-  "rank": 291,
-  "proposicoes": [],
+  "score": 27.24,
+  "rank": 248,
+  "proposicoes": [
+    {
+      "id": 2662171,
+      "tipo": "PL",
+      "numero": 6098,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.483, de 21 de setembro de 2017.",
+      "data": "2026-12-03T18:55",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662171"
+    },
+    {
+      "id": 2662172,
+      "tipo": "PLP",
+      "numero": 332,
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024, para aprimorar a transparência e a rastreabilidade das emendas parlamentares; e dá outras providências.",
+      "data": "2026-12-03T19:04",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662172"
+    },
+    {
+      "id": 2662270,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 13.586, de 28 de dezembro de 2017, para dispor sobre o prazo para extinção do regime especial de importação.",
+      "data": "2026-12-04T10:52",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662270"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {

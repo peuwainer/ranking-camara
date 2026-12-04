@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178829.jpg",
-  "score": 26.6,
-  "rank": 188,
+  "score": 39.64,
+  "rank": 24,
   "proposicoes": [
     {
       "id": 2659020,
@@ -15,6 +15,168 @@
       "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para tratar sobre o dever da Polícia Rodoviária Federal registrar e comunicar os defeitos e as condições de risco das rodovias e estradas federais aos responsáveis por sua conservação e aos governos federal e estadual.",
       "data": "2026-11-23T20:16",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659020"
+    },
+    {
+      "id": 2662182,
+      "tipo": "PL",
+      "numero": 6100,
+      "ano": 2026,
+      "ementa": "Dispõe sobre os critérios nacionais para comprovação da capacidade financeira dos Municípios que pretendam constituir e manter Polícia Municipal, nos termos do art. 144, §8º-A da Constituição Federal.",
+      "data": "2026-12-04T07:42",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662182"
+    },
+    {
+      "id": 2662183,
+      "tipo": "PL",
+      "numero": 6101,
+      "ano": 2026,
+      "ementa": "Estabelece normas gerais para a acreditação inicial, necessária para a criação da polícia municipal; e a periódica para a manutenção da sua existência; institui requisitos de avaliação institucional, certificação, fiscalização e controle de conformidade, e dá outras providências.",
+      "data": "2026-12-04T07:53",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662183"
+    },
+    {
+      "id": 2662184,
+      "tipo": "PL",
+      "numero": 6102,
+      "ano": 2026,
+      "ementa": "Estabelece normas gerais de formação, habilitação, certificação e aperfeiçoamento profissional dos integrantes das Polícias Municipais, regulamenta os parâmetros nacionais básicos de formação previstos no art. 144 da Constituição Federal e dá outras providências.",
+      "data": "2026-12-04T08:00",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662184"
+    },
+    {
+      "id": 2662185,
+      "tipo": "PL",
+      "numero": 6103,
+      "ano": 2026,
+      "ementa": "Dispõe sobre os requisitos e procedimentos para a pactuação de integração operacional das Polícias Municipais com os órgãos estaduais e federais de segurança pública, estabelece normas gerais de coordenação, comunicação, atuação conjunta e fiscalização, e dá outras providências.",
+      "data": "2026-12-04T08:15",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662185"
+    },
+    {
+      "id": 2662186,
+      "tipo": "PL",
+      "numero": 6104,
+      "ano": 2026,
+      "ementa": "Estabelece normas gerais sobre dimensionamento de efetivo, infraestrutura, equipamentos e capacidade operacional das Polícias Municipais, institui o Plano de Capacidade Operacional e dispõe sobre sua avaliação para fins de acreditação.",
+      "data": "2026-12-04T08:23",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662186"
+    },
+    {
+      "id": 2662187,
+      "tipo": "PL",
+      "numero": 6105,
+      "ano": 2026,
+      "ementa": "Dispõe sobre os requisitos e procedimentos para a transformação dos cargos de Guarda Municipal em Policial Municipal, nos termos do art. 2º da Emenda Constitucional nº 142, de 2026, e dá outras providências.",
+      "data": "2026-12-04T08:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662187"
+    },
+    {
+      "id": 2662189,
+      "tipo": "PL",
+      "numero": 6106,
+      "ano": 2026,
+      "ementa": "Dispõe sobre normas nacionais de controle, rastreabilidade, armazenamento, manutenção, utilização e fiscalização de armas de fogo, munições e equipamentos de uso da força pelas Polícias Municipais, e dá outras providências.",
+      "data": "2026-12-04T08:39",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662189"
+    },
+    {
+      "id": 2662190,
+      "tipo": "PL",
+      "numero": 6107,
+      "ano": 2026,
+      "ementa": "Estabelece normas gerais para a organização, autonomia, funcionamento, fiscalização e avaliação das corregedorias das Polícias Municipais.",
+      "data": "2026-12-04T08:45",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662190"
+    },
+    {
+      "id": 2662191,
+      "tipo": "PL",
+      "numero": 6108,
+      "ano": 2026,
+      "ementa": "Estabelece normas gerais para a organização, autonomia, funcionamento e fiscalização das ouvidorias das Polícias Municipais, dispõe sobre a proteção dos denunciantes, a transparência institucional e o controle social da atividade policial municipal, e dá outras providências.",
+      "data": "2026-12-04T08:50",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662191"
+    },
+    {
+      "id": 2662192,
+      "tipo": "PLP",
+      "numero": 333,
+      "ano": 2026,
+      "ementa": "Estabelece normas específicas de planejamento, sustentabilidade financeira, transparência e controle das despesas relativas à criação, manutenção e expansão das Polícias Municipais, e dá outras providências.",
+      "data": "2026-12-04T08:57",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662192"
+    },
+    {
+      "id": 2662193,
+      "tipo": "PL",
+      "numero": 6109,
+      "ano": 2026,
+      "ementa": "Estabelece normas gerais sobre avaliação psicológica, investigação social, idoneidade moral, aptidão profissional e acompanhamento periódico dos integrantes das Polícias Municipais, e dá outras providências.",
+      "data": "2026-12-04T09:08",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662193"
+    },
+    {
+      "id": 2662194,
+      "tipo": "PL",
+      "numero": 6110,
+      "ano": 2026,
+      "ementa": "Estabelece normas gerais de padronização tecnológica, interoperabilidade, comunicação operacional, registro digital de ocorrências, utilização de câmeras corporais, segurança da informação e proteção de dados aplicáveis às polícias municipais, e dá outras providências.",
+      "data": "2026-12-04T09:14",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662194"
+    },
+    {
+      "id": 2662195,
+      "tipo": "PL",
+      "numero": 6111,
+      "ano": 2026,
+      "ementa": "Estabelece normas gerais para a definição das competências das Polícias Municipais, disciplina a atuação nas ações de policiamento ostensivo e comunitário, a cooperação com os demais órgãos de segurança pública, o atendimento de ocorrências e a prevenção de conflitos de atribuições, e dá outras providências.",
+      "data": "2026-12-04T09:19",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662195"
+    },
+    {
+      "id": 2662200,
+      "tipo": "PL",
+      "numero": 6112,
+      "ano": 2026,
+      "ementa": "Estabelece normas gerais de auditoria, transparência, avaliação de desempenho, prestação de contas e fiscalização institucional das Polícias Municipais, e dá outras providências.",
+      "data": "2026-12-04T09:24",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662200"
+    },
+    {
+      "id": 2662201,
+      "tipo": "PL",
+      "numero": 6113,
+      "ano": 2026,
+      "ementa": "Estabelece normas gerais para a manutenção, suspensão, recuperação e cancelamento da acreditação das Polícias Municipais, disciplina procedimentos de fiscalização, medidas corretivas, garantias administrativas e continuidade dos serviços de segurança pública, e dá outras providências.",
+      "data": "2026-12-04T09:30",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662201"
+    },
+    {
+      "id": 2662221,
+      "tipo": "PL",
+      "numero": 6114,
+      "ano": 2026,
+      "ementa": "Estabelece as normas gerais de criação, acreditação, capacidade operacional e sustentabilidade financeira das polícias municipais; disciplina os requisitos para sua instituição e funcionamento, os procedimentos de acreditação inicial e periódica, a fiscalização, a suspensão e o cancelamento da acreditação; e dá outras providências.",
+      "data": "2026-12-04T09:50",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662221"
+    },
+    {
+      "id": 2662227,
+      "tipo": "PL",
+      "numero": 6115,
+      "ano": 2026,
+      "ementa": "Institui, nos termos do art. 24, XIX da CF,  normas gerais de organização, formação e treinamento continuado, acreditação, das policiais municipais, e dá outras providências.",
+      "data": "2026-12-04T09:57",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662227"
+    },
+    {
+      "id": 2662231,
+      "tipo": "PL",
+      "numero": 6118,
+      "ano": 2026,
+      "ementa": "Institui normas gerais de integração operacional, delimitação de competências, controle interno e externo, corregedorias, ouvidorias, padronização tecnológica, auditoria, transparência e fiscalização das Polícias Municipais, no âmbito do Sistema Único de Segurança Pública – Susp, e dá outras providências.",
+      "data": "2026-12-04T10:04",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662231"
     }
   ],
   "discursos": [],

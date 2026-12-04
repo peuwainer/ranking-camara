@@ -4,10 +4,27 @@
   "partido": "REPUBLICANOS",
   "uf": "TO",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204364.jpg",
-  "score": 22.73,
-  "rank": 365,
-  "proposicoes": [],
+  "score": 26.75,
+  "rank": 260,
+  "proposicoes": [
+    {
+      "id": 2661959,
+      "tipo": "EMP",
+      "numero": 28,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e para estabelecimento de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência Especial de Relevância Sistêmica, Livre Concorrência e Defesa do Consumidor em Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica.",
+      "data": "2026-12-03T13:46",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661959"
+    }
+  ],
   "discursos": [
+    {
+      "data": "2026-12-02T19:08",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. ELI BORGES (Bloco/REPUBLICANOS - TO. Pela ordem. Sem revisão do orador.) - Quero dizer que este é um grande projeto. Eu acho que esta Casa tem que legislar no sentido de coibir o absurdo. Um mem",
+      "transcricao": "O SR. ELI BORGES (Bloco/REPUBLICANOS - TO. Pela ordem. Sem revisão do orador.) - Quero dizer que este é um grande projeto. Eu acho que esta Casa tem que legislar no sentido de coibir o absurdo. Um membro da família mata o pai, a mãe, o filho e, depois, ainda recebe o direito à herança. Isso é absurdo! Isso é uma loucura! Presidente, às vezes ele é até estimulado a fazê-lo para receber a herança, mas, dessa forma, ele descobre que não vai compensar. Então, este é um grande projeto. Eu já votei a favor da urgência e espero que o projeto venha logo para que esses camaradas, esses monstros que matam familiares também não tenham direito à herança."
+    },
     {
       "data": "2026-12-02T18:44",
       "fase": "Ordem do Dia",

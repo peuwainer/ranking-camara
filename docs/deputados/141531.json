@@ -4,8 +4,8 @@
   "partido": "UNIÃO",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/141531.jpg",
-  "score": 23.6,
-  "rank": 334,
+  "score": 26.46,
+  "rank": 272,
   "proposicoes": [
     {
       "id": 2660621,
@@ -17,7 +17,15 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660621"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-02T21:16",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. RODRIGO DE CASTRO (Bloco/UNIÃO - MG. Pela ordem. Sem revisão do orador.) - Sr. Presidente, somos a favor da urgência. Trata-se de um projeto meritório para o País, que beneficia os consumidores.",
+      "transcricao": "O SR. RODRIGO DE CASTRO (Bloco/UNIÃO - MG. Pela ordem. Sem revisão do orador.) - Sr. Presidente, somos a favor da urgência. Trata-se de um projeto meritório para o País, que beneficia os consumidores. Portanto, somos a favor da urgência."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Comissão Especial destinada a proferir parecer ao Projeto de Lei nº 733, de 2025, do Sr. Leur Lomanto Júnior, que \"dispõe sobre o Sistema Portuário Brasileiro, regula a exploração dos portos, as atividades de operação portuária, o trabalho portuário e dá outras providências\"",

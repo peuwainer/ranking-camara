@@ -4,8 +4,8 @@
   "partido": "REPUBLICANOS",
   "uf": "BA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220695.jpg",
-  "score": 26.7,
-  "rank": 178,
+  "score": 30.71,
+  "rank": 130,
   "proposicoes": [
     {
       "id": 2650496,
@@ -78,6 +78,15 @@
       "ementa": "Parecer da Relatora, Dep. Rogéria Santos (REPUBLIC-BA), pela aprovação, com substitutivo.",
       "data": "2026-11-24T19:01",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659361"
+    },
+    {
+      "id": 2661959,
+      "tipo": "EMP",
+      "numero": 28,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e para estabelecimento de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência Especial de Relevância Sistêmica, Livre Concorrência e Defesa do Consumidor em Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica.",
+      "data": "2026-12-03T13:46",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661959"
     }
   ],
   "discursos": [],

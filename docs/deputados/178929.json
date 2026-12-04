@@ -4,9 +4,19 @@
   "partido": "UNIÃO",
   "uf": "PR",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178929.jpg",
-  "score": 28.05,
-  "rank": 146,
-  "proposicoes": [],
+  "score": 28.19,
+  "rank": 204,
+  "proposicoes": [
+    {
+      "id": 2662216,
+      "tipo": "SBT",
+      "numero": 2,
+      "ano": 0,
+      "ementa": "Altera o caput do Art. 57 da Lei n. 11.343, de 23 de agosto de 2006, que \"Institui o Sistema Nacional de Políticas Públicas sobre Drogas - Sisnad; prescreve medidas para prevenção do uso indevido, atenção e reinserção social de usuários e dependentes de drogas; estabelece normas para repressão à produção não autorizada e ao tráfico ilícito de drogas; define crimes e dá outras providências\", para estabelecer que o interrogatório do acusado ocorrerá após a inquirição das testemunhas.",
+      "data": "2026-12-04T09:50",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662216"
+    }
+  ],
   "discursos": [
     {
       "data": "2026-11-11T11:32",

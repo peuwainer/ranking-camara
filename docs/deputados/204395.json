@@ -4,18 +4,9 @@
   "partido": "REPUBLICANOS",
   "uf": "PR",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204395.jpg",
-  "score": 25.8,
-  "rank": 223,
+  "score": 25.47,
+  "rank": 330,
   "proposicoes": [
-    {
-      "id": 2650003,
-      "tipo": "EMP",
-      "numero": 1,
-      "ano": 0,
-      "ementa": "Altera a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para tornar hediondo o crime de maus-tratos aos animais, quando do evento criminoso resultar a morte do animal",
-      "data": "2026-11-03T16:40",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2650003"
-    },
     {
       "id": 2658846,
       "tipo": "EMP",
@@ -78,6 +69,15 @@
       "ementa": "Institui, nos termos do inciso VIII do § 1º do art. 225 da Constituição Federal, medidas de incentivo à produção de biodiesel e à agricultura familiar, bem como altera a Lei Complementar nº 214, de 16 de janeiro de 2025.",
       "data": "2026-12-01T16:46",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660937"
+    },
+    {
+      "id": 2661934,
+      "tipo": "EMP",
+      "numero": 25,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica.",
+      "data": "2026-12-03T12:32",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661934"
     }
   ],
   "discursos": [

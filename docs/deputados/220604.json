@@ -4,63 +4,9 @@
   "partido": "PDT",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220604.jpg",
-  "score": 24.0,
-  "rank": 301,
+  "score": 19.05,
+  "rank": 465,
   "proposicoes": [
-    {
-      "id": 2649801,
-      "tipo": "PL",
-      "numero": 5732,
-      "ano": 2026,
-      "ementa": "Institui, no âmbito do Sistema Único de Saúde – SUS, a Linha Nacional de Cuidado Integral à Saúde da Mulher em Situação de Rua – Dignidade Feminina nas Ruas, destinada a assegurar busca ativa, prevenção, diagnóstico, tratamento, acompanhamento longitudinal e atenção integrada à saúde sexual e reprodutiva, ginecológica, oncológica, materna, menstrual e mental e às situações de violência.",
-      "data": "2026-11-03T14:34",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649801"
-    },
-    {
-      "id": 2649984,
-      "tipo": "PL",
-      "numero": 5739,
-      "ano": 2026,
-      "ementa": "Dispõe sobre a proteção do sossego e da integridade sensorial de pessoas especialmente vulneráveis a estímulos sonoros no ambiente residencial, estabelece critérios para a comunicação prévia e a responsabilização por perturbações deliberadas, protege dados de saúde e acrescenta o art. 42-A ao Decreto-Lei nº 3.688, de 3 de outubro de 1941 (Lei das Contravenções Penais).",
-      "data": "2026-11-03T16:03",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649984"
-    },
-    {
-      "id": 2649998,
-      "tipo": "PL",
-      "numero": 5740,
-      "ano": 2026,
-      "ementa": "Institui a Política Nacional de Proteção pelo Silêncio Inclusivo, estabelece medidas de prevenção e proteção do sossego, da saúde e da integridade física, psíquica e sensorial de pessoas vulneráveis a perturbações sonoras no ambiente residencial, especialmente crianças e pessoas idosas, e dispõe sobre a comunicação preventiva e a atuação das autoridades competentes.",
-      "data": "2026-11-03T16:16",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649998"
-    },
-    {
-      "id": 2650043,
-      "tipo": "PL",
-      "numero": 5741,
-      "ano": 2026,
-      "ementa": "Estabelece normas de proteção econômica do passageiro no transporte aéreo, com critérios de restituição progressiva no cancelamento de passagens, transparência na recomercialização da capacidade de transporte e compensação em caso de cancelamento de voo imputável ao transportador, e altera a Lei nº 7.565, de 19 de dezembro de 1986.",
-      "data": "2026-11-03T17:57",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2650043"
-    },
-    {
-      "id": 2650083,
-      "tipo": "PL",
-      "numero": 5743,
-      "ano": 2026,
-      "ementa": "Institui o Protocolo Nacional Alerta Neuro, no âmbito da Política Nacional de Busca de Pessoas Desaparecidas, para resposta prioritária ao desaparecimento de pessoa com deficiência ou condição do neurodesenvolvimento ou neurocognitiva que implique risco aumentado de desorientação, dificuldade de comunicação ou de autoproteção, independentemente da idade, e estabelece mecanismos de informação preventiva e proteção de dados pessoais.",
-      "data": "2026-11-03T18:34",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2650083"
-    },
-    {
-      "id": 2650111,
-      "tipo": "PL",
-      "numero": 5744,
-      "ano": 2026,
-      "ementa": "Institui a Política Nacional de Inclusão Socioprodutiva em Saúde Mental, denominada Lei Trabalho e Autonomia em Saúde Mental, destinada a promover a qualificação profissional, o acesso e a permanência no trabalho, o emprego apoiado, o cooperativismo social, a geração de trabalho e renda e o retorno laboral de pessoas em sofrimento psíquico, com respeito à autonomia, à não discriminação e ao sigilo das informações de saúde.",
-      "data": "2026-11-03T19:06",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2650111"
-    },
     {
       "id": 2650859,
       "tipo": "PL",

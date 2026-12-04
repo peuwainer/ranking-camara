@@ -4,18 +4,9 @@
   "partido": "PL",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220611.jpg",
-  "score": 32.64,
-  "rank": 68,
+  "score": 28.69,
+  "rank": 179,
   "proposicoes": [
-    {
-      "id": 2650002,
-      "tipo": "SBT",
-      "numero": 2,
-      "ano": 0,
-      "ementa": "Dispõe sobre uso de etanol e outras fontes de combustível renovável para veículos da União.",
-      "data": "2026-11-03T16:30",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2650002"
-    },
     {
       "id": 2650576,
       "tipo": "SBT",
@@ -114,6 +105,15 @@
       "ementa": "Dispõe sobre coeficiente de redução das alíquotas da Contribuição para o PIS/Pasep e da Cofins em operações com biocombustíveis produzidos a partir de espécies geneticamente modificadas e dá outras providências.",
       "data": "2026-12-02T15:00",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661274"
+    },
+    {
+      "id": 2661929,
+      "tipo": "SBT",
+      "numero": 2,
+      "ano": 0,
+      "ementa": "Institui o Banco Nacional de Dados Multibiométricos e de Impressões Digitais, estabelece a obrigatoriedade de consulta interestadual aos bancos de dados dos Institutos de Identificação antes do sepultamento de pessoas não identificadas pelos Institutos Médicos Legais, altera a Lei nº 6.015, de 31 de dezembro de 1973 (Lei de Registros Públicos), e cria mecanismos desburocratizados para o registro tardio de óbito e a retificação de assentos. Denomina-se a presente norma como “Lei Carlos Pereira de Araújo Júnior”.",
+      "data": "2026-12-03T12:31",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661929"
     }
   ],
   "discursos": [],

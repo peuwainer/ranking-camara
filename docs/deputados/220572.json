@@ -4,8 +4,8 @@
   "partido": "REPUBLICANOS",
   "uf": "GO",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220572.jpg",
-  "score": 26.73,
-  "rank": 176,
+  "score": 27.42,
+  "rank": 231,
   "proposicoes": [
     {
       "id": 2651481,
@@ -116,13 +116,22 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2658940"
     },
     {
-      "id": 2661520,
+      "id": 2661819,
       "tipo": "EMP",
-      "numero": 1,
+      "numero": 5,
       "ano": 0,
       "ementa": "Altera a Lei nº 9.503, de 1997, Código de Trânsito Brasileiro, para dispor sobre os critérios para a circulação em vias públicas de tratores destinados a puxar ou arrastar maquinaria agrícola ou a executar trabalhos agrícolas.",
       "data": "2026-12-02T17:53",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661520"
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661819"
+    },
+    {
+      "id": 2661820,
+      "tipo": "SBT",
+      "numero": 2,
+      "ano": 0,
+      "ementa": "Estabelece diretrizes para a promoção da atenção obstétrica e neonatal humanizada, segura e baseada em evidências, e para a prevenção de maus-tratos, abusos e más práticas no ciclo gravídico-puerperal.",
+      "data": "2026-12-03T10:24",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661820"
     }
   ],
   "discursos": [],

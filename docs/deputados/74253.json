@@ -4,8 +4,8 @@
   "partido": "PP",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/74253.jpg",
-  "score": 16.89,
-  "rank": 476,
+  "score": 21.9,
+  "rank": 427,
   "proposicoes": [
     {
       "id": 2661727,
@@ -15,6 +15,15 @@
       "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004.",
       "data": "2026-12-02T20:29",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661727"
+    },
+    {
+      "id": 2661979,
+      "tipo": "EMP",
+      "numero": 2,
+      "ano": 0,
+      "ementa": "Emenda ao PL 3716/2026, que \"Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004.\"",
+      "data": "2026-12-03T14:16",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661979"
     }
   ],
   "discursos": [

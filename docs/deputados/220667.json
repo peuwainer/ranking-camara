@@ -4,8 +4,8 @@
   "partido": "PSB",
   "uf": "PE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220667.jpg",
-  "score": 26.33,
-  "rank": 200,
+  "score": 29.67,
+  "rank": 155,
   "proposicoes": [
     {
       "id": 2658888,
@@ -36,6 +36,13 @@
     }
   ],
   "discursos": [
+    {
+      "data": "2026-12-02T20:16",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. PEDRO CAMPOS (PSB - PE. Pela ordem. Sem revisão do orador.) - O PSB orienta \"sim\". Parabenizo o trabalho do colega, do companheiro, o Deputado Rodrigo Rollemberg, pelo substitutivo que foi apres",
+      "transcricao": "O SR. PEDRO CAMPOS (PSB - PE. Pela ordem. Sem revisão do orador.) - O PSB orienta \"sim\". Parabenizo o trabalho do colega, do companheiro, o Deputado Rodrigo Rollemberg, pelo substitutivo que foi apresentado. Parabenizo também o Governo do Presidente Lula por priorizar essa agenda importante da Política Nacional de Bioeconomia. Quero dizer, Presidente, que isso não é um assunto só do futuro. Como bem disse a Ministra Marina, isso é um assunto do passado, do presente e do futuro. Muitas vezes as pessoas acham que isso está distante da realidade, talvez porque, neste Congresso, nem todo mundo conheça o monstro-de-gila, mas todo mundo conhece o Ozempic, um medicamento que surgiu a partir do estudo de um lagarto que vive nos desertos do México e dos Estados Unidos, que, pela sua resiliência, controlava os seus níveis de açúcar. E quantos lagartos, como o monstro-de-gila, a nossa Caatinga no Nordeste não tem para poder fazer remédio, para poder fazer riqueza para que a população possa viver da bioeconomia? Quero parabenizar e dizer que o PSB orienta \"sim\"."
+    },
     {
       "data": "2026-11-11T14:44",
       "fase": "Breves Comunicações",
@@ -70,28 +77,28 @@
       "desde": "2026-02-03T00:00"
     },
     {
-      "nome": "Comissão de Integração Nacional e Desenvolvimento Regional",
-      "sigla": "CINDRE",
-      "cargo": "Titular",
-      "desde": "2026-02-04T00:00"
-    },
-    {
       "nome": "Comissão de Direitos Humanos, Minorias e Igualdade Racial",
       "sigla": "CDHMIR",
       "cargo": "Suplente",
       "desde": "2026-02-04T00:00"
     },
     {
-      "nome": "Comissão de Fiscalização Financeira e Controle",
-      "sigla": "CFFC",
+      "nome": "Comissão de Integração Nacional e Desenvolvimento Regional",
+      "sigla": "CINDRE",
       "cargo": "Titular",
-      "desde": "2026-02-25T00:00"
+      "desde": "2026-02-04T00:00"
     },
     {
       "nome": "Comissão Especial destinada a proferir parecer ao Projeto de Lei Complementar nº 108, de 2021, do Senado Federal, que \"altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para permitir o enquadramento como Microempreendedor Individual (MEI) de pessoa com receita bruta anual igual ou inferior a R$ 130.000,00 (cento e trinta mil reais), bem como para permitir que o MEI contrate até 2 (dois) empregados\"",
       "sigla": "PLP10821",
       "cargo": "Suplente",
       "desde": "2026-04-28T00:00"
+    },
+    {
+      "nome": "Comissão de Constituição e Justiça e de Cidadania",
+      "sigla": "CCJC",
+      "cargo": "Titular",
+      "desde": "2026-12-03T00:00"
     }
   ],
   "url_votacoes": "https://www.camara.leg.br/deputados/220667/votacoes-nominais-plenario/2026"

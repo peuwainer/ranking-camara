@@ -4,18 +4,9 @@
   "partido": "PT",
   "uf": "MA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178887.jpg",
-  "score": 38.09,
-  "rank": 23,
+  "score": 41.33,
+  "rank": 15,
   "proposicoes": [
-    {
-      "id": 2649802,
-      "tipo": "PL",
-      "numero": 5733,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), para dispor sobre a manifestação prévia da União e a mediação nas ações possessórias que envolvam praias, terrenos de marinha e áreas de uso tradicional por comunidades de pesca artesanal.",
-      "data": "2026-11-03T14:35",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649802"
-    },
     {
       "id": 2651114,
       "tipo": "PL",
@@ -204,6 +195,51 @@
       "ementa": "Dispõe sobre a suspensão do registro e a vedação do exercício de profissões de saúde por profissional condenado por crime contra a dignidade sexual praticado contra paciente e estabelece deveres de comunicação, de consulta e de informação.",
       "data": "2026-11-30T10:59",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660542"
+    },
+    {
+      "id": 2661832,
+      "tipo": "PL",
+      "numero": 6087,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007, para exigir plano específico de drenagem urbana e manejo de águas pluviais dos Municípios com alagamento recorrente e condicionar a ele o acesso a transferências voluntárias e a financiamentos federais.",
+      "data": "2026-12-03T10:44",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661832"
+    },
+    {
+      "id": 2661833,
+      "tipo": "PL",
+      "numero": 6088,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, para instituir o registro eletrônico obrigatório de veículos e peças usadas em estabelecimentos de desmonte e de comércio de peças, a comunicação deveículos com restrição e a certificação da destruição.",
+      "data": "2026-12-03T10:46",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661833"
+    },
+    {
+      "id": 2662228,
+      "tipo": "PL",
+      "numero": 6116,
+      "ano": 2026,
+      "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para prever quesito específico sobre a motivação de gênero nos julgamentos pelo Tribunal do Júri de crimes dolosos contra a  vida praticados contra mulher.",
+      "data": "2026-12-04T10:01",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662228"
+    },
+    {
+      "id": 2662229,
+      "tipo": "PL",
+      "numero": 6117,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para determinar a priorização da separação física dos sentidos de tráfego em trechos de rodovias federais de pista simples com histórico de colisões frontais.",
+      "data": "2026-12-04T10:03",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662229"
+    },
+    {
+      "id": 2662232,
+      "tipo": "PL",
+      "numero": 6119,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.675, de 11 de junho de 2018, para instituir a apuração e a publicação anual do índice de elucidação de homicídios dolosos por unidade da Federação, com dados sobre denúncia, pronúncia e julgamento pelo Tribunal do Júri.",
+      "data": "2026-12-04T10:06",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662232"
     }
   ],
   "discursos": [

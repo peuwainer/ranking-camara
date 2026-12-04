@@ -4,8 +4,8 @@
   "partido": "PSD",
   "uf": "CE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204488.jpg",
-  "score": 23.91,
-  "rank": 305,
+  "score": 27.63,
+  "rank": 225,
   "proposicoes": [
     {
       "id": 2654163,
@@ -24,6 +24,24 @@
       "ementa": "Altera a Lei nº 9.294, de 15 de julho de 1996, para tornar obrigatória, nas embalagens de produtos fumígenos derivados do tabaco, advertência sanitária sobre os danos da exposição à fumaça e aos resíduos do tabaco à saúde dos animais domésticos.",
       "data": "2026-11-24T14:39",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659237"
+    },
+    {
+      "id": 2662098,
+      "tipo": "PL",
+      "numero": 6096,
+      "ano": 2026,
+      "ementa": "Proíbe a venda de animais domésticos de estimação em plataformas digitais de terceiros, por pessoa física e em vias públicas, feiras e eventos, disciplina a atividade do criador comercial, estabelece obrigações para provedores de aplicações de internet e dá outras providências. (Pacote Antivenda de Animais)",
+      "data": "2026-12-03T17:06",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662098"
+    },
+    {
+      "id": 2662103,
+      "tipo": "PLP",
+      "numero": 331,
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para vedar a opção pelo Simples Nacional e pelo regime do Microempreendedor Individual à pessoa jurídica e ao empresário que exerçam atividade de criação de animais domésticos de estimação para comercialização. (Pacote Antivenda de Animais)",
+      "data": "2026-12-03T17:06",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662103"
     }
   ],
   "discursos": [

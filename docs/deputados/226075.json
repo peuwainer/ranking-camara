@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "CE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/226075.jpg",
-  "score": 34.69,
-  "rank": 47,
+  "score": 39.52,
+  "rank": 26,
   "proposicoes": [
     {
       "id": 2650499,
@@ -87,6 +87,51 @@
       "ementa": "Altera a redação do art. 47-E da Lei nº 12.529, de 30 de novembro de 2011, na forma proposta pelo Substitutivo ao Projeto de Lei nº 4.675, de 2025, para delimitar expressamente as obrigações especiais aplicáveis aos agentes econômicos de relevância sistêmica em mercados digitais.",
       "data": "2026-12-02T20:02",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661717"
+    },
+    {
+      "id": 2661871,
+      "tipo": "PL",
+      "numero": 6089,
+      "ano": 2026,
+      "ementa": "Institui o Dia Nacional de Proteção das Mulheres contra a Violência Praticada em Nome da Sharia.",
+      "data": "2026-12-03T11:30",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661871"
+    },
+    {
+      "id": 2661872,
+      "tipo": "PL",
+      "numero": 6090,
+      "ano": 2026,
+      "ementa": "Altera a Lei de Migração para instituir termo de ciência e compromisso no ingresso de estrangeiros e disciplinar os efeitos da recusa de registro.",
+      "data": "2026-12-03T11:30",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661872"
+    },
+    {
+      "id": 2661873,
+      "tipo": "PL",
+      "numero": 6091,
+      "ano": 2026,
+      "ementa": "Institui o Plano Nacional de Combate ao Analfabetismo Funcional, estabelece diretrizes para a prevenção e a recuperação de defasagens em leitura, escrita e matemática e altera a Lei nº 9.394, de 20 de dezembro de 1996.",
+      "data": "2026-12-03T11:30",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661873"
+    },
+    {
+      "id": 2661874,
+      "tipo": "PL",
+      "numero": 6092,
+      "ano": 2026,
+      "ementa": "Dispõe sobre a proibição da ocultação facial em espaços públicos e locais abertos ao público, estabelece medidas destinadas à segurança pública, à identificação pessoal e à proteção da liberdade individual e dá outras providências.",
+      "data": "2026-12-03T11:30",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661874"
+    },
+    {
+      "id": 2661961,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Prevê a possibilidade de utilização de parte dos recursos do FUNDEB para implementação de ações destinadas a garantir a segurança dos alunos das escolas públicas.",
+      "data": "2026-12-03T13:50",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661961"
     }
   ],
   "discursos": [

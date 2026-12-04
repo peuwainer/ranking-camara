@@ -4,9 +4,19 @@
   "partido": "PL",
   "uf": "PE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220666.jpg",
-  "score": 7.78,
-  "rank": 503,
-  "proposicoes": [],
+  "score": 15.33,
+  "rank": 491,
+  "proposicoes": [
+    {
+      "id": 2661823,
+      "tipo": "PL",
+      "numero": 6085,
+      "ano": 2026,
+      "ementa": "Estabelece normas gerais sobre a criação, a organização, as competências, a formação, a integração, o funcionamento, o controle e a acreditação das Polícias Municipais, disciplina a transformação dos cargos das carreiras das guardas municipais e dá outras providências.",
+      "data": "2026-12-03T10:29",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661823"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {
