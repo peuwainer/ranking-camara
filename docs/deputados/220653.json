@@ -4,8 +4,8 @@
   "partido": "MDB",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220653.jpg",
-  "score": 28.49,
-  "rank": 190,
+  "score": 33.94,
+  "rank": 166,
   "proposicoes": [
     {
       "id": 2653227,
@@ -42,6 +42,15 @@
       "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990, para assegurar atenção integral à saúde de crianças e adolescentes com prejuízos decorrentes do uso problemático de dispositivos digitais.",
       "data": "2026-11-23T15:34",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2658850"
+    },
+    {
+      "id": 2662395,
+      "tipo": "PL",
+      "numero": 6125,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.812, de 16 de março de 2019, para estabelecer o atendimento prioritário de alertas de possível localização de crianças e adolescentes desaparecidos, inclusive em caso de sequestro.",
+      "data": "2026-12-04T16:44",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662395"
     }
   ],
   "discursos": [],

@@ -4,8 +4,8 @@
   "partido": "PP",
   "uf": "AC",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/230768.jpg",
-  "score": 25.48,
-  "rank": 329,
+  "score": 30.82,
+  "rank": 287,
   "proposicoes": [
     {
       "id": 2661061,
@@ -15,6 +15,15 @@
       "ementa": "Disciplina a relação de revenda e distribuição entre fornecedores e distribuidores",
       "data": "2026-12-01T18:17",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661061"
+    },
+    {
+      "id": 2662404,
+      "tipo": "SBT",
+      "numero": 2,
+      "ano": 0,
+      "ementa": "Institui o Marco de Fomento à Economia Digital no Brasil.",
+      "data": "2026-12-04T18:12",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662404"
     }
   ],
   "discursos": [],

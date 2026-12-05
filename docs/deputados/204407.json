@@ -4,18 +4,9 @@
   "partido": "PSOL",
   "uf": "RS",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204407.jpg",
-  "score": 39.24,
-  "rank": 28,
+  "score": 44.57,
+  "rank": 18,
   "proposicoes": [
-    {
-      "id": 2650822,
-      "tipo": "PL",
-      "numero": 5761,
-      "ano": 2026,
-      "ementa": "Altera as Leis nº 9.504, de 30 de setembro de 1997, e nº 9.096, de 19 de setembro de 1995, para vedar o impulsionamento e outras formas de distribuição remunerada de conteúdo eleitoral na internet.",
-      "data": "2026-11-04T15:38",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2650822"
-    },
     {
       "id": 2653944,
       "tipo": "PL",
@@ -114,6 +105,15 @@
       "ementa": "Altera a Resolução nº 25 de 11 de outubro de 2001 (Código de Ética e Decoro Parlamentar da Câmara dos Deputados) para prever a perda de mandato parlamentar em razão da prática de violência política de gênero.",
       "data": "2026-11-30T12:59",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660626"
+    },
+    {
+      "id": 2662330,
+      "tipo": "PLP",
+      "numero": 334,
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, para vedar a limitação de empenho e movimentação financeira e o bloqueio de dotações orçamentárias destinadas às ações de prevenção e enfrentamento à violência contra as mulheres e ao feminicídio.",
+      "data": "2026-12-04T13:58",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662330"
     }
   ],
   "discursos": [
