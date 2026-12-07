@@ -4,9 +4,19 @@
   "partido": "PSD",
   "uf": "BA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204567.jpg",
-  "score": 27.71,
-  "rank": 393,
-  "proposicoes": [],
+  "score": 28.29,
+  "rank": 381,
+  "proposicoes": [
+    {
+      "id": 2662458,
+      "tipo": "PL",
+      "numero": 6133,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.710, de 24 de agosto de 2018, que institui a Política Nacional de Incentivo à Produção de Cacau de Qualidade, e a Lei nº 15.404, de 8 de maio de 2026, que dispõe sobre as definições e características dos produtos derivados de cacau, para aperfeiçoar a política do cacau e disciplinar a identificação, a rotulagem e a publicidade de produtos similares a chocolate e a chocolate branco.",
+      "data": "2026-12-07T12:08",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662458"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {

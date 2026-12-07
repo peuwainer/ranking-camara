@@ -4,18 +4,9 @@
   "partido": "PL",
   "uf": "DF",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/73579.jpg",
-  "score": 46.07,
-  "rank": 13,
+  "score": 46.66,
+  "rank": 10,
   "proposicoes": [
-    {
-      "id": 2651342,
-      "tipo": "EMC",
-      "numero": 7,
-      "ano": 2026,
-      "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual.",
-      "data": "2026-11-06T00:00",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2651342"
-    },
     {
       "id": 2656732,
       "tipo": "SBT",
@@ -123,6 +114,24 @@
       "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 — Código Penal, a Lei nº 12.850, de 2 de agosto de 2013, e a Lei nº 9.613, de 3 de março de 1998, para tipificar a fraude mediante desconto indevido em folha de pagamento, benefício, pensão ou provento, e dá outras providências",
       "data": "2026-12-03T08:55",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661764"
+    },
+    {
+      "id": 2662461,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 14.751, de 12 de dezembro de 2023, para prever a instituição de Delegacia de Polícia Judiciária Militar vinculada aos órgãos correcionais das polícias militares e corpos de bombeiros militares dos Estados, do Distrito Federal e dos Territórios.",
+      "data": "2026-12-07T12:16",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662461"
+    },
+    {
+      "id": 2662541,
+      "tipo": "PL",
+      "numero": 6140,
+      "ano": 2026,
+      "ementa": "Altera o art. 331 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 — Código Penal, para estabelecer aumento de pena quando o desacato for praticado contra agentes de segurança pública, e dá outras providências.",
+      "data": "2026-12-07T14:55",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662541"
     }
   ],
   "discursos": [

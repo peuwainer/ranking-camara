@@ -4,8 +4,8 @@
   "partido": "PODE",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220635.jpg",
-  "score": 31.37,
-  "rank": 257,
+  "score": 33.12,
+  "rank": 190,
   "proposicoes": [
     {
       "id": 2656726,
@@ -51,6 +51,33 @@
       "ementa": "Cria o Marco Regulatório dos Planos de Assistência Veterinária (planos de saúde pet) e dá outras providências.",
       "data": "2026-12-04T15:51",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662359"
+    },
+    {
+      "id": 2662407,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), e a Lei nº\n15.069, de 23 de dezembro de 2024 (Política Nacional de Cuidados), para dispor sobre a Política Nacional de Cuidado Continuado para Pessoas com Deficiência de Alta Dependência e o Plano Individual de Cuidado Continuado, para fins de planejamento antecipado e sucessão programada de apoio.",
+      "data": "2026-12-07T07:34",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662407"
+    },
+    {
+      "id": 2662422,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Parecer do Relator, Dep. Bruno Ganem (PODE-SP), pela aprovação, com substitutivo.",
+      "data": "2026-12-07T09:42",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662422"
+    },
+    {
+      "id": 2662478,
+      "tipo": "SBT",
+      "numero": 2,
+      "ano": 0,
+      "ementa": "Dispõe sobre a vedação da concessão de patrocínio a eventos que impliquem em atos de abuso, maus-tratos, ferimento, mutilação ou sacrifício, bem como qualquer outro tipo de sofrimento a animais.",
+      "data": "2026-12-07T13:08",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662478"
     }
   ],
   "discursos": [],

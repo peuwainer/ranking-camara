@@ -4,9 +4,19 @@
   "partido": "PODE",
   "uf": "RO",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/233594.jpg",
-  "score": 25.95,
-  "rank": 427,
-  "proposicoes": [],
+  "score": 26.54,
+  "rank": 419,
+  "proposicoes": [
+    {
+      "id": 2662475,
+      "tipo": "PL",
+      "numero": 6134,
+      "ano": 2026,
+      "ementa": "Dispõe sobre a vedação à autorização de reajustes, revisões ou aumentos de tarifas de serviços públicos concedidos ou permitidos pelas agências reguladoras federais.",
+      "data": "2026-12-07T12:53",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662475"
+    }
+  ],
   "discursos": [
     {
       "data": "2026-12-02T16:40",
