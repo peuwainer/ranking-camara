@@ -4,8 +4,8 @@
   "partido": "REPUBLICANOS",
   "uf": "BA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220695.jpg",
-  "score": 37.11,
-  "rank": 90,
+  "score": 40.03,
+  "rank": 54,
   "proposicoes": [
     {
       "id": 2651416,
@@ -114,6 +114,51 @@
       "ementa": "Dispõe sobre a concessão de auxílio temporário, no valor de R$ 1.000,00 (mil reais) mensais, durante o exercício de 2027, a trabalhadores autônomos do setor de transportes, nas condições em que especifica.",
       "data": "2026-12-07T14:42",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662521"
+    },
+    {
+      "id": 2662589,
+      "tipo": "EMC",
+      "numero": 1,
+      "ano": 2026,
+      "ementa": "Emenda ao PL nº 5546/2023 - Dispõe sobre medidas para apoiar e proteger as mulheres que vivem em áreas rurais, quilombolas, indígenas e de comunidades tradicionais, visando erradicar a violência de gênero e promover a igualdade de direitos nessas comunidades.",
+      "data": "2026-12-07T16:51",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662589"
+    },
+    {
+      "id": 2662625,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Parecer da Relatora, Dep. Rogéria Santos (REPUBLIC-BA), pela aprovação, com substitutivo",
+      "data": "2026-12-07T18:12",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662625"
+    },
+    {
+      "id": 2662797,
+      "tipo": "EMC",
+      "numero": 1,
+      "ano": 2026,
+      "ementa": "Emenda ao PL nº 661/2024 - INSTITUI A POLÍTICA NACIONAL DE APOIO E HUMANIZAÇÃO ÀS MULHERES EM SITUAÇÃO DE PRIVAÇÃO DE LIBERDADE E EGRESSAS DO SISTEMA PRISIONAL E SEUS FAMILIARES.",
+      "data": "2026-12-08T11:30",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662797"
+    },
+    {
+      "id": 2662798,
+      "tipo": "EMC",
+      "numero": 1,
+      "ano": 2026,
+      "ementa": "Emenda ao PL nº 1.161/2026 -Dispõe sobre a vedação de homenagens públicas a pessoas condenadas por crimes violentos contra a mulher e estabelece diretrizes para revisão de denominações e honrarias incompatíveis com esta Lei.",
+      "data": "2026-12-08T11:39",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662798"
+    },
+    {
+      "id": 2662799,
+      "tipo": "EMC",
+      "numero": 1,
+      "ano": 2026,
+      "ementa": "Emenda ao PL nº 1425/2026 -Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha) para aprimorar os procedimentos nela previstos e ampliar a disponibilidade de dados para formulação de políticas públicas para coibir a violência doméstica e familiar contra a mulher.",
+      "data": "2026-12-08T11:51",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662799"
     }
   ],
   "discursos": [],

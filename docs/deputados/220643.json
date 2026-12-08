@@ -4,8 +4,8 @@
   "partido": "PSOL",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220643.jpg",
-  "score": 32.98,
-  "rank": 197,
+  "score": 33.95,
+  "rank": 169,
   "proposicoes": [
     {
       "id": 2653944,
@@ -78,9 +78,26 @@
       "ementa": "Altera o Código de Ética e Decoro Parlamentar da Câmara dos Deputados e o Regulamento do Conselho de Ética e Decoro Parlamentar da Câmara dos Deputados para prever o conceito de violência política de gênero e raça e outras disposições correlatas.",
       "data": "2026-12-02T17:20",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661427"
+    },
+    {
+      "id": 2662695,
+      "tipo": "PLP",
+      "numero": 336,
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024, para vedar a apresentação e a aprovação de emendas parlamentares por comissões permanentes da Câmara dos Deputados, do Senado Federal e do Congresso Nacional, e para estabelecer novos critérios de atualização dos limites das emendas parlamentares individuais e de bancada estadual.",
+      "data": "2026-12-08T10:12",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662695"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-03T17:44",
+      "fase": "Ordem do Dia",
+      "tipo": "PARECER",
+      "resumo": "A SRA. SÔNIA GUAJAJARA (Bloco/PSOL - SP. Para proferir parecer. Sem revisão da oradora.) - Boa tarde, Sr. Presidente, Sras. e Srs. Parlamentares. Peço licença para partir direto para o voto da Relator",
+      "transcricao": "A SRA. SÔNIA GUAJAJARA (Bloco/PSOL - SP. Para proferir parecer. Sem revisão da oradora.) - Boa tarde, Sr. Presidente, Sras. e Srs. Parlamentares. Peço licença para partir direto para o voto da Relatora. \"II - Voto da Relatora Pela Comissão de Cultura As datas comemorativas nacionais cumprem função que ultrapassa a homenagem. Elas organizam a memória coletiva, afirmam valores que a sociedade reconhece como seus e dão visibilidade a sujeitos cuja contribuição costuma ser naturalizada. O 15 de outubro integra a cultura escolar brasileira há mais de seis décadas, desde o Decreto nº 52.682, de 1963, e está associado à primeira lei geral sobre o ensino elementar no Brasil, editada em 15 de outubro de 1827. A proposta preserva essa tradição e lhe dá conteúdo mais fiel à realidade da escola. A educação escolar não se realiza apenas pela docência. Ela depende também do trabalho de pedagogos, gestores, orientadores, supervisores e demais profissionais que a Lei de Diretrizes e Bases da Educação Nacional reconhece como profissionais da educação. Reunir todos esses trabalhadores na mesma homenagem e no mesmo feriado escolar traduz, no plano simbólico, o caráter coletivo do trabalho educativo. O substitutivo da Comissão de Educação resolve ainda a sobreposição que haveria com o Dia Nacional dos Profissionais da Educação, celebrado em 6 de agosto por força da Lei nº 13.054, de 2014. A solução, construída a partir da audiência pública e da sugestão do próprio autor, distingue as duas datas por sua finalidade. O 15 de outubro passa a ser data de homenagem conjunta a todos os educadores. O 6 de agosto passa a ser data de mobilização e de luta pela valorização dos profissionais não docentes, segmento historicamente menos visível nas políticas de carreira e remuneração. As duas datas, portanto, não se repetem, mas se complementam. No mérito cultural, a proposição é oportuna e merece acolhida, na forma do substitutivo aprovado pela Comissão de Educação. Pela Comissão de Constituição e Justiça e de Cidadania Quanto à constitucionalidade formal, a matéria insere-se na competência da União para legislar sobre diretrizes e bases da educação nacional (art. 22, XXIV, da Constituição Federal) e na competência concorrente para legislar sobre educação (art. 24, IX), cabendo ao Congresso Nacional dispor sobre ela (art. 48, caput). A iniciativa parlamentar é legítima, por não se tratar de matéria reservada a outro Poder (art. 61, caput), e a lei ordinária é a espécie normativa adequada. Quanto à constitucionalidade material, a proposição não ofende a autonomia dos entes federados nem a organização dos sistemas de ensino em regime de colaboração. O dia 15 de outubro já é reconhecido como feriado escolar em âmbito nacional desde 1963, e o projeto apenas confere status legal à data e amplia os homenageados. A medida não reduz a carga horária mínima anual nem o número mínimo de dias de efetivo trabalho escolar fixados no art. 24, I, da Lei nº 9.394, de 20 de dezembro de 1996, cabendo a cada sistema de ensino organizar seu calendário de modo a cumpri-los, como já faz em relação aos demais feriados e datas. Quanto à juridicidade, a proposição inova o ordenamento, é dotada de generalidade e harmoniza-se com a legislação vigente, em especial porque o substitutivo da Comissão de Educação altera expressamente a Lei nº 13.054, de 2014, eliminando a duplicidade de datas destinadas ao mesmo público. Quanto à técnica legislativa, o projeto e o substitutivo observam, em linhas gerais, a Lei Complementar nº 95, de 26 de fevereiro de 1998. Conclusão Ante o exposto, pela Comissão de Cultura, votamos pela aprovação do Projeto de Lei nº 3.965, de 2024, na forma do substitutivo adotado pela Comissão de Educação. Pela Comissão de Constituição e Justiça e de Cidadania, votamos pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.965, de 2024, e do substitutivo adotado pela Comissão de Educação.\" Assim, vamos valorizar todos os profissionais da educação no nosso País. Muito obrigada."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Secretaria da Mulher",

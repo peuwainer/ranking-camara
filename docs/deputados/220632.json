@@ -4,8 +4,8 @@
   "partido": "PT",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220632.jpg",
-  "score": 36.34,
-  "rank": 105,
+  "score": 38.09,
+  "rank": 80,
   "proposicoes": [
     {
       "id": 2652604,
@@ -96,6 +96,33 @@
       "ementa": "Dispõe sobre a incidência do Imposto sobre a Renda das Pessoas Físicas sobre lucros e dividendos distribuídos por pessoas jurídicas, altera as Leis nº 9.249, de 26 de dezembro de 1995, e nº 9.250, de 26 de dezembro de 1995, e dá outras providências.",
       "data": "2026-11-17T18:44",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654838"
+    },
+    {
+      "id": 2662700,
+      "tipo": "SBT",
+      "numero": 6,
+      "ano": 0,
+      "ementa": "Dispõe sobre a obrigatoriedade das empresas operadoras de loterias de cota fixa online e jogos online a destinarem datas anuais para a arrecadação exclusiva de recursos voltados à implementação de políticas de prevenção e tratamento do vício em jogos online, à promoção de campanhas educativas sobre os riscos associados ao uso inadequado dos jogos online, bem como sobre as regras de propaganda desses jogos.",
+      "data": "2026-12-08T10:36",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662700"
+    },
+    {
+      "id": 2662756,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990 (Lei Orgânica da Saúde), para regulamentar a aplicação das tecnologias de inteligência artificial na saúde e vedar a aplicação dessas ferramentas simulando de forma realista a atuação de profissionais de saúde.",
+      "data": "2026-12-08T12:02",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662756"
+    },
+    {
+      "id": 2662783,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Torna obrigatória a presença de profissionais fonoaudiólogos nas Unidades de Terapia Intensiva e Unidades de Cuidados Intermediários. Adulto, Pediátrica e Neonatal e dá outras providências.",
+      "data": "2026-12-08T12:26",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662783"
     }
   ],
   "discursos": [

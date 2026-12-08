@@ -4,8 +4,8 @@
   "partido": "PODE",
   "uf": "RR",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220540.jpg",
-  "score": 42.58,
-  "rank": 30,
+  "score": 45.5,
+  "rank": 20,
   "proposicoes": [
     {
       "id": 2653951,
@@ -213,6 +213,51 @@
       "ementa": "Dispõe sobre os padrões de qualidade, a segurança das informações e a reparação de danos decorrentes de falhas nos Serviços de Atendimento ao Consumidor das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, e altera a Lei nº 8.078, de 11 de setembro de 1990.",
       "data": "2026-12-07T15:11",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662551"
+    },
+    {
+      "id": 2662738,
+      "tipo": "PL",
+      "numero": 6164,
+      "ano": 2026,
+      "ementa": "Institui o Programa Nacional de Acesso, Excelência e Inovação em Oncologia – PNAEO, estabelece a Rede Nacional de Referência Oncológica, dispõe sobre a organização nacional da capacidade de alta complexidade em oncologia, cria mecanismos de redução do tempo de atenção ao paciente com câncer e estabelece fonte específica de financiamento para sua implantação e expansão.",
+      "data": "2026-12-08T11:20",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662738"
+    },
+    {
+      "id": 2662745,
+      "tipo": "PL",
+      "numero": 6165,
+      "ano": 2026,
+      "ementa": "Institui diretrizes nacionais para o desenvolvimento e a progressão funcional por mérito dos servidores e empregados públicos, estabelece critérios objetivos de avaliação de desempenho e dá outras providências.",
+      "data": "2026-12-08T11:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662745"
+    },
+    {
+      "id": 2662746,
+      "tipo": "PL",
+      "numero": 6166,
+      "ano": 2026,
+      "ementa": "Institui diretrizes nacionais para a avaliação orientada a resultados no estágio probatório dos servidores públicos, estabelece mecanismos de mensuração da evolução de desempenho, ganho de eficiência e rastreabilidade do processo avaliativo, e dá outras providências.",
+      "data": "2026-12-08T11:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662746"
+    },
+    {
+      "id": 2662747,
+      "tipo": "PL",
+      "numero": 6167,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 10.820, de 17 de dezembro de 2003, para estabelecer limite máximo para a taxa de juros remuneratórios nas operações de empréstimo e financiamento com desconto em folha de pagamento ou remuneração e adotar medidas destinadas à redução do custo do crédito para o trabalhador.",
+      "data": "2026-12-08T11:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662747"
+    },
+    {
+      "id": 2662748,
+      "tipo": "PL",
+      "numero": 6168,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 10.820, de 17 de dezembro de 2003, para estabelecer limite máximo para a taxa de juros remuneratórios nas operações de empréstimo e financiamento consignado contratadas por aposentados e pensionistas do Regime Geral de Previdência Social e por titulares do Benefício de Prestação Continuada, e para estabelecer medidas de proteção da renda dos beneficiários.",
+      "data": "2026-12-08T11:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662748"
     }
   ],
   "discursos": [],

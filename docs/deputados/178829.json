@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178829.jpg",
-  "score": 44.51,
-  "rank": 19,
+  "score": 46.26,
+  "rank": 17,
   "proposicoes": [
     {
       "id": 2659020,
@@ -177,6 +177,33 @@
       "ementa": "Institui normas gerais de integração operacional, delimitação de competências, controle interno e externo, corregedorias, ouvidorias, padronização tecnológica, auditoria, transparência e fiscalização das Polícias Municipais, no âmbito do Sistema Único de Segurança Pública – Susp, e dá outras providências.",
       "data": "2026-12-04T10:04",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662231"
+    },
+    {
+      "id": 2662686,
+      "tipo": "PL",
+      "numero": 6158,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para proibir a venda, a locação, a cessão e a disponibilização a crianças e adolescentes de jogos eletrônicos classificados como não recomendados para menores de 18 (dezoito) anos.",
+      "data": "2026-12-08T09:43",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662686"
+    },
+    {
+      "id": 2662692,
+      "tipo": "PL",
+      "numero": 6159,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 8.245, de 18 de outubro de 1991 (Lei do Inquilinato), para assegurar ao fiador o direito de ser informado da inadimplência do locatário e de propor a ação de despejo por falta de pagamento quando o locador permanecer inerte.",
+      "data": "2026-12-08T10:02",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662692"
+    },
+    {
+      "id": 2662696,
+      "tipo": "PL",
+      "numero": 6160,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 8.245, de 18 de outubro de 1991 (Lei do Inquilinato), e a Lei nº 8.009, de 29 de março de 1990, para extinguir a fiança como modalidade de garantia nos contratos de locação de imóvel urbano.",
+      "data": "2026-12-08T10:22",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662696"
     }
   ],
   "discursos": [],

@@ -4,9 +4,19 @@
   "partido": "PL",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220620.jpg",
-  "score": 33.25,
-  "rank": 185,
-  "proposicoes": [],
+  "score": 33.84,
+  "rank": 171,
+  "proposicoes": [
+    {
+      "id": 2662724,
+      "tipo": "PL",
+      "numero": 6161,
+      "ano": 2026,
+      "ementa": "Institui a Lei Orgânica Nacional das Polícias Municipais - LONPM, estabelece normas gerais sobre sua criação, organização, funcionamento, garantias, direitos, deveres e plano de carreira, disciplina o ingresso por concurso público e a regra de transição para transformação de cargos das guardas municipais, define as atribuições de policiamento ostensivo e comunitário e de proteção de bens e serviços, regula o porte de arma de fogo com alteração da Lei nº 10.826, de 22 de dezembro de 2003, e dá outras providências.",
+      "data": "2026-12-08T11:12",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662724"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {
