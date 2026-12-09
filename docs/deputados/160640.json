@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160640.jpg",
-  "score": 32.19,
-  "rank": 229,
+  "score": 31.02,
+  "rank": 216,
   "proposicoes": [
     {
       "id": 2653816,
@@ -26,7 +26,15 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659310"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-08T17:04",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. EROS BIONDINI (PL - MG. Pela ordem. Sem revisão do orador.) - Sr. Presidente, estamos acompanhando, com atenção e esperança, a votação da aplicação da dosimetria da pena no Supremo Tribunal Fede",
+      "transcricao": "O SR. EROS BIONDINI (PL - MG. Pela ordem. Sem revisão do orador.) - Sr. Presidente, estamos acompanhando, com atenção e esperança, a votação da aplicação da dosimetria da pena no Supremo Tribunal Federal. Depois de tanta luta, tanta tristeza e mortes, nós estamos com grande expectativa de que toda essa dor esteja chegando ao fim. Esperamos que, nos próximos dias, essa lei seja de fato aplicada e que os nossos irmãos que estão hoje privados de liberdade possam passar o Natal com entes queridos. Eu inclusive protocolei no Ministério da Justiça uma manifestação solicitando que os presos do 8 de Janeiro sejam incluídos no indulto de Natal. Muitos deles têm enfermidades, correm risco de vida e não suportam mais tanto tempo na prisão. Não posso deixar de fazer justiça ao Relator, o Deputado Paulinho da Força, que me ouviu durante a elaboração do relatório e acolheu as minhas sugestões. Deixo aqui o meu registro, Presidente, e peço que esta manifestação conste também no programa A Voz do Brasil. Muito obrigado."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Representação Brasileira no Parlamento do Mercosul",

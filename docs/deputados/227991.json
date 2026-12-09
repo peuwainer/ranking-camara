@@ -4,9 +4,19 @@
   "partido": "PL",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/227991.jpg",
-  "score": 30.44,
-  "rank": 293,
-  "proposicoes": [],
+  "score": 29.64,
+  "rank": 284,
+  "proposicoes": [
+    {
+      "id": 2663248,
+      "tipo": "EMP",
+      "numero": 4,
+      "ano": 0,
+      "ementa": "Acrescenta dispositivo ao Projeto de Lei nº 6.155, de 2026, para assegurar a transparência do repasse econômico da CIDE-Digital e estabelecer regras relativas à sua inclusão na base de cálculo de tributos.",
+      "data": "2026-12-08T20:53",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663248"
+    }
+  ],
   "discursos": [
     {
       "data": "2026-12-02T15:48",

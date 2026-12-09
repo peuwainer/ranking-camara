@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178946.jpg",
-  "score": 39.16,
-  "rank": 60,
+  "score": 37.33,
+  "rank": 58,
   "proposicoes": [
     {
       "id": 2652524,
@@ -18,6 +18,13 @@
     }
   ],
   "discursos": [
+    {
+      "data": "2026-12-08T17:16",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "A SRA. SORAYA SANTOS (PL - RJ. Pela ordem. Sem revisão da oradora.) - Deputado Charles Fernandes, é muito bom poder subir a esta tribuna para falar da produção da Casa. Eu não consegui chegar a tempo,",
+      "transcricao": "A SRA. SORAYA SANTOS (PL - RJ. Pela ordem. Sem revisão da oradora.) - Deputado Charles Fernandes, é muito bom poder subir a esta tribuna para falar da produção da Casa. Eu não consegui chegar a tempo, mas a equipe da Taquigrafia acabou de lançar um manual padronizando textos  aquilo que é necessário, porque aqui nós elaboramos leis e temos de ter uma redação mínima, padronizada. A Juliana acabou de lançar, neste exato momento, um livro que não é para ficar na prateleira, mas para ser consultado, para melhorar as indicações e os ofícios. Aqui é uma Casa Legislativa, Deputado Bohn Gass. Eu subo a esta tribuna para lhe dar os parabéns! Lembro-me, Deputado Charles, de que, quando fui 1ª Secretária desta Casa, eu criei um prêmio de inovação, de produção de melhoria funcional, para dar visibilidade a quem está na nossa retaguarda. Se estivéssemos hoje ainda com esse prêmio, com certeza esse manual estaria sendo lançado na disputa. Então, eu subo a esta tribuna apenas para dar parabéns por mais essa obra, para ajudar a que todos nós possamos ter uma linguagem mínima, digna de um Parlamento brasileiro. Muito obrigada, Deputado."
+    },
     {
       "data": "2026-12-03T13:56",
       "fase": "Ordem do Dia",
@@ -216,6 +223,12 @@
       "sigla": "SUBPL657",
       "cargo": "Titular",
       "desde": "2026-07-23T00:00"
+    },
+    {
+      "nome": "Comissão de Previdência, Assistência Social, Infância, Adolescência e Família",
+      "sigla": "CPASF",
+      "cargo": "Suplente",
+      "desde": "2026-12-09T00:00"
     },
     {
       "nome": "Subcomissão Especial destinada a “debater e apresentar sugestões ao setor de estética e aprimorar suas relações trabalhistas”",

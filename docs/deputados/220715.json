@@ -4,8 +4,8 @@
   "partido": "REPUBLICANOS",
   "uf": "AM",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220715.jpg",
-  "score": 36.58,
-  "rank": 103,
+  "score": 35.76,
+  "rank": 80,
   "proposicoes": [
     {
       "id": 2652676,
@@ -78,6 +78,33 @@
       "ementa": "Esta lei determina que os cuidados com a saúde mental das pessoas só poderão ser exercidos por profissional com curso superior nas áreas de psicologia e psiquiatria e dá outras providências.",
       "data": "2026-12-08T13:34",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662819"
+    },
+    {
+      "id": 2662995,
+      "tipo": "EMP",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera dispositivos do Substitutivo ao Projeto de Lei nº 4.309, de 2021, para aperfeiçoar as disposições relativas à compatibilização entre a infraestrutura urbana, a arborização e a proteção da paisagem urbana.",
+      "data": "2026-12-08T17:00",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662995"
+    },
+    {
+      "id": 2663648,
+      "tipo": "EMP",
+      "numero": 8,
+      "ano": 0,
+      "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+      "data": "2026-12-09T11:56",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663648"
+    },
+    {
+      "id": 2663719,
+      "tipo": "PLP",
+      "numero": 341,
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 101, de 4 de maio de 2000, para instituir mecanismos de revisão, redução e controle das despesas administrativas da União, com estabelecimento de metas de economia fiscal e racionalização do gasto público.",
+      "data": "2026-12-09T13:48",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663719"
     }
   ],
   "discursos": [],

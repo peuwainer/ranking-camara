@@ -4,10 +4,117 @@
   "partido": "MDB",
   "uf": "AM",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220713.jpg",
-  "score": 29.67,
-  "rank": 335,
-  "proposicoes": [],
+  "score": 33.57,
+  "rank": 134,
+  "proposicoes": [
+    {
+      "id": 2662984,
+      "tipo": "PL",
+      "numero": 6181,
+      "ano": 2026,
+      "ementa": "Institui o Programa Nacional de Água Potável e Saneamento Básico para Comunidades Ribeirinhas, destinado à implantação de sistemas adaptados às características geográficas, ambientais e sociais da Amazônia.",
+      "data": "2026-12-08T16:29",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662984"
+    },
+    {
+      "id": 2662990,
+      "tipo": "PL",
+      "numero": 6184,
+      "ano": 2026,
+      "ementa": "Institui o Programa Nacional de Saúde Ribeirinha da Amazônia, destinado a ampliar e garantir o acesso integral aos serviços de saúde das populações ribeirinhas, especialmente nas comunidades isoladas do Estado do Amazonas.",
+      "data": "2026-12-08T16:43",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662990"
+    },
+    {
+      "id": 2662991,
+      "tipo": "PL",
+      "numero": 6185,
+      "ano": 2026,
+      "ementa": "Dispõe sobre acessibilidade e permanência de estudantes com deficiência na educação superior",
+      "data": "2026-12-08T16:47",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662991"
+    },
+    {
+      "id": 2663030,
+      "tipo": "PL",
+      "numero": 6188,
+      "ano": 2026,
+      "ementa": "Dispõe sobre a educação de jovens e adultos com deficiência e a transição para o trabalho.",
+      "data": "2026-12-08T17:08",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663030"
+    },
+    {
+      "id": 2663031,
+      "tipo": "PL",
+      "numero": 6189,
+      "ano": 2026,
+      "ementa": "Dispõe sobre o ensino de Libras na comunidade escolar e a oferta de tradutores e intérpretes.",
+      "data": "2026-12-08T17:18",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663031"
+    },
+    {
+      "id": 2663038,
+      "tipo": "PL",
+      "numero": 6191,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 10.880/2004 para assegurar transporte escolar acessível.",
+      "data": "2026-12-08T17:19",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663038"
+    },
+    {
+      "id": 2663041,
+      "tipo": "PL",
+      "numero": 6192,
+      "ano": 2026,
+      "ementa": "Dispõe sobre o acesso de estudantes com deficiência a tecnologia assistiva e a materiais didáticos acessíveis.",
+      "data": "2026-12-08T17:21",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663041"
+    },
+    {
+      "id": 2663044,
+      "tipo": "PL",
+      "numero": 6193,
+      "ano": 2026,
+      "ementa": "Institui o Plano de Acessibilidade Escolar nas instituições de educação básica.",
+      "data": "2026-12-08T17:24",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663044"
+    },
+    {
+      "id": 2663048,
+      "tipo": "PL",
+      "numero": 6194,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.394/1996 para incluir a educação inclusiva na formação docente",
+      "data": "2026-12-08T17:27",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663048"
+    },
+    {
+      "id": 2663051,
+      "tipo": "PL",
+      "numero": 6195,
+      "ano": 2026,
+      "ementa": "Institui o Programa Nacional de Apoio ao Estudante com Deficiência nas instituições públicas de ensino, em todos os níveis e modalidades educacionais.",
+      "data": "2026-12-08T17:28",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663051"
+    },
+    {
+      "id": 2663053,
+      "tipo": "PL",
+      "numero": 6196,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.146/2015 para disciplinar a oferta do profissional de apoio escolar.",
+      "data": "2026-12-08T17:30",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663053"
+    }
+  ],
   "discursos": [
+    {
+      "data": "2026-12-08T15:28",
+      "fase": "Breves Comunicações",
+      "tipo": "BREVES COMUNICAÇÕES",
+      "resumo": "O SR. SAULLO VIANNA (Bloco/MDB - AM. Sem revisão do orador.) - Boa tarde, Sr. Presidente, todos os Colegas presentes aqui nesta sessão da Câmara dos Deputados. Presidente, hoje eu venho aqui trazer um",
+      "transcricao": "O SR. SAULLO VIANNA (Bloco/MDB - AM. Sem revisão do orador.) - Boa tarde, Sr. Presidente, todos os Colegas presentes aqui nesta sessão da Câmara dos Deputados. Presidente, hoje eu venho aqui trazer um assunto que está sendo debatido hoje, tanto aqui na Câmara dos Deputados, como no Senado, referente à questão do ajuste fiscal. O governo federal tem tentado buscar soluções para poder diminuir as despesas, diminuir o tamanho da máquina pública, para que esses compromissos assumidos possam caber no orçamento para o ano de 2027. Porém, é muito importante que a gente fale não apenas do que está acontecendo com o orçamento da União, mas também com o orçamento tanto dos governos estaduais como dos governos municipais. Compromissos ora assumidos de contratos por processo licitatório, empenho, assinatura de contrato, execução do serviço estão sem pagamento. Eu recebi várias denúncias de fornecedores da prefeitura da cidade de Manaus, que estão há seis, sete, até oito meses sem receber o serviço prestado para a prefeitura. Na Secretaria de Educação, prestadores de serviços terceirizados que estão sem receber há seis meses, inclusive os trabalhadores que estão ali trabalhando todos os meses, principalmente limpando as escolas, fornecendo a merenda, que não têm recebido o seu pagamento porque as empresas não têm recebido da prefeitura; inclusive, não conseguiram pagar a primeira parcela do 13º dos seus trabalhadores. O mesmo acontece com as empresas que fornecem serviços e também fazem locação para a Secretaria de Limpeza Pública da Prefeitura de Manaus. Já está acontecendo uma descontinuidade de serviço e esses trabalhadores que executam todo dia o seu trabalho também não estão recebendo. Assim também como chegam as denúncias da saúde, chegam as denúncias também da Secretaria de Comunicação, que não vem pagando os veículos de comunicação que prestaram serviços para a Prefeitura de Manaus. É preciso ter responsabilidade com os recursos públicos; é preciso ter também responsabilidade com os serviços assumidos, com os compromissos assumidos, porque existe uma cadeia de pessoas que trabalham, que prestam os seus serviços, que entregam ali, dia a dia, o seu trabalho, esperando no final do mês poder receber. E essas pessoas não estão recebendo porque a prefeitura está faltando com o compromisso para o pagamento dos fornecedores, e isso tem prejudicado a economia da cidade de Manaus como um todo. Nós estamos às vésperas do fim do ano, às vésperas do Natal, quando as pessoas esperam para receber o seu 13º, para poder comprar o presente da sua família, a sua ceia de Natal, e elas estão sem receber os seus pagamentos por conta da irresponsabilidade da prefeitura em pagar os seus fornecedores. Isso tem gerado um efeito cascata e tem prejudicado muito a economia da cidade de Manaus. Eu vou apresentar o requerimento à Prefeitura de Manaus para que ela apresente quais são os fornecedores que estão em dívida e o por quê. Recentemente, a Prefeitura de Manaus recebeu 600 milhões de reais de empréstimo justamente para poder pagar dívidas e para poder fazer investimento na cidade de Manaus, e essas duas coisas não estão acontecendo  nem os investimentos, e muito menos o pagamento assumido com os fornecedores que prestaram seus serviços e que têm hoje funcionários prejudicados. Muito obrigado, Sr. Presidente, pela sua benevolência. Eu peço que compartilhe este pronunciamento no programa A Voz do Brasil."
+    },
     {
       "data": "2026-12-02T16:20",
       "fase": "Breves Comunicações",

@@ -4,9 +4,19 @@
   "partido": "PL",
   "uf": "CE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220661.jpg",
-  "score": 30.43,
-  "rank": 302,
-  "proposicoes": [],
+  "score": 29.68,
+  "rank": 281,
+  "proposicoes": [
+    {
+      "id": 2663146,
+      "tipo": "PL",
+      "numero": 6197,
+      "ano": 2026,
+      "ementa": "Altera a denominação da Barragem Fronteiras, localizada no Município de Crateús, no Estado do Ceará.",
+      "data": "2026-12-08T18:49",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663146"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {

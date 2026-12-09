@@ -4,9 +4,19 @@
   "partido": "UNIÃO",
   "uf": "PR",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220685.jpg",
-  "score": 30.85,
-  "rank": 281,
-  "proposicoes": [],
+  "score": 28.91,
+  "rank": 320,
+  "proposicoes": [
+    {
+      "id": 2663675,
+      "tipo": "PL",
+      "numero": 6208,
+      "ano": 2026,
+      "ementa": "Institui a Política Nacional de Atenção Integral às Pessoas com Malformação de Chiari (Arnold-Chiari) e estabelece diretrizes para o diagnóstico, tratamento, reabilitação e inclusão social",
+      "data": "2026-12-09T11:53",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663675"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {

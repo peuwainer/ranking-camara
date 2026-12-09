@@ -4,9 +4,19 @@
   "partido": "PRD",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204494.jpg",
-  "score": 26.84,
-  "rank": 412,
-  "proposicoes": [],
+  "score": 25.29,
+  "rank": 419,
+  "proposicoes": [
+    {
+      "id": 2663409,
+      "tipo": "PL",
+      "numero": 6204,
+      "ano": 2026,
+      "ementa": "Proíbe a utilização de animais vivos na produção de programas audiovisuais do gênero reality show.",
+      "data": "2026-12-09T09:14",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663409"
+    }
+  ],
   "discursos": [
     {
       "data": "2026-11-11T19:12",

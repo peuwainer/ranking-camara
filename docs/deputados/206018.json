@@ -4,8 +4,8 @@
   "partido": "PSOL",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/206018.jpg",
-  "score": 42.21,
-  "rank": 38,
+  "score": 39.48,
+  "rank": 40,
   "proposicoes": [
     {
       "id": 2653944,
@@ -125,7 +125,15 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662695"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-08T21:04",
+      "fase": "Ordem do Dia",
+      "tipo": "OUTROS",
+      "resumo": "A SRA. CÉLIA XAKRIABÁ (Bloco/PSOL - MG. Sem revisão da oradora.) - Sr. Presidente, nós estamos aqui, os brigadistas estão aqui, e o Brasil está nos olhando agora. Neste momento, a esta hora da noite, ",
+      "transcricao": "A SRA. CÉLIA XAKRIABÁ (Bloco/PSOL - MG. Sem revisão da oradora.) - Sr. Presidente, nós estamos aqui, os brigadistas estão aqui, e o Brasil está nos olhando agora. Neste momento, a esta hora da noite, às 21h04min, acaba de ser confirmada a primeira morte em Santarém por complicações respiratórias decorrentes das queimadas naquela região. Foi assim com os Maxakali, foi assim lá no Nordeste brasileiro, companheira Deputada Sônia Guajajara. E, neste momento, nesta Casa, onde muitas vezes usamos ternos coloridos, cinza  às vezes, eu visto verde; outros vestem azul, companheiro Túlio Gadêlha , todo mundo está aqui em nome daqueles que não desistiram de vestir a camisa verde e amarela, mesmo no futebol brasileiro, para quem defende o verdadeiro verde da Amazônia, do Cerrado, da Caatinga, do Pampa, do Pantanal e da Mata Atlântica. Nós sabemos que o Ministério do Meio Ambiente teve um papel fundamental. Nós sabemos que a mobilização que levou esta Casa a assinar o requerimento com 381 assinaturas  isso significa que, independentemente da sigla partidária, 74% dos Parlamentares apoiaram a iniciativa  contou com V.Exa. também, Sr. Presidente, a quem agradeço. Hoje, essa mobilização foi realizada juntamente com a nossa Deputada, sempre Ministra, Marina Silva, o Deputado Airton Faleiro, que vai relatar essa matéria, e o Deputado Nilto Tatto. Nós podemos ter religiões diferentes, podemos ter interesses diferentes, mas a verdade é que compartilhamos o mesmo Brasil e não temos outro planeta. Brigadistas florestais de todo o Brasil, hoje esta Casa lhes dá uma resposta. Nós, Parlamentares, ganhamos 43 mil reais, mas os brigadistas ganham 40 reais. Quarenta graus é também uma temperatura que ninguém suporta. E vocês sabiam que, para apagar fogo, eles enfrentam temperaturas de 400 graus? Então, vocês são verdadeiros heróis, e heróis a gente tem que reconhecer enquanto estão vivos."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Comissão Externa destinada a fiscalizar os rompimentos de barragens, em especial acompanhar a repactuação do acordo de Mariana e a reparação do crime de Brumadinho",

@@ -4,8 +4,8 @@
   "partido": "PP",
   "uf": "RS",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204406.jpg",
-  "score": 37.14,
-  "rank": 92,
+  "score": 35.04,
+  "rank": 102,
   "proposicoes": [
     {
       "id": 2652222,
@@ -98,7 +98,15 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661591"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-08T20:24",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. PEDRO WESTPHALEN (Bloco/PP - RS. Pela ordem. Sem revisão do orador.) - Presidente, quero salientar a importância deste Parlamento. Deputada Adriana Ventura, V.Exa. foi uma gigante na construção ",
+      "transcricao": "O SR. PEDRO WESTPHALEN (Bloco/PP - RS. Pela ordem. Sem revisão do orador.) - Presidente, quero salientar a importância deste Parlamento. Deputada Adriana Ventura, V.Exa. foi uma gigante na construção deste projeto, que vai trazer avanços imensos para o nosso País. Trata-se de uma construção de oposição e situação, com a participação do Ministério. Quero salientar que Ana Estela foi uma gigante no Ministério, mas V.Exa. foi incansável em nos mobilizar, nos motivar e trazer argumentos para que este Parlamento contribuísse mais uma vez decisivamente para esse avanço na saúde brasileira. Parabéns, Deputada Adriana! Parabéns ao Parlamento! Muito obrigado, Presidente, pela oportunidade de agradecer a esses agentes, de oposição e de situação, que construíram esse momento para o nosso País."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Comissão Externa destinada a elaborar propostas para analisar o enfrentamento da tuberculose como compromisso internacional para a eliminação desta doença como problema de saúde pública até o ano de 2030, conforme preconizado pela Organização das Nações Unidas (ONU)",

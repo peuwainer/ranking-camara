@@ -4,9 +4,19 @@
   "partido": "PSDB",
   "uf": "TO",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220544.jpg",
-  "score": 14.67,
-  "rank": 503,
-  "proposicoes": [],
+  "score": 15.28,
+  "rank": 502,
+  "proposicoes": [
+    {
+      "id": 2663302,
+      "tipo": "SBT",
+      "numero": 2,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 9.637, de 15 de maio de 1998, para determinar que, no mínimo, 10% (dez por cento) da força de trabalho empregada em contratos de gestão celebrados por organizações sociais de saúde (OSS) seja destinada ao primeiro emprego de auxiliares de enfermagem, técnicos de enfermagem e enfermeiros.",
+      "data": "2026-12-09T07:21",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663302"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {

@@ -4,8 +4,8 @@
   "partido": "PCdoB",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/74848.jpg",
-  "score": 46.69,
-  "rank": 14,
+  "score": 44.0,
+  "rank": 15,
   "proposicoes": [
     {
       "id": 2653944,
@@ -132,9 +132,41 @@
       "ementa": "Institui a Política Nacional de Convivência Sociocultural e Economia Solidária (PNCS).",
       "data": "2026-12-02T20:37",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661732"
+    },
+    {
+      "id": 2663022,
+      "tipo": "EMP",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "“Dispõe sobre a interoperabilidade de dados em saúde no âmbito do Sistema Único de Saúde – SUS, a Rede Nacional de Dados em Saúde – RNDS, as Plataformas SUS Digital e dá outras providências.”",
+      "data": "2026-12-08T17:29",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663022"
+    },
+    {
+      "id": 2663023,
+      "tipo": "EMP",
+      "numero": 2,
+      "ano": 0,
+      "ementa": "“Dispõe sobre a interoperabilidade de dados em saúde no âmbito do Sistema Único de Saúde – SUS, a Rede Nacional de Dados em Saúde – RNDS, as Plataformas SUS Digital e dá outras providências.”",
+      "data": "2026-12-08T17:29",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663023"
     }
   ],
   "discursos": [
+    {
+      "data": "2026-12-08T20:20",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "A SRA. JANDIRA FEGHALI (Bloco/PCdoB - RJ. Pela ordem. Sem revisão da oradora.) - Sr. Presidente, eu relatei este projeto na Comissão de Ciência, Tecnologia e Inovação. Ele chegou do Senado apenas prop",
+      "transcricao": "A SRA. JANDIRA FEGHALI (Bloco/PCdoB - RJ. Pela ordem. Sem revisão da oradora.) - Sr. Presidente, eu relatei este projeto na Comissão de Ciência, Tecnologia e Inovação. Ele chegou do Senado apenas propondo um cartão digital. E nós conseguimos, em conversa com a Secretária Ana Estela, do Ministério da Saúde, transformar esse projeto na Rede Nacional de Dados do SUS, que hoje, inclusive, tem tecnologia própria, tem mais de 5 bilhões de dados, o que é um avanço muito importante. Mas precisávamos exatamente fazer a rede. Quando o projeto chegou à Comissão de Saúde, a Deputada Adriana assumiu a relatoria. O diálogo foi intenso durante todos esses meses. De fato, é preciso elogiar a capacidade de diálogo da Deputada Adriana, a contribuição do Deputado Pedro Westphalen e do próprio Ministério da Saúde. Eu pude acompanhar esse processo com as equipes, com as nossas equipes, nesse debate. Então, é um imenso avanço conseguirmos votar isso. Nós ficamos com um ponto de ajuste, e a Deputada Adriana não pôde agora acatar a emenda, que é exatamente o art. 30, o artigo da governança sobre essa rede. É muito importante que a coordenação seja do Ministério e que essa governança componha, de fato, a academia, o setor privado, o setor público, todos aqueles que participam da coleta e do banco de dados. Essa governança precisava ser fundamentalmente do Ministério da Saúde, e essa composição interfederativa deveria ter um caráter de compor sem uma deliberação. A federação orienta o voto \"sim\", apesar da não aceitação da emenda, porque consideramos que é um avanço este projeto ser aprovado na Câmara dos Deputados. Ele, aliás, voltará ao Senado, e tenho certeza de que lá também será aprovado, para o avanço desse grande banco de dados, com uma organização sistematizada após essa aprovação aqui do projeto lei. A federação vota \"sim\". Muito obrigada, Presidente."
+    },
+    {
+      "data": "2026-12-08T19:16",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "A SRA. JANDIRA FEGHALI (Bloco/PCdoB - RJ. Pela ordem. Sem revisão da oradora.) - Presidente, o Governo orienta a favor da urgência, entendendo que o mérito deve entrar na pauta de amanhã, mas entenden",
+      "transcricao": "A SRA. JANDIRA FEGHALI (Bloco/PCdoB - RJ. Pela ordem. Sem revisão da oradora.) - Presidente, o Governo orienta a favor da urgência, entendendo que o mérito deve entrar na pauta de amanhã, mas entendendo também que esse projeto não pode ter polêmica na sociedade, porque se trata, de fato, de taxa o andar de cima, que hoje não paga. A Cide-Digital, inclusive, é fruto de um projeto de um Deputado da bancada do PCdoB, o Deputado Márcio Jerry. Esse projeto já tramita nesta Câmara faz algum tempo. Além disso, vai tributar banco, vai tributar pessoa física do agro que ganha mais de 600 mil reais por ano e vai tributar, de fato, quem ganha e não paga, como as big techs, que são absolutamente lucrativas. A gente não pode isentar o Imposto de Renda de quem recebe até 5 mil reais e não compensar com quem não paga, que é do andar de cima, que ganha muito e não paga nada. Eu sei que muita gente aqui defende essa turma, mas a sociedade brasileira quer fazer com que a receita aumente sobre o andar de cima. A orientação é \"sim\", Presidente."
+    },
     {
       "data": "2026-12-03T15:40",
       "fase": "Ordem do Dia",

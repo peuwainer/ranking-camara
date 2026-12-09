@@ -4,8 +4,8 @@
   "partido": "PSDB",
   "uf": "PE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160642.jpg",
-  "score": 31.86,
-  "rank": 240,
+  "score": 30.7,
+  "rank": 236,
   "proposicoes": [
     {
       "id": 2658938,
@@ -35,7 +35,15 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2658940"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-09T15:56",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. PASTOR EURICO (Bloco/PSDB - PE. Pela ordem. Sem revisão do orador.) - Nobre Presidente, Deputado Charles Fernandes, é uma honra ser presidido por V.Exa. neste momento. Eu quero aproveitar esta o",
+      "transcricao": "O SR. PASTOR EURICO (Bloco/PSDB - PE. Pela ordem. Sem revisão do orador.) - Nobre Presidente, Deputado Charles Fernandes, é uma honra ser presidido por V.Exa. neste momento. Eu quero aproveitar esta oportunidade para agradecer aos pares da Comissão de Constituição e Justiça. Hoje temos nesta Casa a aprovação de um projeto nosso que reconhece a cidade de Toritama, em Pernambuco, como a Capital Nacional dos Jeans. Essa é uma grande conquista não só para o Município, mas também para o Estado de Pernambuco. Eu agradeço a todos que deram o seu voto favorável. Agora, dependemos apenas do Senado. Para isso, pedimos o apoio dos nossos Senadores de Pernambuco e dos demais Senadores para que que possam aprovar e concretizar o reconhecimento da cidade de Toritama como Capital Nacional dos Jeans, no Estado de Pernambuco. Muito obrigado."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Representação Brasileira no Parlamento do Mercosul",

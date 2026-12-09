@@ -4,8 +4,8 @@
   "partido": "PODE",
   "uf": "PB",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160629.jpg",
-  "score": 30.38,
-  "rank": 310,
+  "score": 29.32,
+  "rank": 294,
   "proposicoes": [
     {
       "id": 2652482,
@@ -33,6 +33,15 @@
       "ementa": "Dê-se ao caput do § 4º e ao § 6º do art. 3º da Medida Provisória nº 1.399, de 4 de novembro de 2026, a seguinte redação, acrescentando-se ao § 4º o inciso VI e suprimindo-se o § 7º: “Art. 3º ...................................................................................................... ...................................................................................................... § 4º Para subsidiar o disposto no § 3º, a Secretaria Especial da Receita Federal do Brasil divulgará, até 31 de março de cada ano, as estimativas necessárias à determinação dos fatores de conversão, acompanhadas da respectiva memória de cálculo, observadas as seguintes diretrizes: ...................................................................................................... VI – as estimativas e a memória de cálculo que fundamentaram os fatores de conversão constantes dos Anexos IV e V serão divulgadas até 31 de janeiro de 2027. ...................................................................................................... § 6º As reduções previstas no § 3º e no art. 8º, § 3º, produzirão efeitos a partir da data prevista no ato que as estabelecer, e o seu impacto sobre a arrecadação será considerado na fixação da alíquota de referência da Contribuição Social sobre Bens e Serviços – CBS para o ano-calendário subsequente, nos termos dos arts. 352 a 359 da Lei Complementar nº 214, de 16 de janeiro de 2025. § 7º (Suprimido)” (NR)",
       "data": "2026-11-10T00:00",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652485"
+    },
+    {
+      "id": 2663834,
+      "tipo": "PL",
+      "numero": 6228,
+      "ano": 2026,
+      "ementa": "Denomina “Viaduto Engenheiro Mário Carneiro da Costa” o viaduto localizado no entroncamento da BR-230 com a BR-412, no Município de Pocinhos, Estado da Paraíba.",
+      "data": "2026-12-09T14:45",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663834"
     }
   ],
   "discursos": [],

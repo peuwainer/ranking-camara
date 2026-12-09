@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "SE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/165470.jpg",
-  "score": 33.72,
-  "rank": 177,
+  "score": 30.82,
+  "rank": 230,
   "proposicoes": [
     {
       "id": 2658892,
@@ -78,6 +78,15 @@
       "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
       "data": "2026-12-02T18:28",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661591"
+    },
+    {
+      "id": 2663248,
+      "tipo": "EMP",
+      "numero": 4,
+      "ano": 0,
+      "ementa": "Acrescenta dispositivo ao Projeto de Lei nº 6.155, de 2026, para assegurar a transparência do repasse econômico da CIDE-Digital e estabelecer regras relativas à sua inclusão na base de cálculo de tributos.",
+      "data": "2026-12-08T20:53",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663248"
     }
   ],
   "discursos": [],

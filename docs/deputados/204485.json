@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204485.jpg",
-  "score": 28.1,
-  "rank": 383,
+  "score": 27.74,
+  "rank": 363,
   "proposicoes": [
     {
       "id": 2655184,
@@ -24,9 +24,26 @@
       "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e para estabelecimento de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência Especial de Relevância Sistêmica, Livre Concorrência e Defesa do Consumidor em Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica.",
       "data": "2026-12-03T13:46",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661959"
+    },
+    {
+      "id": 2662942,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera os artigos 21 e 30 da Lei nº 8.935, de 18 de novembro de 1994, para resguardar direitos trabalhistas dos prepostos de serviços notariais e de registro.",
+      "data": "2026-12-08T15:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662942"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-08T15:56",
+      "fase": "Breves Comunicações",
+      "tipo": "BREVES COMUNICAÇÕES",
+      "resumo": "O SR. LUIZ CARLOS MOTTA (PL - SP. Sem revisão do orador.) - Sr. Presidente, Sras. e Srs. Deputados, quero registrar desta tribuna uma data muito especial: os 80 anos de fundação da CNTC  Confederação",
+      "transcricao": "O SR. LUIZ CARLOS MOTTA (PL - SP. Sem revisão do orador.) - Sr. Presidente, Sras. e Srs. Deputados, quero registrar desta tribuna uma data muito especial: os 80 anos de fundação da CNTC  Confederação Nacional dos Trabalhadores no Comércio, celebrados no dia 11 de novembro. Tenho a honra e a responsabilidade de presidir essa entidade, que representa cerca de doze milhões de trabalhadores nos setores do comércio, de bens e de serviços em todo o Brasil, por meio de 21 federações filiadas e oitocentos sindicatos. Ao longo de 8 décadas, a CNTC construiu uma história marcada pela defesa dos direitos dos trabalhadores, pela valorização profissional e pela luta por melhores condições de trabalho e qualidade de vida. Essa trajetória reúne conquistas históricas, como a regulamentação da profissão de comerciário, e segue firme diante dos desafios atuais, entre eles a luta pelo fim da escala 6 por 1, uma reivindicação importante para garantir mais qualidade de vida e dignidade aos trabalhadores. Como parte dessas comemorações dos 80 anos, no dia 11 de novembro de 2026, a CNTC lançou seu selo oficial comemorativo, uma homenagem histórica à representatividade e ao compromisso de uma entidade que tem a sua trajetória construída na luta coletiva. São 80 anos de história, de conquistas e de compromissos com quem movimenta a economia brasileira: os trabalhadores. E seguimos com a convicção que traduz a nossa identidade: \"A CNTC somos todos nós\". Parabéns à CNTC, às entidades filiadas e, especialmente, a todos os trabalhadores que fazem parte dessa história! Solicito, Sr. Presidente, que este manifesto seja divulgado no programa A Voz do Brasil."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Comissão de Saúde",

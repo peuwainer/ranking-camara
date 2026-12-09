@@ -4,8 +4,8 @@
   "partido": "REPUBLICANOS",
   "uf": "SE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220560.jpg",
-  "score": 28.7,
-  "rank": 363,
+  "score": 28.35,
+  "rank": 340,
   "proposicoes": [
     {
       "id": 2660070,
@@ -15,6 +15,24 @@
       "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação - LDB), para dispor sobre educação em tempo integral.",
       "data": "2026-11-25T18:45",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660070"
+    },
+    {
+      "id": 2663672,
+      "tipo": "PL",
+      "numero": 6207,
+      "ano": 2026,
+      "ementa": "Dispõe sobre a realização de campanhas promocionais e a concessão de descontos pelas plataformas digitais de intermediação de pedidos e entrega de alimentos, assegura a autonomia comercial dos estabelecimentos parceiros e veda práticas comerciais abusivas.",
+      "data": "2026-12-09T11:22",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663672"
+    },
+    {
+      "id": 2663719,
+      "tipo": "PLP",
+      "numero": 341,
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 101, de 4 de maio de 2000, para instituir mecanismos de revisão, redução e controle das despesas administrativas da União, com estabelecimento de metas de economia fiscal e racionalização do gasto público.",
+      "data": "2026-12-09T13:48",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663719"
     }
   ],
   "discursos": [

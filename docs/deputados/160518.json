@@ -4,8 +4,8 @@
   "partido": "PSD",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160518.jpg",
-  "score": 20.78,
-  "rank": 474,
+  "score": 21.55,
+  "rank": 467,
   "proposicoes": [
     {
       "id": 2652030,
@@ -42,6 +42,33 @@
       "ementa": "Parecer pela aprovação do Projeto de Lei n° 202, de 2026, na forma do substitutivo.",
       "data": "2026-11-23T16:29",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2658873"
+    },
+    {
+      "id": 2663514,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Parecer pela aprovação do Projeto de Lei nº 5.859, de 2025, e dos apensados Projetos de Lei nº 6.320, de 2025, nº 4.822, de 2026, e nº 5.431, na forma do substitutivo.",
+      "data": "2026-12-09T10:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663514"
+    },
+    {
+      "id": 2663722,
+      "tipo": "SBT",
+      "numero": 2,
+      "ano": 0,
+      "ementa": "CVO apresentada durante a reunião de 09/12/2026 ao PL 197/2026",
+      "data": "2026-12-09T13:53",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663722"
+    },
+    {
+      "id": 2663730,
+      "tipo": "SBT",
+      "numero": 3,
+      "ano": 0,
+      "ementa": "PRL 3 apresentado durante a reunião de 09/12/2026 ao PL 531/2026.",
+      "data": "2026-12-09T13:59",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663730"
     }
   ],
   "discursos": [],

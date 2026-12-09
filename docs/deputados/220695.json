@@ -4,8 +4,8 @@
   "partido": "REPUBLICANOS",
   "uf": "BA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220695.jpg",
-  "score": 40.03,
-  "rank": 54,
+  "score": 38.12,
+  "rank": 55,
   "proposicoes": [
     {
       "id": 2651416,
@@ -159,6 +159,33 @@
       "ementa": "Emenda ao PL nº 1425/2026 -Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha) para aprimorar os procedimentos nela previstos e ampliar a disponibilidade de dados para formulação de políticas públicas para coibir a violência doméstica e familiar contra a mulher.",
       "data": "2026-12-08T11:51",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662799"
+    },
+    {
+      "id": 2663251,
+      "tipo": "EMC",
+      "numero": 1,
+      "ano": 2026,
+      "ementa": "Emenda ao PL nº 3.407/2025 - Altera o art. 7º da Lei nº 9.250, de 26 de dezembro de 1995, para dispor sobre a avaliação periódica da legislação do imposto sobre a renda com base em seus impactos sobre a igualdade de gênero e raça.",
+      "data": "2026-12-08T18:45",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663251"
+    },
+    {
+      "id": 2663266,
+      "tipo": "EMC",
+      "numero": 1,
+      "ano": 2026,
+      "ementa": "Emenda ao PL nº 3.642/2026  -  Dispõe sobre as eleições nos conselhos federais e regionais de fiscalização do exercício profissional, estabelecendo a representação proporcional por chapas, a limitação de mandatos, a composição equitativa de gênero nas chapas e a transparência no financiamento das campanhas eleitorais.",
+      "data": "2026-12-08T18:52",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663266"
+    },
+    {
+      "id": 2663276,
+      "tipo": "EMC",
+      "numero": 1,
+      "ano": 2026,
+      "ementa": "Emenda ao PL nº 4.684/2025 - Altera a Lei 14.133, de 1º de abril de 2021, a Lei de Licitações e Contratos Administrativos, para instituir percentual mínimo de reserva de vagas para mulheres nas contratações de serviços contínuos com regime de dedicação exclusiva de mão de obra, priorizando a contratação de vítimas de violência doméstica e familiar.",
+      "data": "2026-12-08T18:56",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663276"
     }
   ],
   "discursos": [],

@@ -4,8 +4,8 @@
   "partido": "PT",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/162067.jpg",
-  "score": 23.23,
-  "rank": 458,
+  "score": 22.3,
+  "rank": 460,
   "proposicoes": [
     {
       "id": 2653944,
@@ -89,7 +89,15 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660533"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-08T15:20",
+      "fase": "Breves Comunicações",
+      "tipo": "BREVES COMUNICAÇÕES",
+      "resumo": "O SR. KIKO CELEGUIM (Bloco/PT - SP. Sem revisão do orador.) - Sr. Presidente, eu queria dividir com o Brasil uma questão muito importante que está incomodando muito a população do Estado de São Paulo.",
+      "transcricao": "O SR. KIKO CELEGUIM (Bloco/PT - SP. Sem revisão do orador.) - Sr. Presidente, eu queria dividir com o Brasil uma questão muito importante que está incomodando muito a população do Estado de São Paulo. Nós temos uma chaga naquele Estado cujo nome é Governador Tarcísio de Freitas. Ele chegou, em 2022, nos berços e nos braços do bolsonarismo, num discurso ideológico radical, sem absolutamente nenhuma proposta para o Estado. Ganhou a eleição sem sequer ter residido lá ou convivido com as dificuldades do povo paulista. Ele pegou a Sabesp, que era uma companhia de saneamento de maioria acionária do Estado, que tinha ações negociadas na Bolsa de Nova Iorque, compliance, espaço de investimento e gerava um grande lucro e dividendos para o Estado e para os seus acionistas. Mas ele, não satisfeito, resolveu vender essa companhia. E agora o povo de São Paulo está conseguindo enxergar, na prática, o que isso está significando na falta de serviço prestado para a sua gente. A companhia está na mão de poucos, ou seja, de fundos que agradam à Faria Lima. O Governador está reclamando que há um movimento ideológico no Estado fazendo uma crítica à privatização da Sabesp. Quero dizer ao Governador que isso é muito justo. Qual é o problema de você ter uma visão ideológica que vai de encontro a essa atrocidade que ele está promovendo contra o povo paulista? Não bastasse vender por 20% a menos do valor de mercado uma companhia que gerava superávit para o Estado e prestação de serviços de qualidade; não bastasse a Sabesp privatizada estar agora promovendo demissões e precarização  resultando em água suja e intervalos de dias e semanas sem abastecimento de água potável em algumas regiões do Estado , ele agora afirma que o Estado tem sido benéfico por não aumentar as contas de água como deveria. O que ele esquece de dizer é que o aumento não ocorre porque ele está utilizando a parte dos dividendos do Estado  recursos que deveriam ir para os cofres públicos e retornar ao povo em serviços de educação, saúde e infraestrutura  para remunerar a concessionária para não aumentar a conta de água. Esse capitalismo sem risco é um prato cheio para a Faria Lima e uma ação nefasta para os cofres e para o interesse do contribuinte de São Paulo. Desse jeito é fácil: o empresário não assume risco, privatiza com preço abaixo de mercado, precariza a companhia, não entrega o serviço prestado e ainda é recompensado abocanhando os dividendos que pertencem ao Estado para fechar as suas próprias contas. Por isso, vamos nos mobilizar para denunciar essa chaga que é Tarcísio de Freitas no Estado de São Paulo. No domingo, dia 13, na Avenida Paulista, o povo estará unido para se mobilizar contra tudo isso."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Comissão Externa destinada a acompanhar e monitorar as obras do túnel submerso Santos-Guarujá, projeto de infraestrutura e mobilidade lançado pelo Governo Federal, que visa promover a ligação seca dos Municípios de Santos e Guarujá, no litoral do Estado de São Paulo, por meio de passagem submersa sob o canal do Porto de Santos.",

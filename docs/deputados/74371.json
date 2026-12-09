@@ -4,8 +4,8 @@
   "partido": "PT",
   "uf": "GO",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/74371.jpg",
-  "score": 26.74,
-  "rank": 415,
+  "score": 24.32,
+  "rank": 433,
   "proposicoes": [
     {
       "id": 2653944,
@@ -80,7 +80,15 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659735"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-08T13:55",
+      "fase": "Encerramento",
+      "tipo": "DISCURSO ENCAMINHADO",
+      "resumo": "DISCURSO NA ÍNTEGRA ENCAMINHADO PELO SR. DEPUTADO RUBENS OTONI (SEM REGISTRO TAQUIGRÁFICO). Senhor Presidente, ilustres deputados e deputadas, povo brasileiro que nos acompanha pela TV Câmara e pelas ",
+      "transcricao": "DISCURSO NA ÍNTEGRA ENCAMINHADO PELO SR. DEPUTADO RUBENS OTONI (SEM REGISTRO TAQUIGRÁFICO). Senhor Presidente, ilustres deputados e deputadas, povo brasileiro que nos acompanha pela TV Câmara e pelas redes sociais, como presidente da Câmara Temática de Mobilidade Urbana da Frente Parlamentar Mista de Logística e Infraestrutura, a Frenlogi, venho a esta tribuna fazer uma reflexão sobre os avanços e os desafios que marcaram o ano de 2026 para o transporte público coletivo brasileiro. Foi um ano importante para a mobilidade urbana. Tivemos uma conquista histórica com a sanção da Lei nº 15.432, de 13 de junho de 2026, que instituiu o Marco Legal do Transporte Público Coletivo Urbano. Essa legislação representa um avanço na organização do setor e estabelece novas bases para enfrentar problemas que há muito comprometem a qualidade, o financiamento e a sustentabilidade dos sistemas de transporte. O novo marco legal reconhece o transporte público como serviço essencial e instrumento de desenvolvimento socioeconômico. Também fortalece diretrizes como a integração dos sistemas, a cooperação entre os entes federativos, a transparência, a melhoria da qualidade dos serviços e a diversificação das fontes de financiamento, reduzindo a dependência da tarifa paga pelo passageiro. Senhoras e senhores parlamentares, como já destacamos em outras oportunidades, essa conquista é resultado de um amplo processo de diálogo e construção coletiva, que envolveu o Congresso Nacional, o Governo Federal, estados, municípios, operadores, especialistas e entidades representativas do setor. Mas a aprovação dessa lei não encerra o trabalho. Ao contrário, inaugura uma nova etapa. Precisamos avançar no planejamento, na regulamentação e na reorganização dos sistemas. Em junho de 2027, o marco legal entrará em vigor e os gestores públicos e as operadoras dos sistemas precisam estar preparados para transformar as diretrizes legais em melhorias concretas para a população. Senhor Presidente, outro tema que ganhou grande relevância neste ano foi a valorização dos trabalhadores, com a promulgação da Emenda Constitucional nº 141, que estabelece o fim da escala 6x1 e amplia o período de descanso semanal. Trata-se de uma conquista social importante, que reconhece o direito ao descanso, à convivência familiar e ao lazer. Dentro desse contexto se insere a proposta apresentada pelo presidente Lula, por meio da PEC nº 18 de 2026, que busca instituir a gratuidade do transporte público coletivo urbano aos sábados, domingos e feriados em todo o País. Essa iniciativa merece ser debatida com atenção pelo Congresso Nacional. Conforme estudos já realizados, o transporte gratuito pode contribuir para reduzir barreiras econômicas e ampliar o acesso a essas oportunidades. Afinal, ampliar o tempo livre dos trabalhadores também significa criar condições para que possam usufruir da cidade, visitar familiares, frequentar parques, participar de atividades culturais e movimentar o comércio e os serviços locais. Nessa linha, precisamos reconhecer que uma política dessa dimensão exige estudos consistentes, fontes de financiamento compatíveis com seus custos e mecanismos que assegurem a qualidade e a continuidade dos serviços. Valorizar o trabalhador e ampliar o acesso ao transporte são objetivos que devem caminhar juntos com a garantia de condições adequadas para a prestação do serviço. Não podemos criar um benefício sem assegurar os recursos necessários para manter a oferta, a qualidade e a sustentabilidade dos sistemas. Senhoras e senhores, o ano de 2026 nos deixa avanços importantes, mas também uma agenda de responsabilidades. A mobilidade urbana precisa ser tratada como política de Estado, com planejamento, continuidade e diálogo entre os diferentes atores. Seguiremos contribuindo com esse debate, aproximando o Parlamento das entidades do setor, dos gestores públicos, dos trabalhadores e da sociedade civil, na busca de soluções que conciliem inclusão social, desenvolvimento econômico e qualidade dos serviços. Nosso compromisso é com um transporte público acessível, eficiente, sustentável e capaz de garantir a todos os brasileiros o direito de ir e vir. Obrigado."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Comissão Externa destinada a acompanhar e monitorar a conclusão das obras públicas paralisadas e inacabadas no país",

@@ -4,8 +4,8 @@
   "partido": "PODE",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220641.jpg",
-  "score": 36.36,
-  "rank": 107,
+  "score": 34.82,
+  "rank": 108,
   "proposicoes": [
     {
       "id": 2653286,
@@ -44,7 +44,15 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659906"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-08T20:16",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. RODRIGO GAMBALE (Bloco/PODE - SP. Pela ordem. Sem revisão do orador.) - Presidente, é uma honra poder ter assinado a urgência desse projeto, que eu também protocolei em 2023, o Projeto nº 3.409,",
+      "transcricao": "O SR. RODRIGO GAMBALE (Bloco/PODE - SP. Pela ordem. Sem revisão do orador.) - Presidente, é uma honra poder ter assinado a urgência desse projeto, que eu também protocolei em 2023, o Projeto nº 3.409, de 2023. É um grande avanço para a saúde no nosso País. É inadmissível pensar que até hoje, quando você vai até um médico, ele tenha que perguntar para você se você é alérgico a algo ou perguntar sobre o seu histórico de saúde; que a gente não tenha um prontuário único, um cartão que nos acompanhe por toda a nossa vida, com nosso histórico hospitalar. E eu tenho certeza de que esse projeto será um grande marco, um avanço, uma forma de economicidade para a saúde e uma referência para que se utilizem melhor os exames feitos no sistema público e no sistema privado, para que se utilizem melhor as consultas feitas. Eu tenho certeza de que ele trará um grande benefício para o nosso Brasil. Então, para mim, é uma honra, como Líder do blocão atualmente, poder assinar esse requerimento de urgência para que o projeto venha a plenário. É uma honra poder ter escrito, junto com a equipe da USP, em São Paulo, esse projeto em 2023 e agora poder votar favoravelmente, fazer a recomendação e pedir para que o bloco vote \"sim\" ao projeto de lei que, desde 2013, tramita aqui no Congresso. Muito obrigado, Presidente."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Comissão Externa destinada a elaborar propostas para analisar o enfrentamento da tuberculose como compromisso internacional para a eliminação desta doença como problema de saúde pública até o ano de 2030, conforme preconizado pela Organização das Nações Unidas (ONU)",

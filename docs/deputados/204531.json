@@ -4,9 +4,19 @@
   "partido": "PP",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204531.jpg",
-  "score": 32.58,
-  "rank": 215,
-  "proposicoes": [],
+  "score": 32.8,
+  "rank": 156,
+  "proposicoes": [
+    {
+      "id": 2663040,
+      "tipo": "EMP",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor sobre opção de cancelamento imediato em contratos de adesão com renovação automática.",
+      "data": "2026-12-08T17:34",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663040"
+    }
+  ],
   "discursos": [
     {
       "data": "2026-12-02T19:00",

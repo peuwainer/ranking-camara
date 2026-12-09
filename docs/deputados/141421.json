@@ -4,8 +4,8 @@
   "partido": "PP",
   "uf": "PE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/141421.jpg",
-  "score": 28.88,
-  "rank": 359,
+  "score": 29.0,
+  "rank": 318,
   "proposicoes": [
     {
       "id": 2655355,
@@ -24,6 +24,33 @@
       "ementa": "Disciplina a investigação e a persecução penal dos crimes praticados por organizações criminosas de atuação interestadual.",
       "data": "2026-12-01T17:32",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660953"
+    },
+    {
+      "id": 2662989,
+      "tipo": "PL",
+      "numero": 6183,
+      "ano": 2026,
+      "ementa": "Torna obrigatório o uso de receitas médicas com imagens e símbolos para facilitar a compreensão de administração dos medicamentos por pacientes com dificuldades de leitura ou de entendimento das orientações escritas, especialmente os atendidos pelo SUS.",
+      "data": "2026-12-08T16:42",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662989"
+    },
+    {
+      "id": 2663180,
+      "tipo": "PL",
+      "numero": 6199,
+      "ano": 2026,
+      "ementa": "Prevê que a capacidade laboral da pessoa com transtorno do espectro autista não impede a concessão do Benefício de Prestação Continuada.",
+      "data": "2026-12-08T19:42",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663180"
+    },
+    {
+      "id": 2663898,
+      "tipo": "EMP",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Institui o Dia Internacional de Conscientização e Combate ao Câncer Infantojuvenil, a ser celebrado anualmente no dia 22 de setembro, juntamente com a campanha do Setembro Dourado.",
+      "data": "2026-12-09T16:14",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663898"
     }
   ],
   "discursos": [],

@@ -4,8 +4,8 @@
   "partido": "MDB",
   "uf": "GO",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204412.jpg",
-  "score": 30.47,
-  "rank": 292,
+  "score": 28.32,
+  "rank": 344,
   "proposicoes": [
     {
       "id": 2655428,
@@ -24,6 +24,15 @@
       "ementa": "Dispõe sobre a promoção de ações de biotecnologia visando a substituição do uso de animais em pesquisas para testes de medicamentos e vacinas, e dá outras providências.",
       "data": "2026-11-18T18:52",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655460"
+    },
+    {
+      "id": 2663248,
+      "tipo": "EMP",
+      "numero": 4,
+      "ano": 0,
+      "ementa": "Acrescenta dispositivo ao Projeto de Lei nº 6.155, de 2026, para assegurar a transparência do repasse econômico da CIDE-Digital e estabelecer regras relativas à sua inclusão na base de cálculo de tributos.",
+      "data": "2026-12-08T20:53",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663248"
     }
   ],
   "discursos": [

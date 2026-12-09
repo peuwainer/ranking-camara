@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "RO",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178954.jpg",
-  "score": 22.06,
-  "rank": 467,
+  "score": 21.97,
+  "rank": 464,
   "proposicoes": [
     {
       "id": 2652006,
@@ -15,6 +15,15 @@
       "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
       "data": "2026-11-10T00:00",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652006"
+    },
+    {
+      "id": 2663381,
+      "tipo": "PL",
+      "numero": 6202,
+      "ano": 2026,
+      "ementa": "Altera as Leis nº 9.478, de 6 de agosto de 1997, nº 12.351, de 22 de dezembro de 2010, e nº 12.858, de 9 de setembro de 2013, para estabelecer a distribuição igualitária, entre os Estados da Região Norte, de parcela das receitas da União de royalties e de participação especial decorrentes da produção de petróleo e gás natural na Bacia Sedimentar da Foz do Amazonas.",
+      "data": "2026-12-09T08:19",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663381"
     }
   ],
   "discursos": [],
