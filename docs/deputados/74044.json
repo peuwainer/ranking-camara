@@ -4,9 +4,19 @@
   "partido": "REPUBLICANOS",
   "uf": "PB",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/74044.jpg",
-  "score": 28.34,
-  "rank": 341,
-  "proposicoes": [],
+  "score": 28.73,
+  "rank": 333,
+  "proposicoes": [
+    {
+      "id": 2664044,
+      "tipo": "PL",
+      "numero": 6236,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para estabelecer medidas de proteção aos ocupantes de veículos removidos.",
+      "data": "2026-12-09T18:27",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664044"
+    }
+  ],
   "discursos": [
     {
       "data": "2026-11-10T18:44",

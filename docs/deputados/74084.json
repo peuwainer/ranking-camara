@@ -4,27 +4,9 @@
   "partido": "PSD",
   "uf": "PA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/74084.jpg",
-  "score": 35.96,
-  "rank": 75,
+  "score": 35.44,
+  "rank": 82,
   "proposicoes": [
-    {
-      "id": 2651388,
-      "tipo": "PL",
-      "numero": 5794,
-      "ano": 2026,
-      "ementa": "Dispõe sobre medidas emergenciais destinadas à prevenção e ao enfrentamento dos incêndios florestais, da estiagem e da crise de abastecimento de água no Estado do Pará, e estabelece medidas de assistência às populações e de recuperação das áreas atingidas.",
-      "data": "2026-11-09T11:08",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2651388"
-    },
-    {
-      "id": 2651848,
-      "tipo": "SBT",
-      "numero": 1,
-      "ano": 0,
-      "ementa": "Reconhece a Harpa Cristã como manifestação da cultura nacional de natureza imaterial.",
-      "data": "2026-11-09T17:13",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2651848"
-    },
     {
       "id": 2656716,
       "tipo": "PL",
@@ -105,6 +87,15 @@
       "ementa": "Altera a Lei Complementar nº?200, de 30 de agosto de 2023, a Lei Complementar nº?176, de 29 de dezembro de 2020, a Lei Complementar nº?235, de 27 de agosto de 2026, a Lei Complementar nº?224, de 26 de dezembro de 2025, a Lei nº?11.540, de 12 de novembro de 2007, e a Lei nº?9.796, de 5 de maio de 1999, para conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico; e dá outras providências.",
       "data": "2026-11-23T19:44",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659005"
+    },
+    {
+      "id": 2664031,
+      "tipo": "EMP",
+      "numero": 26,
+      "ano": 0,
+      "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+      "data": "2026-12-09T18:26",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664031"
     }
   ],
   "discursos": [],

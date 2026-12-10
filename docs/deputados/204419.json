@@ -4,8 +4,8 @@
   "partido": "PODE",
   "uf": "GO",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204419.jpg",
-  "score": 28.45,
-  "rank": 336,
+  "score": 28.0,
+  "rank": 357,
   "proposicoes": [
     {
       "id": 2661959,
@@ -30,12 +30,6 @@
       "sigla": "CDHMIR",
       "cargo": "Titular",
       "desde": "2026-02-25T00:00"
-    },
-    {
-      "nome": "Comissão Mista de Planos, Orçamentos Públicos e Fiscalização",
-      "sigla": "CMO",
-      "cargo": "Suplente",
-      "desde": "2026-06-15T00:00"
     }
   ],
   "url_votacoes": "https://www.camara.leg.br/deputados/204419/votacoes-nominais-plenario/2026"

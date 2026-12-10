@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/198197.jpg",
-  "score": 30.77,
-  "rank": 233,
+  "score": 31.63,
+  "rank": 198,
   "proposicoes": [
     {
       "id": 2655649,
@@ -42,9 +42,26 @@
       "ementa": "Institui a Política Nacional Integrada de Autonomia Econômica, Empreendedorismo e Inserção Produtiva de Mulheres, denominada “Mulheres em Movimento”.",
       "data": "2026-12-02T21:20",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661746"
+    },
+    {
+      "id": 2664209,
+      "tipo": "PL",
+      "numero": 6239,
+      "ano": 2026,
+      "ementa": "Conceitua misoginia como conduta concreta de violência e de discriminação contra a mulher; altera a Lei nº 10.446, de 8 de maio de 2002, a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), e a Lei nº 14.541, de 3 de abril de 2023, para dispor sobre a investigação e o atendimento das vítimas de atos de misoginia; assegura as liberdades de manifestação do pensamento, de consciência, de crença e de culto; fortalece a família como núcleo de prevenção à violência doméstica e familiar; e garante o funcionamento ininterrupto das Delegacias Especializadas de Atendimento à Mulher.",
+      "data": "2026-12-10T11:05",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664209"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-09T16:12",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "A SRA. GREYCE ELIAS (PL - MG. Pela ordem. Sem revisão da oradora.) - Obrigada, Deputado Pastor Eurico, mais uma vez. Obrigada pela oportunidade. Eu também só quero deixar registrado aqui que nós temos",
+      "transcricao": "A SRA. GREYCE ELIAS (PL - MG. Pela ordem. Sem revisão da oradora.) - Obrigada, Deputado Pastor Eurico, mais uma vez. Obrigada pela oportunidade. Eu também só quero deixar registrado aqui que nós temos duas importantes pautas nesta semana. A proposta do ajuste fiscal, que não é ajuste, é tarifaço. Nós precisamos refletir sobre isso. Três novos projetos: um PL, uma PEC e um decreto, falando de ajuste, mas não tem ajuste, porque não tem corte de gastos. Infelizmente, o projeto enviado para esta Casa não corta privilégios, não tira benefícios, não diminui Ministérios e apenas faz com que o setor produtivo, mais uma vez, seja penalizado com mais impostos. Nós não podemos aceitar. Não é este o caminho. Os Três Poderes precisam dar a sua parcela de contribuição para o ajuste fiscal, e é isso que nós aguardamos e esperamos do Governo Federal. A segunda pauta é a Lei da Misoginia, PL nº 896, de 2023, está sendo debatida aqui na Casa, está na pauta de hoje, mas nós sabemos que esse projeto é péssimo para a nação brasileira, porque traz, mais uma vez, insegurança jurídica. Nós já temos a lei no enfrentamento ao racismo e não precisamos de uma nova lei. Assim como disse a Deputada anterior, nós estamos vivendo um momento em que o que está sendo debatido e discutido aqui é o fim das nossas liberdades. Nós protegemos as mulheres. A proteção das mulheres é inegociável, mas também precisamos garantir que a Constituição e as liberdades sejam respeitadas no Brasil. Então, vamos enfrentar, vamos debater e vamos mostrar que este não é o caminho. Não à misoginia! Sr. Presidente, peço que o meu pronunciamento seja divulgado nos meios de comunicação da Casa, em especial no programa A Voz do Brasil. Que Deus nos abençoe. Muito obrigada."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Secretaria da Mulher",

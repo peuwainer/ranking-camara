@@ -4,9 +4,19 @@
   "partido": "AVANTE",
   "uf": "BA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220703.jpg",
-  "score": 29.42,
-  "rank": 291,
-  "proposicoes": [],
+  "score": 30.32,
+  "rank": 253,
+  "proposicoes": [
+    {
+      "id": 2664066,
+      "tipo": "SBT",
+      "numero": 3,
+      "ano": 0,
+      "ementa": "Veda a intermediação obrigatória das agências de turismo nos casos de alteração ou cancelamento de passagens aéreas e serviços correlatos adquiridos de agências de turismo.",
+      "data": "2026-12-09T19:28",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664066"
+    }
+  ],
   "discursos": [
     {
       "data": "2026-11-24T16:04",
@@ -74,6 +84,12 @@
       "sigla": "CASP",
       "cargo": "Presidente",
       "desde": "2026-05-19T00:00"
+    },
+    {
+      "nome": "Comissão Mista de Planos, Orçamentos Públicos e Fiscalização",
+      "sigla": "CMO",
+      "cargo": "Suplente",
+      "desde": "2026-12-09T00:00"
     }
   ],
   "url_votacoes": "https://www.camara.leg.br/deputados/220703/votacoes-nominais-plenario/2026"

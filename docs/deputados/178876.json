@@ -4,8 +4,8 @@
   "partido": "MDB",
   "uf": "GO",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178876.jpg",
-  "score": 27.76,
-  "rank": 362,
+  "score": 28.39,
+  "rank": 341,
   "proposicoes": [
     {
       "id": 2663728,
@@ -15,6 +15,15 @@
       "ementa": "Acrescenta o art. 8º-A à Lei nº 8.080, de 19 de setembro de 1990, para dispor sobre a organização regional do transporte sanitário eletivo no âmbito do Sistema Único de Saúde.",
       "data": "2026-12-09T13:55",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663728"
+    },
+    {
+      "id": 2664132,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Parecer do relator apresentado ao Projeto de Lei nº 5.465, de 2025, que dá nova redação ao artigo 4º, da Lei nº 6.932, de 7 de julho de 1981, que dispõe sobre as atividades do médico-residente, para equiparar as condições financeiras, carga horária e o auxílio moradia do médico-residente ao médico bolsista do programa mais médicos.",
+      "data": "2026-12-10T08:32",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664132"
     }
   ],
   "discursos": [],

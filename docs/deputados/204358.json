@@ -4,10 +4,18 @@
   "partido": "REPUBLICANOS",
   "uf": "MS",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204358.jpg",
-  "score": 28.46,
-  "rank": 334,
+  "score": 28.91,
+  "rank": 323,
   "proposicoes": [],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-09T13:55",
+      "fase": "Encerramento",
+      "tipo": "DISCURSO ENCAMINHADO",
+      "resumo": "DISCURSO NA ÍNTEGRA ENCAMINHADO PELO SR. DEPUTADO BETO PEREIRA (SEM REGISTRO TAQUIGRÁFICO). Senhor Presidente, Senhoras e senhores deputados, Venho à tribuna para registrar um reconhecimento justo e p",
+      "transcricao": "DISCURSO NA ÍNTEGRA ENCAMINHADO PELO SR. DEPUTADO BETO PEREIRA (SEM REGISTRO TAQUIGRÁFICO). Senhor Presidente, Senhoras e senhores deputados, Venho à tribuna para registrar um reconhecimento justo e para prestar contas ao Mato Grosso do Sul. Ao longo dos meus mandatos, destinei ao Ministério da Justiça e Segurança Pública, por meio de emendas individuais e de bancada, milhões em recursos que chegaram ao nosso estado em forma de viaturas, equipamentos, armamento, motocicletas, tecnologia e infraestrutura. Eles reforçaram a Polícia Federal, a Polícia Rodoviária Federal, a Segurança Pública estadual e as guardas e secretarias de diversos municípios sul-mato-grossenses. Cada real se traduz em mais presença do Estado e mais proteção para quem vive e trabalha em nossas cidades e em nossa fronteira. Esse resultado só é possível porque há, em Brasília, quem execute com seriedade, agilidade e sensibilidade federativa. Por isso, quero enaltecer o trabalho do Ministro da Justiça, Wellington César Lima e Silva. Sua gestão tem sido marcada pelo diálogo com o Parlamento e pelo compromisso com a Segurança Pública, e tem dado resposta concreta aos estados. Quero destacar, de modo especial, a Diretora do Fundo Nacional de Segurança Pública, Camila Pintarelli. Com competência técnica, atenção e disponibilidade permanente, ela garantiu que os recursos saíssem do papel e chegassem a quem precisa. Seu trabalho é referência de eficiência na gestão pública. Com a criação do novo Ministério da Segurança Pública, é fundamental preservar a memória institucional e a experiência acumulada. Por isso, deixo registrada minha sugestão ao Governo Federal: que a Doutora Camila Pintarelli seja mantida à frente da Diretoria do Fundo Nacional de Segurança Pública na nova estrutura. Seria uma decisão técnica, que daria continuidade ao que funciona e traria segurança aos estados e municípios. Muito obrigado, Senhor Presidente."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B",

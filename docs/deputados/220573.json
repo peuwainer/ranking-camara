@@ -4,9 +4,19 @@
   "partido": "PDT",
   "uf": "AP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220573.jpg",
-  "score": 29.03,
-  "rank": 313,
-  "proposicoes": [],
+  "score": 29.68,
+  "rank": 291,
+  "proposicoes": [
+    {
+      "id": 2664075,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 9.504, de 30 de setembro de 1997, para instituir o recadastramento biométrico obrigatório de eleitores em municípios cujo número de eleitores registrados seja igual ou superior ao número total de habitantes, no ano que antecede as eleições municipais.",
+      "data": "2026-12-09T19:41",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664075"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {

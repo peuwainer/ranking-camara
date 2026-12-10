@@ -4,8 +4,8 @@
   "partido": "PV",
   "uf": "PE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/88256.jpg",
-  "score": 35.84,
-  "rank": 77,
+  "score": 36.61,
+  "rank": 69,
   "proposicoes": [
     {
       "id": 2653278,
@@ -114,6 +114,24 @@
       "ementa": "Dispõe sobre a obrigatoriedade de atendimento prioritário, acessível e adaptado às pessoas com deficiência nos Serviços de Atendimento ao Consumidor (SACs), inclusive com oferta de atendimento em Língua Brasileira de Sinais – Libras, e dá outras providências.",
       "data": "2026-12-03T16:03",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662052"
+    },
+    {
+      "id": 2664295,
+      "tipo": "SBT",
+      "numero": 2,
+      "ano": 0,
+      "ementa": "Dispõe sobre a proibição do uso de nicotina sintética em produtos fumígenos fabricados no território nacional",
+      "data": "2026-12-10T14:47",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664295"
+    },
+    {
+      "id": 2664370,
+      "tipo": "PL",
+      "numero": 6245,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.019, de 31 de julho de 2014, para delimitar sua aplicação às parcerias com organizações da sociedade civil no âmbito da saúde pública, preservados os instrumentos de participação complementar no Sistema Único de Saúde (SUS).",
+      "data": "2026-12-10T16:14",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664370"
     }
   ],
   "discursos": [],

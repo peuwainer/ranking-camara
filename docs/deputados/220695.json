@@ -4,18 +4,9 @@
   "partido": "REPUBLICANOS",
   "uf": "BA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220695.jpg",
-  "score": 38.12,
-  "rank": 55,
+  "score": 37.99,
+  "rank": 52,
   "proposicoes": [
-    {
-      "id": 2651416,
-      "tipo": "SBT",
-      "numero": 14,
-      "ano": 0,
-      "ementa": "Parecer da Relatora, Dep. Rogéria Santos (REPUBLIC-BA), pela aprovação do PL 2373/23 e do PL 6204/25, apensado, com substitutivo.",
-      "data": "2026-11-09T12:42",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2651416"
-    },
     {
       "id": 2652810,
       "tipo": "EMP",
@@ -186,6 +177,15 @@
       "ementa": "Emenda ao PL nº 4.684/2025 - Altera a Lei 14.133, de 1º de abril de 2021, a Lei de Licitações e Contratos Administrativos, para instituir percentual mínimo de reserva de vagas para mulheres nas contratações de serviços contínuos com regime de dedicação exclusiva de mão de obra, priorizando a contratação de vítimas de violência doméstica e familiar.",
       "data": "2026-12-08T18:56",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663276"
+    },
+    {
+      "id": 2664251,
+      "tipo": "PL",
+      "numero": 6241,
+      "ano": 2026,
+      "ementa": "Institui o Dia Nacional da Mãe Atípica, a ser celebrado anualmente no dia 30 de novembro.",
+      "data": "2026-12-10T13:36",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664251"
     }
   ],
   "discursos": [],

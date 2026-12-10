@@ -4,27 +4,9 @@
   "partido": "REPUBLICANOS",
   "uf": "GO",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220572.jpg",
-  "score": 28.0,
-  "rank": 353,
+  "score": 27.78,
+  "rank": 361,
   "proposicoes": [
-    {
-      "id": 2651481,
-      "tipo": "SBT",
-      "numero": 1,
-      "ano": 0,
-      "ementa": "Dispõe sobre a inclusão e disponibilização dos medicamentos destinados ao tratamento do Transtorno do Déficit de Atenção com Hiperatividade – TDAH, Transtornos Hipercinéticos e outros medicamentos necessários para o tratamento de deficiências ocultas, no âmbito da assistência farmacêutica do Sistema Único de Saúde - SUS.",
-      "data": "2026-11-09T13:51",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2651481"
-    },
-    {
-      "id": 2651633,
-      "tipo": "SBT",
-      "numero": 1,
-      "ano": 0,
-      "ementa": "Dispõe sobre a priorização dos Agentes Comunitários de Saúde e dos Agentes de Combate às Endemias nos critérios de seleção dos beneficiários do Programa Minha Casa, Minha Vida.",
-      "data": "2026-11-09T14:24",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2651633"
-    },
     {
       "id": 2652118,
       "tipo": "EMC",
@@ -132,6 +114,15 @@
       "ementa": "Estabelece diretrizes para a promoção da atenção obstétrica e neonatal humanizada, segura e baseada em evidências, e para a prevenção de maus-tratos, abusos e más práticas no ciclo gravídico-puerperal.",
       "data": "2026-12-03T10:24",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661820"
+    },
+    {
+      "id": 2664058,
+      "tipo": "EMP",
+      "numero": 34,
+      "ano": 0,
+      "ementa": "Suprimam-se os incisos VII e VIII do § 1º-A do art. 3º da Lei nº 11.457, de 16 de março de 2007, acrescido pelo art. 35 do Substitutivo ao Projeto de Lei nº 6.155, de 2026, que “institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+      "data": "2026-12-09T19:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664058"
     }
   ],
   "discursos": [],

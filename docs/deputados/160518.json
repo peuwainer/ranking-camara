@@ -4,8 +4,8 @@
   "partido": "PSD",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160518.jpg",
-  "score": 21.55,
-  "rank": 467,
+  "score": 22.5,
+  "rank": 464,
   "proposicoes": [
     {
       "id": 2652030,
@@ -69,6 +69,15 @@
       "ementa": "PRL 3 apresentado durante a reunião de 09/12/2026 ao PL 531/2026.",
       "data": "2026-12-09T13:59",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663730"
+    },
+    {
+      "id": 2664272,
+      "tipo": "SBT",
+      "numero": 4,
+      "ano": 0,
+      "ementa": "PRL 3 apresentado durante a reunião de 09/12/2026 ao PL 531/2026.",
+      "data": "2026-12-10T14:08",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664272"
     }
   ],
   "discursos": [],
