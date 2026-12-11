@@ -4,8 +4,8 @@
   "partido": "MDB",
   "uf": "AC",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/123756.jpg",
-  "score": 28.64,
-  "rank": 337,
+  "score": 27.4,
+  "rank": 293,
   "proposicoes": [
     {
       "id": 2652877,
@@ -42,6 +42,15 @@
       "ementa": "Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica”",
       "data": "2026-11-26T15:56",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660321"
+    },
+    {
+      "id": 2664772,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para aprimorar a notificação da vítima de violência doméstica e familiar quanto aos atos processuais realizados no curso do processo.",
+      "data": "2026-12-11T13:22",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664772"
     }
   ],
   "discursos": [],

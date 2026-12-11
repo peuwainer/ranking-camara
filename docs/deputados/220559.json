@@ -4,171 +4,9 @@
   "partido": "PL",
   "uf": "SC",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220559.jpg",
-  "score": 45.87,
-  "rank": 11,
+  "score": 37.47,
+  "rank": 42,
   "proposicoes": [
-    {
-      "id": 2652116,
-      "tipo": "EMC",
-      "numero": 70,
-      "ano": 2026,
-      "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
-      "data": "2026-11-10T00:00",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652116"
-    },
-    {
-      "id": 2652119,
-      "tipo": "EMC",
-      "numero": 72,
-      "ano": 2026,
-      "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
-      "data": "2026-11-10T00:00",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652119"
-    },
-    {
-      "id": 2652120,
-      "tipo": "EMC",
-      "numero": 73,
-      "ano": 2026,
-      "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
-      "data": "2026-11-10T00:00",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652120"
-    },
-    {
-      "id": 2652121,
-      "tipo": "EMC",
-      "numero": 74,
-      "ano": 2026,
-      "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
-      "data": "2026-11-10T00:00",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652121"
-    },
-    {
-      "id": 2652123,
-      "tipo": "EMC",
-      "numero": 75,
-      "ano": 2026,
-      "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
-      "data": "2026-11-10T00:00",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652123"
-    },
-    {
-      "id": 2652124,
-      "tipo": "EMC",
-      "numero": 76,
-      "ano": 2026,
-      "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
-      "data": "2026-11-10T00:00",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652124"
-    },
-    {
-      "id": 2652125,
-      "tipo": "EMC",
-      "numero": 77,
-      "ano": 2026,
-      "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
-      "data": "2026-11-10T00:00",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652125"
-    },
-    {
-      "id": 2652127,
-      "tipo": "EMC",
-      "numero": 78,
-      "ano": 2026,
-      "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
-      "data": "2026-11-10T00:00",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652127"
-    },
-    {
-      "id": 2652128,
-      "tipo": "EMC",
-      "numero": 79,
-      "ano": 2026,
-      "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
-      "data": "2026-11-10T00:00",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652128"
-    },
-    {
-      "id": 2652129,
-      "tipo": "EMC",
-      "numero": 80,
-      "ano": 2026,
-      "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
-      "data": "2026-11-10T00:00",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652129"
-    },
-    {
-      "id": 2652130,
-      "tipo": "EMC",
-      "numero": 81,
-      "ano": 2026,
-      "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
-      "data": "2026-11-10T00:00",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652130"
-    },
-    {
-      "id": 2652131,
-      "tipo": "EMC",
-      "numero": 82,
-      "ano": 2026,
-      "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
-      "data": "2026-11-10T00:00",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652131"
-    },
-    {
-      "id": 2652132,
-      "tipo": "EMC",
-      "numero": 83,
-      "ano": 2026,
-      "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
-      "data": "2026-11-10T00:00",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652132"
-    },
-    {
-      "id": 2652133,
-      "tipo": "EMC",
-      "numero": 84,
-      "ano": 2026,
-      "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
-      "data": "2026-11-10T00:00",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652133"
-    },
-    {
-      "id": 2652134,
-      "tipo": "EMC",
-      "numero": 85,
-      "ano": 2026,
-      "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
-      "data": "2026-11-10T00:00",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652134"
-    },
-    {
-      "id": 2652135,
-      "tipo": "EMC",
-      "numero": 86,
-      "ano": 2026,
-      "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
-      "data": "2026-11-10T00:00",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652135"
-    },
-    {
-      "id": 2652187,
-      "tipo": "EMC",
-      "numero": 102,
-      "ano": 2026,
-      "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
-      "data": "2026-11-10T00:00",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652187"
-    },
-    {
-      "id": 2652188,
-      "tipo": "EMC",
-      "numero": 103,
-      "ano": 2026,
-      "ementa": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
-      "data": "2026-11-10T00:00",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652188"
-    },
     {
       "id": 2653293,
       "tipo": "PL",
@@ -222,6 +60,33 @@
       "ementa": "Altera os arts. 317 e 333 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e lhe acrescenta o art. 333-A, para tipificar a troca de emendas parlamentares e de outros recursos orçamentários por voto, abstenção, obstrução ou ausência em deliberação legislativa",
       "data": "2026-12-10T15:42",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664337"
+    },
+    {
+      "id": 2664518,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar como qualificadora o homicídio cometido mediante emprego de veículo automotor ou veículo com duas ou mais rodas utilizado como instrumento de ataque, e para aumentar a pena dos crimes de lesão corporal praticados com o mesmo meio",
+      "data": "2026-12-10T19:36",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664518"
+    },
+    {
+      "id": 2664608,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 15.211, de 17 de setembro de 2025 (Estatuto Digital da Criança e do Adolescente), para revogar disposições relativas aos jogos eletrônicos e à limitação padrão de recursos que estendam o uso de produtos e serviços digitais.",
+      "data": "2026-12-11T08:36",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664608"
+    },
+    {
+      "id": 2664613,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar a omissão de comunicação, à autoridade competente, da prática, em curso ou iminente, de crime contra a dignidade \nsexual de criança, adolescente ou pessoa vulnerável.",
+      "data": "2026-12-11T08:55",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664613"
     }
   ],
   "discursos": [

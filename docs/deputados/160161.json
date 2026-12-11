@@ -4,8 +4,8 @@
   "partido": "PSDB",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160161.jpg",
-  "score": 31.17,
-  "rank": 218,
+  "score": 29.61,
+  "rank": 197,
   "proposicoes": [
     {
       "id": 2663409,
@@ -15,6 +15,15 @@
       "ementa": "Proíbe a utilização de animais vivos na produção de programas audiovisuais do gênero reality show.",
       "data": "2026-12-09T09:14",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663409"
+    },
+    {
+      "id": 2664830,
+      "tipo": "PL",
+      "numero": 6255,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990, para estabelecer medidas de segurança, continuidade e resolutividade no atendimento ao consumidor.",
+      "data": "2026-12-11T17:09",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664830"
     }
   ],
   "discursos": [
