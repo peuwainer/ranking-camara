@@ -4,8 +4,8 @@
   "partido": "REPUBLICANOS",
   "uf": "TO",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220543.jpg",
-  "score": 36.98,
-  "rank": 41,
+  "score": 37.12,
+  "rank": 35,
   "proposicoes": [
     {
       "id": 2656745,
@@ -108,6 +108,13 @@
     }
   ],
   "discursos": [
+    {
+      "data": "2026-12-11T10:00",
+      "fase": "Encerramento",
+      "tipo": "DISCURSO ENCAMINHADO",
+      "resumo": "DISCURSO NA ÍNTEGRA ENCAMINHADO PELO SR. DEPUTADO RICARDO AYRES (SEM REGISTRO TAQUIGRÁFICO). O Sr. RICARDO AYRES (REPUBLICANOS-TO) pronuncia o seguinte discurso: Senhor Presidente, Senhoras e Senhores",
+      "transcricao": "DISCURSO NA ÍNTEGRA ENCAMINHADO PELO SR. DEPUTADO RICARDO AYRES (SEM REGISTRO TAQUIGRÁFICO). O Sr. RICARDO AYRES (REPUBLICANOS-TO) pronuncia o seguinte discurso: Senhor Presidente, Senhoras e Senhores Deputados, Venho hoje registrar a aprovação, na Comissão de Constituição e Justiça e de Cidadania desta Casa, do Projeto de Lei nº 2.455, de 2026, que altera o Código de Processo Civil para prever hipóteses de recebimento de comissão pelo leiloeiro público oficial. De autoria da Deputada Laura Carneiro, a proposta altera a Lei nº 13.105, de 2015, o Código de Processo Civil, para garantir que o leiloeiro público oficial receba a sua comissão quando o processo se resolve por acordo entre as partes ou pela remição. O texto prevê, ainda, a comissão devida na hipótese de adjudicação do bem. Tive a honra de relatar a matéria na Comissão e agradeço aos colegas que acompanharam o meu parecer. Cumprimento a Deputada Laura Carneiro pela iniciativa. O leiloeiro público oficial é auxiliar da Justiça. Quando nomeado, ele se dedica à preparação e à divulgação do leilão. Muitas vezes, é justamente esse trabalho que leva as partes ao acordo ou o devedor a quitar o débito antes da hasta pública. Não é justo que, nesses casos, o serviço já prestado fique sem remuneração. O projeto dá a esses profissionais a segurança jurídica de que a sua comissão será devida. Senhoras e Senhores Deputados, Ao garantir a remuneração do leiloeiro, a proposta valoriza o leilão judicial como instrumento de efetividade da execução, para que o credor receba aquilo que lhe é devido. Reafirmo, portanto, meu compromisso com iniciativas legislativas que tornem a Justiça mais eficiente e valorizem os profissionais que contribuem para o seu funcionamento. Muito obrigado."
+    },
     {
       "data": "2026-12-09T13:55",
       "fase": "Encerramento",

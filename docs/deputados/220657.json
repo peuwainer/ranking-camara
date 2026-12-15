@@ -4,9 +4,19 @@
   "partido": "PL",
   "uf": "CE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220657.jpg",
-  "score": 25.73,
-  "rank": 350,
-  "proposicoes": [],
+  "score": 26.24,
+  "rank": 329,
+  "proposicoes": [
+    {
+      "id": 2665209,
+      "tipo": "PLP",
+      "numero": 348,
+      "ano": 2026,
+      "ementa": "Altera o Anexo I da Lei Complementar nº 214, de 16 de janeiro de 2025, para incluir a água mineral natural na Cesta Básica Nacional de Alimentos, reduzindo a zero as alíquotas do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS).",
+      "data": "2026-12-14T20:34",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665209"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {

@@ -4,8 +4,8 @@
   "partido": "PODE",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220618.jpg",
-  "score": 28.92,
-  "rank": 214,
+  "score": 28.89,
+  "rank": 200,
   "proposicoes": [
     {
       "id": 2664031,
@@ -15,6 +15,15 @@
       "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
       "data": "2026-12-09T18:26",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664031"
+    },
+    {
+      "id": 2664961,
+      "tipo": "PL",
+      "numero": 6262,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.756, de 12 de dezembro de 2018, para autorizar a destinação de recursos do Fundo Nacional de Segurança Pública (FNSP) ao custeio de assistência à saúde e planos de saúde dos profissionais de segurança pública.",
+      "data": "2026-12-14T14:44",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664961"
     }
   ],
   "discursos": [],
@@ -30,12 +39,6 @@
       "sigla": "GTCL",
       "cargo": "Titular",
       "desde": "2025-04-30T00:00"
-    },
-    {
-      "nome": "Comissão Especial destinada a proferir parecer à Proposta de Emenda à Constituição n. 18, de 2025, do Poder Executivo, que \"altera os art. 21, art. 22, art. 23, art. 24 e art. 144 da Constituição, para dispor sobre competências da União, dos Estados, do Distrito Federal e dos Municípios relativas à segurança pública\"",
-      "sigla": "PEC01825",
-      "cargo": "Titular",
-      "desde": "2025-09-03T00:00"
     },
     {
       "nome": "Comissão de Constituição e Justiça e de Cidadania",

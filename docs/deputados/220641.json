@@ -4,18 +4,9 @@
   "partido": "PODE",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220641.jpg",
-  "score": 32.84,
-  "rank": 86,
+  "score": 32.4,
+  "rank": 84,
   "proposicoes": [
-    {
-      "id": 2653937,
-      "tipo": "PLP",
-      "numero": 303,
-      "ano": 2026,
-      "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para incluir os serviços médico-veterinários na redução de 60% (sessenta por cento) das alíquotas do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS).",
-      "data": "2026-11-13T15:32",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653937"
-    },
     {
       "id": 2658905,
       "tipo": "EMP",
@@ -33,6 +24,15 @@
       "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que \"Institui o Código de Trânsito Brasileiro\", para dispor sobre circulação de veículos de tração e crimes de trânsito.",
       "data": "2026-11-25T14:28",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659906"
+    },
+    {
+      "id": 2664948,
+      "tipo": "EMP",
+      "numero": 3,
+      "ano": 0,
+      "ementa": "Dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11 de dezembro de 1990.",
+      "data": "2026-12-14T14:39",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664948"
     }
   ],
   "discursos": [
@@ -92,12 +92,6 @@
       "sigla": "CICS",
       "cargo": "Titular",
       "desde": "2026-04-14T00:00"
-    },
-    {
-      "nome": "Grupo de Trabalho destinado a discutir a regulamentação da Propaganda Eleitoral em Plataformas Digitais",
-      "sigla": "GTPROELE",
-      "cargo": "Titular",
-      "desde": "2026-11-11T00:00"
     }
   ],
   "url_votacoes": "https://www.camara.leg.br/deputados/220641/votacoes-nominais-plenario/2026"

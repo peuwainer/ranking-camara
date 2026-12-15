@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178829.jpg",
-  "score": 39.62,
-  "rank": 27,
+  "score": 39.39,
+  "rank": 24,
   "proposicoes": [
     {
       "id": 2659020,
@@ -204,16 +204,19 @@
       "ementa": "Altera a Lei nº 8.245, de 18 de outubro de 1991 (Lei do Inquilinato), e a Lei nº 8.009, de 29 de março de 1990, para extinguir a fiança como modalidade de garantia nos contratos de locação de imóvel urbano.",
       "data": "2026-12-08T10:22",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662696"
+    },
+    {
+      "id": 2664912,
+      "tipo": "PL",
+      "numero": 6261,
+      "ano": 2026,
+      "ementa": "Concede ao Município de Santa Cruz do Rio Pardo, no Estado de São Paulo, o título de Capital Nacional do Beneficiamento de Arroz.",
+      "data": "2026-12-14T12:16",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664912"
     }
   ],
   "discursos": [],
   "orgaos": [
-    {
-      "nome": "Comissão Especial destinada a proferir parecer à Proposta de Emenda à Constituição n. 18, de 2025, do Poder Executivo, que \"altera os art. 21, art. 22, art. 23, art. 24 e art. 144 da Constituição, para dispor sobre competências da União, dos Estados, do Distrito Federal e dos Municípios relativas à segurança pública\"",
-      "sigla": "PEC01825",
-      "cargo": "Titular",
-      "desde": "2025-09-03T00:00"
-    },
     {
       "nome": "Comissão de Segurança Pública e Combate ao Crime Organizado",
       "sigla": "CSPCCO",

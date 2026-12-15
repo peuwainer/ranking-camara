@@ -4,27 +4,9 @@
   "partido": "PSB",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160548.jpg",
-  "score": 30.44,
-  "rank": 152,
+  "score": 30.04,
+  "rank": 148,
   "proposicoes": [
-    {
-      "id": 2653729,
-      "tipo": "SBT",
-      "numero": 1,
-      "ano": 0,
-      "ementa": "Altera a Lei nº 9.503, de 1997, Código de Trânsito Brasileiro, para dispor sobre requisitos para a instalação de aparelhos eletrônicos de fiscalização de velocidade",
-      "data": "2026-11-13T12:17",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653729"
-    },
-    {
-      "id": 2653733,
-      "tipo": "SBT",
-      "numero": 1,
-      "ano": 0,
-      "ementa": "Institui protocolo de ações para funcionários de empresas de transporte aéreo, marítimo e terrestre, em casos de violência contra a mulher dentro dos meios de transportes de que são responsáveis.",
-      "data": "2026-11-13T12:19",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653733"
-    },
     {
       "id": 2662832,
       "tipo": "PL",
@@ -51,6 +33,15 @@
       "ementa": "“Dispõe sobre a interoperabilidade de dados em saúde no âmbito do Sistema Único de Saúde – SUS, a Rede Nacional de Dados em Saúde – RNDS, as Plataformas SUS Digital e dá outras providências.”",
       "data": "2026-12-08T17:29",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663023"
+    },
+    {
+      "id": 2664948,
+      "tipo": "EMP",
+      "numero": 3,
+      "ano": 0,
+      "ementa": "Dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11 de dezembro de 1990.",
+      "data": "2026-12-14T14:39",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664948"
     }
   ],
   "discursos": [

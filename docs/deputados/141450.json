@@ -4,8 +4,8 @@
   "partido": "PSD",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/141450.jpg",
-  "score": 32.16,
-  "rank": 98,
+  "score": 32.22,
+  "rank": 90,
   "proposicoes": [
     {
       "id": 2658930,
@@ -42,6 +42,15 @@
       "ementa": "Altera a Lei nº 9.478, de 6 de agosto de 1997, para dispor sobre a vedação para a produção de combustíveis líquidos de petróleo por mistura mecânica de correntes de hidrocarbonetos.",
       "data": "2026-12-08T09:26",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662677"
+    },
+    {
+      "id": 2665056,
+      "tipo": "EMP",
+      "numero": 6,
+      "ano": 0,
+      "ementa": "Suprimam-se os arts. 2º, 3º, 4º e 5º e dê-se nova redação ao art. 1º do Substitutivo apresentado ao Projeto de Lei 3.716, de 2026.",
+      "data": "2026-12-14T17:27",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665056"
     }
   ],
   "discursos": [],
@@ -59,10 +68,10 @@
       "desde": "2025-04-29T00:00"
     },
     {
-      "nome": "Comissão Especial destinada a proferir parecer à Proposta de Emenda à Constituição n. 18, de 2025, do Poder Executivo, que \"altera os art. 21, art. 22, art. 23, art. 24 e art. 144 da Constituição, para dispor sobre competências da União, dos Estados, do Distrito Federal e dos Municípios relativas à segurança pública\"",
-      "sigla": "PEC01825",
+      "nome": "Comissão do Esporte",
+      "sigla": "CESPO",
       "cargo": "Titular",
-      "desde": "2025-09-03T00:00"
+      "desde": "2026-02-03T00:00"
     },
     {
       "nome": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
@@ -80,12 +89,6 @@
       "nome": "Comissão de Viação e Transportes",
       "sigla": "CVT",
       "cargo": "Suplente",
-      "desde": "2026-02-03T00:00"
-    },
-    {
-      "nome": "Comissão do Esporte",
-      "sigla": "CESPO",
-      "cargo": "Titular",
       "desde": "2026-02-03T00:00"
     },
     {

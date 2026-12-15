@@ -4,7 +4,7 @@
   "partido": "SOLIDARIEDADE",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160512.jpg",
-  "score": 53.86,
+  "score": 53.32,
   "rank": 3,
   "proposicoes": [
     {
@@ -258,6 +258,15 @@
       "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
       "data": "2026-12-09T16:10",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663895"
+    },
+    {
+      "id": 2664966,
+      "tipo": "SBT",
+      "numero": 2,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 9.656, de 3 de junho de 1998, que dispõe sobre os planos e seguros privados de assistência à saúde, para estabelecer medidas que aumentem a proteção do consumidor em casos de reembolso e negativa de cobertura, e dá outras providências.",
+      "data": "2026-12-14T15:06",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664966"
     }
   ],
   "discursos": [
@@ -305,12 +314,6 @@
       "sigla": "PLP15225",
       "cargo": "Titular",
       "desde": "2025-08-13T00:00"
-    },
-    {
-      "nome": "Comissão Especial destinada a proferir parecer à Proposta de Emenda à Constituição n. 18, de 2025, do Poder Executivo, que \"altera os art. 21, art. 22, art. 23, art. 24 e art. 144 da Constituição, para dispor sobre competências da União, dos Estados, do Distrito Federal e dos Municípios relativas à segurança pública\"",
-      "sigla": "PEC01825",
-      "cargo": "Titular",
-      "desde": "2025-09-03T00:00"
     },
     {
       "nome": "Comissão Especial destinada a proferir parecer à Proposta de Emenda à Constituição n. 231, de 2019, que altera o art. 159 da Constituição Federal para disciplinar a distribuição de recursos pela União ao Fundo de Participação dos Municípios",
@@ -401,12 +404,6 @@
       "sigla": "PEC03215",
       "cargo": "Titular",
       "desde": "2026-08-11T00:00"
-    },
-    {
-      "nome": "Grupo de Trabalho destinado a discutir a regulamentação da Propaganda Eleitoral em Plataformas Digitais",
-      "sigla": "GTPROELE",
-      "cargo": "Titular",
-      "desde": "2026-11-11T00:00"
     },
     {
       "nome": "Comissão do Esporte",

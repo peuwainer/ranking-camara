@@ -4,8 +4,8 @@
   "partido": "PP",
   "uf": "AC",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/230768.jpg",
-  "score": 28.67,
-  "rank": 220,
+  "score": 29.17,
+  "rank": 185,
   "proposicoes": [
     {
       "id": 2661061,
@@ -33,6 +33,15 @@
       "ementa": "Institui o Marco de Fomento à Economia Digital no Brasil.",
       "data": "2026-12-09T07:30",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663304"
+    },
+    {
+      "id": 2665061,
+      "tipo": "SBT",
+      "numero": 4,
+      "ano": 0,
+      "ementa": "Institui o Marco de Fomento à Economia Digital no Brasil.",
+      "data": "2026-12-14T17:31",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665061"
     }
   ],
   "discursos": [],

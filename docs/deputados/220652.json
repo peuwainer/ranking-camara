@@ -4,9 +4,19 @@
   "partido": "PODE",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220652.jpg",
-  "score": 27.42,
-  "rank": 276,
-  "proposicoes": [],
+  "score": 27.85,
+  "rank": 250,
+  "proposicoes": [
+    {
+      "id": 2664961,
+      "tipo": "PL",
+      "numero": 6262,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.756, de 12 de dezembro de 2018, para autorizar a destinação de recursos do Fundo Nacional de Segurança Pública (FNSP) ao custeio de assistência à saúde e planos de saúde dos profissionais de segurança pública.",
+      "data": "2026-12-14T14:44",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664961"
+    }
+  ],
   "discursos": [
     {
       "data": "2026-12-08T15:40",
