@@ -4,9 +4,19 @@
   "partido": "MDB",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/230957.jpg",
-  "score": 23.2,
-  "rank": 412,
-  "proposicoes": [],
+  "score": 22.16,
+  "rank": 439,
+  "proposicoes": [
+    {
+      "id": 2666642,
+      "tipo": "EMP",
+      "numero": 3,
+      "ano": 0,
+      "ementa": "Acrescentem-se ao Projeto de Lei Complementar nº 131, de 2026, os seguintes artigos, renumerando-se o atual art. 2º:\nArt. 2º O inciso III do § 3º do art. 408 da Lei Complementar nº 214, de 16 de janeiro de 2025, passa a vigorar com a seguinte redação:",
+      "data": "2026-12-16T13:40",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666642"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {

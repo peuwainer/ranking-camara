@@ -4,8 +4,8 @@
   "partido": "PT",
   "uf": "SC",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160604.jpg",
-  "score": 34.22,
-  "rank": 62,
+  "score": 34.65,
+  "rank": 58,
   "proposicoes": [
     {
       "id": 2654382,
@@ -136,6 +136,34 @@
   ],
   "discursos": [
     {
+      "data": "2026-12-10T23:44",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. PEDRO UCZAI (Bloco/PT - SC. Pela ordem. Sem revisão do orador.) - Nós vamos votar \"sim\", porque entendemos que o Fiagro recupera a construção de um acordo e impede que se faça a transferência de",
+      "transcricao": "O SR. PEDRO UCZAI (Bloco/PT - SC. Pela ordem. Sem revisão do orador.) - Nós vamos votar \"sim\", porque entendemos que o Fiagro recupera a construção de um acordo e impede que se faça a transferência de um título financeiro para outro se beneficiando de forma tributária. Portanto, orientamos \"sim\"."
+    },
+    {
+      "data": "2026-12-10T23:08",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. PEDRO UCZAI (Bloco/PT - SC. Pela ordem. Sem revisão do orador.) - A Federação vota \"sim\", porque a proposta mantém os direitos sociais, mantém o piso da saúde e da educação, mantém a vinculação ",
+      "transcricao": "O SR. PEDRO UCZAI (Bloco/PT - SC. Pela ordem. Sem revisão do orador.) - A Federação vota \"sim\", porque a proposta mantém os direitos sociais, mantém o piso da saúde e da educação, mantém a vinculação do salário mínimo com aumento real e com a Previdência, para garantir o direito dos nossos aposentados, vota \"sim\" porque a proposta cria a possibilidade de controle fiscal dos gastos públicos com responsabilidade fiscal, reiterada pelo Presidente Lula, e vota \"sim\" porque a proposta cria um fundo de até 20% do PIB para investirmos no Brasil, para montarmos um plano de desenvolvimento para o País, para industrializarmos o Brasil, gerando emprego e oportunidades aqui dentro. O voto é \"sim\" pelo Brasil, o voto é \"sim\" pelo futuro do nosso País."
+    },
+    {
+      "data": "2026-12-10T22:48",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. PEDRO UCZAI (Bloco/PT - SC. Pela ordem. Sem revisão do orador.) - A nossa federação vota \"sim\", pela preferência. Sr. Presidente, nesta proposta de emenda à Constituição, nós estamos construindo",
+      "transcricao": "O SR. PEDRO UCZAI (Bloco/PT - SC. Pela ordem. Sem revisão do orador.) - A nossa federação vota \"sim\", pela preferência. Sr. Presidente, nesta proposta de emenda à Constituição, nós estamos construindo um acordo, estamos fazendo uma construção política, e o nosso entendimento era o de que havia sido construído aqui um acordo, que a nossa bancada e a nossa federação retirariam o Destaque nº 9, e, em contrapartida, a Liderança do PL retiraria todos os destaques. Então, nós aguardamos essa posição da construção política, da construção do acordo. E, evidentemente, no mérito, nós temos posição clara tanto em relação aos servidores, de defesa do serviço público, dos servidores do País, como também sobre o debate do fundo privado, da retomada do debate do fundo privado, pois a nossa bancada tem posicionamento crítico em relação a esta matéria. Então..."
+    },
+    {
+      "data": "2026-12-10T19:32",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. PEDRO UCZAI (Bloco/PT - SC. Pela ordem. Sem revisão do orador.) - Cumprimento o Sr. Presidente Lula da Fonte. Deputada Fernanda, obrigado pela oportunidade. Do ponto de vista da democracia e com",
+      "transcricao": "O SR. PEDRO UCZAI (Bloco/PT - SC. Pela ordem. Sem revisão do orador.) - Cumprimento o Sr. Presidente Lula da Fonte. Deputada Fernanda, obrigado pela oportunidade. Do ponto de vista da democracia e como Líder da bancada, da federação, não há como não cumprimentarmos os diplomados do dia de hoje: Luiz Inácio Lula da Silva e Geraldo Alckmin, Presidente e Vice-Presidente da República. A democracia brasileira elegeu o Presidente Lula para governar o Brasil pelos próximos 4 anos. É a festa da democracia, é a festa popular, é a festa da juventude, dos idosos, de homens e de mulheres que escolheram a continuidade da mudança do nosso País. Viva a democracia! Vivam os direitos sociais! Não se mexe no piso da educação, no da saúde e no da previdência. Vamos também fazer este Brasil ser cada vez melhor para cada brasileiro e cada brasileira. Parabéns, Geraldo Alckmin! Parabéns, Presidente Lula!"
+    },
+    {
       "data": "2026-12-09T21:56",
       "fase": "Ordem do Dia",
       "tipo": "PELA ORDEM",
@@ -255,6 +283,12 @@
       "sigla": "CE",
       "cargo": "Suplente",
       "desde": "2026-03-10T00:00"
+    },
+    {
+      "nome": "Comissão de Turismo",
+      "sigla": "CTUR",
+      "cargo": "Suplente",
+      "desde": "2026-12-16T00:00"
     }
   ],
   "url_votacoes": "https://www.camara.leg.br/deputados/160604/votacoes-nominais-plenario/2026"

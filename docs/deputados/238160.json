@@ -4,8 +4,8 @@
   "partido": "MDB",
   "uf": "CE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/238160.jpg",
-  "score": 4.33,
-  "rank": 512,
+  "score": 7.64,
+  "rank": 510,
   "proposicoes": [
     {
       "id": 2665760,
@@ -44,7 +44,15 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665775"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-10T18:44",
+      "fase": "Breves Comunicações",
+      "tipo": "BREVES COMUNICAÇÕES",
+      "resumo": "O SR. MOACENY FÉLIX (Bloco/MDB - CE. Sem revisão do orador.) - Boa tarde a todas e a todos. Parabéns a esta Casa por encetar grandes debates nacionais. Agradeço ao Presidente desta sessão, o Deputado ",
+      "transcricao": "O SR. MOACENY FÉLIX (Bloco/MDB - CE. Sem revisão do orador.) - Boa tarde a todas e a todos. Parabéns a esta Casa por encetar grandes debates nacionais. Agradeço ao Presidente desta sessão, o Deputado Lula da Fonte; ao Presidente Hugo; ao Deputado Yury, Presidente do nosso MDB no Ceará; e a todos que aqui se fazem presentes. Na oportunidade desta convocação, é uma alegria e uma responsabilidade muito grande na minha vida, na minha carreira na área jurídica, como advogado, procurador federal e ex-conselheiro da OAB do meu Estado, o Estado do Ceará, trazer esta visão, este sentimento para contribuir com o Parlamento. Rui Barbosa já dizia que o mais relevante na formação da sociedade é o sentimento de justiça. Esta Casa formula políticas, legifera, produz legislação que vai transformar e impactar a vida de todas as pessoas no nosso País, em todos os rincões do nosso País. Daí a necessidade do debate, do contraditório em plenário. Isso nós estamos aqui dispostos a fazer para que as decisões sejam justas, sobretudo para o bem do povo do nosso País. Fica registrada aqui a minha gratidão pessoal ao partido. Trago à memória o nosso Líder Senador Eunício Oliveira. Que Deus o tenha. Por 5 décadas ficou no mesmo partido. Eu já estou passando de mais de 1 década no mesmo partido, o MDB. A fidelidade partidária traz esse sentimento também de pertencimento a uma causa, a um programa estatutário de partido. É isso que nos deve mover a cada dia. Aquilo em que acreditamos devemos levar adiante com esse pensamento e essa ideologia. Expresso mais uma vez a nossa gratidão. Estamos aqui para contribuir com os debates. Muito obrigado, Sr. Presidente."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B",

@@ -4,8 +4,8 @@
   "partido": "UNIÃO",
   "uf": "PA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220672.jpg",
-  "score": 24.7,
-  "rank": 372,
+  "score": 23.96,
+  "rank": 405,
   "proposicoes": [
     {
       "id": 2665442,
@@ -56,6 +56,12 @@
       "sigla": "CDE",
       "cargo": "Suplente",
       "desde": "2026-05-18T00:00"
+    },
+    {
+      "nome": "Comissão de Defesa do Consumidor",
+      "sigla": "CDC",
+      "cargo": "Suplente",
+      "desde": "2026-12-16T00:00"
     }
   ],
   "url_votacoes": "https://www.camara.leg.br/deputados/220672/votacoes-nominais-plenario/2026"
