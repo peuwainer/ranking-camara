@@ -4,8 +4,8 @@
   "partido": "UNIÃO",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220626.jpg",
-  "score": 22.89,
-  "rank": 416,
+  "score": 23.3,
+  "rank": 410,
   "proposicoes": [
     {
       "id": 2659070,
@@ -24,6 +24,15 @@
       "ementa": "Altera a Lei Complementar nº 101, de 4 de maio de 2000, para estabelecer limite para despesas municipais com festividades e eventos.",
       "data": "2026-11-25T12:06",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659674"
+    },
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
     }
   ],
   "discursos": [],

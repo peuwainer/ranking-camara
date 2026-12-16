@@ -4,8 +4,8 @@
   "partido": "PT",
   "uf": "DF",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160575.jpg",
-  "score": 42.07,
-  "rank": 17,
+  "score": 42.87,
+  "rank": 15,
   "proposicoes": [
     {
       "id": 2654111,
@@ -60,6 +60,24 @@
       "ementa": "Dispõe sobre a criação do Dia Nacional do Orgulho Trans.",
       "data": "2026-12-01T15:30",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660905"
+    },
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    },
+    {
+      "id": 2665756,
+      "tipo": "EMP",
+      "numero": 10,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
+      "data": "2026-12-15T18:32",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665756"
     }
   ],
   "discursos": [

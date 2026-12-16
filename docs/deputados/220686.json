@@ -4,9 +4,19 @@
   "partido": "AVANTE",
   "uf": "MA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220686.jpg",
-  "score": 29.72,
-  "rank": 162,
-  "proposicoes": [],
+  "score": 30.16,
+  "rank": 151,
+  "proposicoes": [
+    {
+      "id": 2665917,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre a inclusão no trabalho, a atenção à saúde mental e a prevenção do suicídio de pessoas com transtorno do espectro autista na adolescência e na vida adulta (Lei Fernanda Fialho).",
+      "data": "2026-12-15T22:12",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665917"
+    }
+  ],
   "discursos": [
     {
       "data": "2026-12-11T10:00",

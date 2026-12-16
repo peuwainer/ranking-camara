@@ -4,8 +4,8 @@
   "partido": "MDB",
   "uf": "AM",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220713.jpg",
-  "score": 28.48,
-  "rank": 220,
+  "score": 28.8,
+  "rank": 212,
   "proposicoes": [
     {
       "id": 2662984,
@@ -105,6 +105,15 @@
       "ementa": "Altera a Lei nº 13.146/2015 para disciplinar a oferta do profissional de apoio escolar.",
       "data": "2026-12-08T17:30",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663053"
+    },
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
     }
   ],
   "discursos": [

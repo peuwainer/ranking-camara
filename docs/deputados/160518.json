@@ -4,8 +4,8 @@
   "partido": "PSD",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160518.jpg",
-  "score": 21.9,
-  "rank": 437,
+  "score": 22.69,
+  "rank": 425,
   "proposicoes": [
     {
       "id": 2654412,
@@ -69,6 +69,24 @@
       "ementa": "Parecer pela aprovação.",
       "data": "2026-12-14T14:13",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664940"
+    },
+    {
+      "id": 2665382,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Parecer pela aprovação.",
+      "data": "2026-12-15T11:40",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665382"
+    },
+    {
+      "id": 2665393,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Parecer pela aprovação.",
+      "data": "2026-12-15T11:48",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665393"
     }
   ],
   "discursos": [],

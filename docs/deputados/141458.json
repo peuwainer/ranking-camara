@@ -4,9 +4,28 @@
   "partido": "PL",
   "uf": "BA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/141458.jpg",
-  "score": 26.0,
-  "rank": 339,
-  "proposicoes": [],
+  "score": 26.86,
+  "rank": 307,
+  "proposicoes": [
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    },
+    {
+      "id": 2665461,
+      "tipo": "EMP",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Emenda Modificativa ao Projeto de Lei nº 2.338/2023 (Marco Legal da Inteligência Artificial).",
+      "data": "2026-12-15T13:02",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665461"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {

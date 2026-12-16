@@ -4,8 +4,8 @@
   "partido": "PSD",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/141450.jpg",
-  "score": 32.22,
-  "rank": 90,
+  "score": 33.02,
+  "rank": 81,
   "proposicoes": [
     {
       "id": 2658930,
@@ -51,6 +51,24 @@
       "ementa": "Suprimam-se os arts. 2º, 3º, 4º e 5º e dê-se nova redação ao art. 1º do Substitutivo apresentado ao Projeto de Lei 3.716, de 2026.",
       "data": "2026-12-14T17:27",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665056"
+    },
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    },
+    {
+      "id": 2665837,
+      "tipo": "SBT",
+      "numero": 4,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 9.478, de 06 de agosto de 1997, para dispor sobre a autorização para a produção de combustíveis líquidos de petróleo por mistura mecânica de correntes de hidrocarbonetos.",
+      "data": "2026-12-15T19:56",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665837"
     }
   ],
   "discursos": [],

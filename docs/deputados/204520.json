@@ -4,9 +4,28 @@
   "partido": "PL",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204520.jpg",
-  "score": 30.6,
-  "rank": 127,
-  "proposicoes": [],
+  "score": 31.46,
+  "rank": 113,
+  "proposicoes": [
+    {
+      "id": 2665373,
+      "tipo": "PL",
+      "numero": 6278,
+      "ano": 2026,
+      "ementa": "Altera o art. 39 da Lei nº 11.196, de 21 de novembro de 2005, para incluir na isenção do imposto de renda o ganho auferido por pessoa física na venda de imóveis residenciais para aquisição de terreno em bairro residencial ou para construção de imóvel residencial.",
+      "data": "2026-12-15T11:18",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665373"
+    },
+    {
+      "id": 2665773,
+      "tipo": "EMP",
+      "numero": 5,
+      "ano": 0,
+      "ementa": "Emenda de Plenário ao PL 5.229, de 2025.",
+      "data": "2026-12-15T18:42",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665773"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {

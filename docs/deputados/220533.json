@@ -4,9 +4,19 @@
   "partido": "PV",
   "uf": "DF",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220533.jpg",
-  "score": 27.67,
-  "rank": 264,
-  "proposicoes": [],
+  "score": 28.1,
+  "rank": 247,
+  "proposicoes": [
+    {
+      "id": 2665923,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências.",
+      "data": "2026-12-15T22:40",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665923"
+    }
+  ],
   "discursos": [
     {
       "data": "2026-12-02T16:36",

@@ -4,9 +4,19 @@
   "partido": "REPUBLICANOS",
   "uf": "BA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/80815.jpg",
-  "score": 27.2,
-  "rank": 284,
-  "proposicoes": [],
+  "score": 28.23,
+  "rank": 240,
+  "proposicoes": [
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {
@@ -20,6 +30,12 @@
       "sigla": "CSAUDE",
       "cargo": "Titular",
       "desde": "2026-10-29T00:00"
+    },
+    {
+      "nome": "Comissão Especial destinada a estudar e analisar formas de prevenção e auxílio a desastres e calamidades naturais que vêm assolando o Território Nacional",
+      "sigla": "CEDESNAT",
+      "cargo": "Titular",
+      "desde": "2026-12-15T00:00"
     }
   ],
   "url_votacoes": "https://www.camara.leg.br/deputados/80815/votacoes-nominais-plenario/2026"

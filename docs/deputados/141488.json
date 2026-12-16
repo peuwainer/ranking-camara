@@ -4,8 +4,8 @@
   "partido": "PT",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/141488.jpg",
-  "score": 27.69,
-  "rank": 262,
+  "score": 28.49,
+  "rank": 225,
   "proposicoes": [
     {
       "id": 2654382,
@@ -51,6 +51,24 @@
       "ementa": "Altera a Lei Complementar nº 224, de 26 de dezembro de 2025, para excluir determinados incentivos e benefícios fiscais destinados ao financiamento de políticas culturais e esportivas",
       "data": "2026-12-02T15:29",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661285"
+    },
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    },
+    {
+      "id": 2665611,
+      "tipo": "PL",
+      "numero": 6302,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 14.133, de 1º de abril de 2021, para estabelecer hipótese de dispensa de licitação para a contratação do processamento e da transformação de resíduos sólidos por cooperativas de catadores de materiais recicláveis, com fornecimento dos bens resultantes à Administração Pública.",
+      "data": "2026-12-15T15:30",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665611"
     }
   ],
   "discursos": [

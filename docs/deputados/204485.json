@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204485.jpg",
-  "score": 26.0,
-  "rank": 340,
+  "score": 26.4,
+  "rank": 333,
   "proposicoes": [
     {
       "id": 2655184,
@@ -33,6 +33,15 @@
       "ementa": "Altera os artigos 21 e 30 da Lei nº 8.935, de 18 de novembro de 1994, para resguardar direitos trabalhistas dos prepostos de serviços notariais e de registro.",
       "data": "2026-12-08T15:33",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662942"
+    },
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
     }
   ],
   "discursos": [

@@ -4,8 +4,8 @@
   "partido": "REPUBLICANOS",
   "uf": "SC",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/214694.jpg",
-  "score": 31.93,
-  "rank": 96,
+  "score": 33.19,
+  "rank": 77,
   "proposicoes": [
     {
       "id": 2658894,
@@ -33,6 +33,33 @@
       "ementa": "Dispõe sobre as empresas de contratação e colocação de gente do mar, sobre o emprego da gente do mar brasileira em embarcações de bandeira estrangeira autorizadas a operar em águas jurisdicionais brasileiras, sobre o direito ao desembarque ou à repatriação e dá outras providências.",
       "data": "2026-12-10T10:14",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664139"
+    },
+    {
+      "id": 2665581,
+      "tipo": "EMP",
+      "numero": 6,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 9.503, de 1997, que institui o Código de Trânsito Brasileiro, e a Lei nº 12.302, de 2010, que regulamenta o exercício da profissão de Instrutor de Trânsito, e cria o Programa Emergencial de Apoio Financeiro às Autoescolas.",
+      "data": "2026-12-15T14:31",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665581"
+    },
+    {
+      "id": 2665582,
+      "tipo": "EMP",
+      "numero": 7,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 9.503, de 1997, que institui o Código de Trânsito Brasileiro, e a Lei nº 12.302, de 2010, que regulamenta o exercício da profissão de Instrutor de Trânsito, e cria o Programa Emergencial de Apoio Financeiro às Autoescolas.",
+      "data": "2026-12-15T14:34",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665582"
+    },
+    {
+      "id": 2665600,
+      "tipo": "EMP",
+      "numero": 9,
+      "ano": 0,
+      "ementa": "Altera Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
+      "data": "2026-12-15T15:23",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665600"
     }
   ],
   "discursos": [],

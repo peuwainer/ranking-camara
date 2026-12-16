@@ -4,9 +4,37 @@
   "partido": "UNIÃO",
   "uf": "RS",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/141485.jpg",
-  "score": 33.4,
-  "rank": 70,
-  "proposicoes": [],
+  "score": 34.7,
+  "rank": 57,
+  "proposicoes": [
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    },
+    {
+      "id": 2665459,
+      "tipo": "EMP",
+      "numero": 3,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
+      "data": "2026-12-15T12:56",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665459"
+    },
+    {
+      "id": 2665460,
+      "tipo": "EMP",
+      "numero": 4,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
+      "data": "2026-12-15T12:56",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665460"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {

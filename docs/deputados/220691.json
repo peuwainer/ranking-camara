@@ -4,8 +4,8 @@
   "partido": "REPUBLICANOS",
   "uf": "BA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220691.jpg",
-  "score": 30.04,
-  "rank": 147,
+  "score": 30.46,
+  "rank": 142,
   "proposicoes": [
     {
       "id": 2655577,
@@ -15,6 +15,15 @@
       "ementa": "Dispõe sobre as carteiras de identidade funcional de policial legislativo emitidas pelas Assembleias Legislativas e pela Câmara Legislativa do Distrito Federal; altera a Lei nº 14.070, de 13 de outubro de 2020, e dá outras providências.",
       "data": "2026-11-19T14:43",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655577"
+    },
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
     }
   ],
   "discursos": [],

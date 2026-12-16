@@ -4,8 +4,8 @@
   "partido": "PT",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204480.jpg",
-  "score": 28.33,
-  "rank": 230,
+  "score": 29.15,
+  "rank": 191,
   "proposicoes": [
     {
       "id": 2654382,
@@ -42,6 +42,24 @@
       "ementa": "Institui o Agosto Vermelho, mês nacional de conscientização sobre a saúde do fígado e de prevenção das doenças hepáticas, e estabelece diretrizes para ações de informação, educação e mobilização social em todo o território nacional.",
       "data": "2026-11-30T09:51",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660527"
+    },
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    },
+    {
+      "id": 2665657,
+      "tipo": "PL",
+      "numero": 6303,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 12.305, de 2 de agosto de 2010, que institui a Política Nacional de Resíduos Sólidos, para obrigar supermercados e estabelecimentos similares a manter ponto de entrega voluntária de embalagens recicláveis.",
+      "data": "2026-12-15T16:38",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665657"
     }
   ],
   "discursos": [

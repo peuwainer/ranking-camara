@@ -4,8 +4,8 @@
   "partido": "PCdoB",
   "uf": "BA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/74057.jpg",
-  "score": 36.9,
-  "rank": 37,
+  "score": 38.97,
+  "rank": 28,
   "proposicoes": [
     {
       "id": 2654382,
@@ -78,6 +78,51 @@
       "ementa": "Moderniza a Lei nº 8.159, de 8 de janeiro de 1991, e cria hipótese de improbidade administrativa.",
       "data": "2026-12-08T17:06",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662998"
+    },
+    {
+      "id": 2665432,
+      "tipo": "PL",
+      "numero": 6280,
+      "ano": 2026,
+      "ementa": "Altera a redação dos artigos 2º e 2º-C da Lei nº 7.998, de 11 de janeiro de 1990, a fim de assegurar a concessão do seguro-desemprego a todos os trabalhadores resgatados da condição análoga à de escravo.",
+      "data": "2026-12-15T12:28",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665432"
+    },
+    {
+      "id": 2665434,
+      "tipo": "PL",
+      "numero": 6281,
+      "ano": 2026,
+      "ementa": "Institui o Comitê Nacional de Revisão de Mortes por Feminicídio (CNRF), estabelece diretrizes para comitês estaduais e distrital, dispõe sobre financiamento com recursos do Fundo Nacional de Segurança Pública e dá outras providências",
+      "data": "2026-12-15T12:28",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665434"
+    },
+    {
+      "id": 2665438,
+      "tipo": "PL",
+      "numero": 6282,
+      "ano": 2026,
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para recrudescer o tratamento legal e inserir a forma qualificada do crime de tráfico de pessoas, previsto no art. 149-A.",
+      "data": "2026-12-15T12:28",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665438"
+    },
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    },
+    {
+      "id": 2665702,
+      "tipo": "PLP",
+      "numero": 351,
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024, para incluir os povos indígenas entre as políticas públicas prioritárias e determinar que ao menos uma das emendas de bancada estadual seja destinada a políticas públicas voltadas às mulheres, à igualdade racial, aos direitos humanos ou aos povos indígenas.",
+      "data": "2026-12-15T17:26",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665702"
     }
   ],
   "discursos": [

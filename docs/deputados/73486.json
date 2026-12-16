@@ -4,8 +4,8 @@
   "partido": "PDT",
   "uf": "RS",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/73486.jpg",
-  "score": 37.3,
-  "rank": 34,
+  "score": 38.58,
+  "rank": 31,
   "proposicoes": [
     {
       "id": 2660491,
@@ -15,6 +15,33 @@
       "ementa": "Institui o Programa Nacional de Incentivo ao Crédito do Jovem Empreendedor Rural e dá outras providências.",
       "data": "2026-11-27T17:40",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660491"
+    },
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    },
+    {
+      "id": 2665704,
+      "tipo": "PLP",
+      "numero": 352,
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 64, de 18 de maio de 1990, e a Lei nº 9.504, de 30 de setembro de 1997, para disciplinar as consequências da fraude à cota de gênero nas eleições proporcionais e assegurar a preservação dos mandatos e das posições de suplência das candidatas que não tenham participado da irregularidade.",
+      "data": "2026-12-15T17:29",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665704"
+    },
+    {
+      "id": 2665711,
+      "tipo": "PL",
+      "numero": 6309,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para estabelecer critérios de avaliação individualizada na convocação nacional dos postulantes à adoção residentes no País e disciplinar o estágio de convivência em comarca diversa da residência da criança ou do adolescente.",
+      "data": "2026-12-15T17:39",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665711"
     }
   ],
   "discursos": [

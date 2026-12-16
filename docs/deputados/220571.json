@@ -4,8 +4,8 @@
   "partido": "PSD",
   "uf": "GO",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220571.jpg",
-  "score": 32.33,
-  "rank": 87,
+  "score": 34.02,
+  "rank": 65,
   "proposicoes": [
     {
       "id": 2658933,
@@ -33,6 +33,42 @@
       "ementa": "Parecer ao PL 247/2026 Dispõe sobre a possibilidade de administradores de empresas brasileiras residirem no exterior, mediante nomeação de procuradores para responder a processos administrativos e judiciais no Brasil, e dá outras providências.",
       "data": "2026-12-08T10:54",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662710"
+    },
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    },
+    {
+      "id": 2665444,
+      "tipo": "SBT",
+      "numero": 2,
+      "ano": 0,
+      "ementa": "Institui o Programa Nacional de Solidariedade Veterinária, destinado ao recebimento de doações, reaproveitamento e distribuição gratuita de medicamentos, vacinas, insumos e rações para animais domésticos, e dá outras providências.",
+      "data": "2026-12-15T12:46",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665444"
+    },
+    {
+      "id": 2665445,
+      "tipo": "SBT",
+      "numero": 3,
+      "ano": 0,
+      "ementa": "Institui o Programa Nacional de Solidariedade Veterinária, destinado ao recebimento de doações, reaproveitamento e distribuição gratuita de medicamentos, vacinas, insumos e rações para animais domésticos, e dá outras providências.",
+      "data": "2026-12-15T12:46",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665445"
+    },
+    {
+      "id": 2665590,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Parecer do Relator, Dep. Daniel Agrobom (PSD-GO), pela aprovação, com substitutivo.",
+      "data": "2026-12-15T14:58",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665590"
     }
   ],
   "discursos": [],

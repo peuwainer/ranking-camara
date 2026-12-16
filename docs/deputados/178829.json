@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178829.jpg",
-  "score": 39.39,
-  "rank": 24,
+  "score": 39.57,
+  "rank": 25,
   "proposicoes": [
     {
       "id": 2659020,
@@ -213,6 +213,15 @@
       "ementa": "Concede ao Município de Santa Cruz do Rio Pardo, no Estado de São Paulo, o título de Capital Nacional do Beneficiamento de Arroz.",
       "data": "2026-12-14T12:16",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664912"
+    },
+    {
+      "id": 2665589,
+      "tipo": "PL",
+      "numero": 6299,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 15.570, de 4 de dezembro de 2026, para instituir o Programa Nacional Poste Limpo e disciplinar a retirada de cabos e equipamentos em desuso e de postes substituídos.",
+      "data": "2026-12-15T14:25",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665589"
     }
   ],
   "discursos": [],

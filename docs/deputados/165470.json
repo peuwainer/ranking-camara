@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "SE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/165470.jpg",
-  "score": 22.79,
-  "rank": 418,
+  "score": 23.12,
+  "rank": 415,
   "proposicoes": [
     {
       "id": 2658892,
@@ -87,6 +87,15 @@
       "ementa": "Acrescenta dispositivo ao Projeto de Lei nº 6.155, de 2026, para assegurar a transparência do repasse econômico da CIDE-Digital e estabelecer regras relativas à sua inclusão na base de cálculo de tributos.",
       "data": "2026-12-08T20:53",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663248"
+    },
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
     }
   ],
   "discursos": [],

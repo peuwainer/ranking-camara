@@ -4,9 +4,19 @@
   "partido": "UNIÃO",
   "uf": "MT",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178905.jpg",
-  "score": 26.55,
-  "rank": 313,
-  "proposicoes": [],
+  "score": 26.98,
+  "rank": 305,
+  "proposicoes": [
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    }
+  ],
   "discursos": [
     {
       "data": "2026-12-02T20:24",

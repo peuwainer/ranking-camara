@@ -4,8 +4,8 @@
   "partido": "PV",
   "uf": "PE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/88256.jpg",
-  "score": 32.99,
-  "rank": 78,
+  "score": 34.19,
+  "rank": 63,
   "proposicoes": [
     {
       "id": 2654382,
@@ -87,6 +87,33 @@
       "ementa": "Altera a Lei nº 13.019, de 31 de julho de 2014, para delimitar sua aplicação às parcerias com organizações da sociedade civil no âmbito da saúde pública, preservados os instrumentos de participação complementar no Sistema Único de Saúde (SUS).",
       "data": "2026-12-10T16:14",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664370"
+    },
+    {
+      "id": 2665655,
+      "tipo": "SBT",
+      "numero": 2,
+      "ano": 0,
+      "ementa": "Altera a Lei n.º 9.656, de 3 de junho de 1998, que dispõe sobre planos privados de assistência à saúde, para obrigar a cobertura de tratamento cirúrgico com a utilização de laser endovenoso para paciente com insuficiência venosa crônica.",
+      "data": "2026-12-15T16:46",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665655"
+    },
+    {
+      "id": 2665659,
+      "tipo": "SBT",
+      "numero": 2,
+      "ano": 0,
+      "ementa": "Dispõe sobre a obrigatoriedade de atendimento imediato e gratuito em casos de urgência e emergência em estabelecimentos privados de saúde, institui o Sistema Nacional de Notificação e Ressarcimento em Atendimento Emergencial – SINARE e dá outras providências.",
+      "data": "2026-12-15T16:47",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665659"
+    },
+    {
+      "id": 2665666,
+      "tipo": "SBT",
+      "numero": 2,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 9.656, de 3 de junho de 1998, para dispor acerca da cobertura de medicamentos para uso off-label ou para tratamento em caráter experimental.",
+      "data": "2026-12-15T16:53",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665666"
     }
   ],
   "discursos": [],

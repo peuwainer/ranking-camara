@@ -4,9 +4,46 @@
   "partido": "MDB",
   "uf": "CE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/238160.jpg",
-  "score": 2.6,
+  "score": 4.33,
   "rank": 512,
-  "proposicoes": [],
+  "proposicoes": [
+    {
+      "id": 2665760,
+      "tipo": "PL",
+      "numero": 6310,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), e a Lei nº 14.533, de 11 de janeiro de 2023 (Política Nacional de Educação Digital), para dispor sobre a educação midiática e a formação para o uso crítico, ético e consciente em inteligência artificial no ensino médio.",
+      "data": "2026-12-15T18:29",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665760"
+    },
+    {
+      "id": 2665762,
+      "tipo": "PL",
+      "numero": 6311,
+      "ano": 2026,
+      "ementa": "Institui o Dia Nacional da Consciência Digital.",
+      "data": "2026-12-15T18:23",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665762"
+    },
+    {
+      "id": 2665765,
+      "tipo": "PL",
+      "numero": 6312,
+      "ano": 2026,
+      "ementa": "Dispõe sobre a vedação à substituição integral de serviços públicos presenciais e sobre a atuação de agentes públicos por sistemas de inteligência artificial e de automação, e dá outras providências.",
+      "data": "2026-12-15T18:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665765"
+    },
+    {
+      "id": 2665775,
+      "tipo": "PL",
+      "numero": 6314,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa), e a Lei nº 8.080, de 19 de setembro de 1990 (Lei Orgânica da Saúde), para dispor sobre o acolhimento humanizado, presencial e qualificado à pessoa idosa nos serviços de saúde.",
+      "data": "2026-12-15T18:36",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665775"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {

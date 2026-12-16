@@ -4,8 +4,8 @@
   "partido": "UNIÃO",
   "uf": "GO",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220569.jpg",
-  "score": 42.78,
-  "rank": 14,
+  "score": 44.22,
+  "rank": 11,
   "proposicoes": [
     {
       "id": 2654235,
@@ -249,6 +249,42 @@
       "ementa": "Institui a Estratégia Nacional de Segurança Alimentar e Nutricional nas Cidades.",
       "data": "2026-12-14T18:19",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665089"
+    },
+    {
+      "id": 2665363,
+      "tipo": "SBT",
+      "numero": 2,
+      "ano": 0,
+      "ementa": "Altera o art. 24 da Lei nº 11.340, de 7 de agosto de 2006, para incluir novas medidas protetivas patrimoniais em casos de violência doméstica e familiar.",
+      "data": "2026-12-15T11:22",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665363"
+    },
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    },
+    {
+      "id": 2665636,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), e a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), para fortalecer a proteção patrimonial da mulher na dissolução de união estável e do casamento, assegurar paridade e efetividade no direito sucessório, estabelecer prioridade procedimental em inventário e partilha quando houver indícios de violência patrimonial e instituir medidas de urgência para salvaguarda de bens, e dá outras providências.",
+      "data": "2026-12-15T16:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665636"
+    },
+    {
+      "id": 2665915,
+      "tipo": "PL",
+      "numero": 6324,
+      "ano": 2026,
+      "ementa": "Institui o Programa Quintais Produtivos para Mulheres Rurais.",
+      "data": "2026-12-15T21:43",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665915"
     }
   ],
   "discursos": [

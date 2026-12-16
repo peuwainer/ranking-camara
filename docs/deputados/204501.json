@@ -4,8 +4,8 @@
   "partido": "PT",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204501.jpg",
-  "score": 30.48,
-  "rank": 130,
+  "score": 31.74,
+  "rank": 105,
   "proposicoes": [
     {
       "id": 2654382,
@@ -33,6 +33,33 @@
       "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar a pirâmide financeira e readequar proporcionalmente as penas das fraudes praticadas contra número indeterminado de pessoas, e revoga o inciso IX do art. 2º da Lei nº 1.521, de 26 de dezembro de 1951.",
       "data": "2026-12-03T10:00",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661794"
+    },
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    },
+    {
+      "id": 2665676,
+      "tipo": "PL",
+      "numero": 6304,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.483, de 21 de setembro de 2017, para instituir redutores de taxas de juros e estabelecer regras de transparência.",
+      "data": "2026-12-15T17:10",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665676"
+    },
+    {
+      "id": 2665687,
+      "tipo": "PLP",
+      "numero": 350,
+      "ano": 2026,
+      "ementa": "Autoriza a União a instituir o Programa de Valorização Patrimonial e do Investimento; altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), e a Lei Complementar nº 200, de 30 de agosto de 2023; e dá outras providências.",
+      "data": "2026-12-15T17:15",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665687"
     }
   ],
   "discursos": [

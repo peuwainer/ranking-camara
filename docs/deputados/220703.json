@@ -4,8 +4,8 @@
   "partido": "AVANTE",
   "uf": "BA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220703.jpg",
-  "score": 29.12,
-  "rank": 187,
+  "score": 29.98,
+  "rank": 157,
   "proposicoes": [
     {
       "id": 2664066,
@@ -15,6 +15,24 @@
       "ementa": "Veda a intermediação obrigatória das agências de turismo nos casos de alteração ou cancelamento de passagens aéreas e serviços correlatos adquiridos de agências de turismo.",
       "data": "2026-12-09T19:28",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664066"
+    },
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    },
+    {
+      "id": 2665816,
+      "tipo": "EMP",
+      "numero": 11,
+      "ano": 0,
+      "ementa": "O CONTRAN regulamentará o credenciamento para prestação de serviço pelas Escolas de Trânsito, pelo Serviço Nacional de Aprendizagem do Transporte – SENAT e por outras entidades destinadas à formação de condutores, bem como as exigências necessárias para o exercício das atividades de instrutor e examinador.” (NR)",
+      "data": "2026-12-15T19:37",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665816"
     }
   ],
   "discursos": [

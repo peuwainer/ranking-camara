@@ -4,8 +4,8 @@
   "partido": "PCdoB",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/74848.jpg",
-  "score": 42.06,
-  "rank": 18,
+  "score": 42.36,
+  "rank": 17,
   "proposicoes": [
     {
       "id": 2654382,
@@ -114,6 +114,15 @@
       "ementa": "“Dispõe sobre a interoperabilidade de dados em saúde no âmbito do Sistema Único de Saúde – SUS, a Rede Nacional de Dados em Saúde – RNDS, as Plataformas SUS Digital e dá outras providências.”",
       "data": "2026-12-08T17:29",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663023"
+    },
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
     }
   ],
   "discursos": [

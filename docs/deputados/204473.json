@@ -4,9 +4,28 @@
   "partido": "PL",
   "uf": "RN",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204473.jpg",
-  "score": 25.95,
-  "rank": 342,
-  "proposicoes": [],
+  "score": 26.82,
+  "rank": 310,
+  "proposicoes": [
+    {
+      "id": 2665367,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 10.826, de 22 de dezembro de 2003, para disciplinar a regulamentação administrativa do registro e da aquisição de armas de fogo e a validade territorial do Certificado de Registro de Arma de Fogo.",
+      "data": "2026-12-15T11:28",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665367"
+    },
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    }
+  ],
   "discursos": [
     {
       "data": "2026-12-08T18:28",

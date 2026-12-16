@@ -4,8 +4,8 @@
   "partido": "PSD",
   "uf": "CE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220658.jpg",
-  "score": 30.78,
-  "rank": 125,
+  "score": 31.6,
+  "rank": 112,
   "proposicoes": [
     {
       "id": 2660886,
@@ -42,6 +42,24 @@
       "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor sobre opção de cancelamento imediato em contratos de adesão com renovação automática.",
       "data": "2026-12-08T17:34",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663040"
+    },
+    {
+      "id": 2665442,
+      "tipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "data": "2026-12-15T12:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    },
+    {
+      "id": 2665593,
+      "tipo": "EMP",
+      "numero": 8,
+      "ano": 0,
+      "ementa": "Acrescentem-se os §§ 3º e 4º ao art. 156-A e o § 4º ao art. 156-B da Lei nº 9.503, de 23 de setembro de 1997, na forma do art. 2º do Substitutivo adotado pela Comissão Especial.",
+      "data": "2026-12-15T15:06",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665593"
     }
   ],
   "discursos": [
