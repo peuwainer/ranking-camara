@@ -4,27 +4,9 @@
   "partido": "PT",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220606.jpg",
-  "score": 34.07,
-  "rank": 63,
+  "score": 34.95,
+  "rank": 52,
   "proposicoes": [
-    {
-      "id": 2654382,
-      "tipo": "PLP",
-      "numero": 307,
-      "ano": 2026,
-      "ementa": "Institui o Imposto sobre Grandes  Fortunas, previsto no art. 153, inciso VII, da Constituição Federal.",
-      "data": "2026-11-17T10:55",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654382"
-    },
-    {
-      "id": 2654838,
-      "tipo": "PL",
-      "numero": 5889,
-      "ano": 2026,
-      "ementa": "Dispõe sobre a incidência do Imposto sobre a Renda das Pessoas Físicas sobre lucros e dividendos distribuídos por pessoas jurídicas, altera as Leis nº 9.249, de 26 de dezembro de 1995, e nº 9.250, de 26 de dezembro de 1995, e dá outras providências.",
-      "data": "2026-11-17T18:44",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654838"
-    },
     {
       "id": 2660840,
       "tipo": "SBT",
@@ -42,9 +24,92 @@
       "ementa": "",
       "data": "2026-12-02T12:40",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661164"
+    },
+    {
+      "id": 2667174,
+      "tipo": "PL",
+      "numero": 6383,
+      "ano": 2026,
+      "ementa": "Institui diretrizes para a participação social no ciclo das políticas públicas federais, com educação popular e articulação territorial nos Estados e no Distrito Federal.",
+      "data": "2026-12-17T11:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667174"
+    },
+    {
+      "id": 2667175,
+      "tipo": "PL",
+      "numero": 6384,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 4.595, de 29 de junho de 1995, para inserir os princípios que devem reger a atuação do CMN e a ele adicionar novas competências, e a Lei nº 9.069, de 29 de junho de 1995, para adicionar novos integrantes ao Conselho Monetário Nacional.",
+      "data": "2026-12-17T11:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667175"
+    },
+    {
+      "id": 2667176,
+      "tipo": "PLP",
+      "numero": 360,
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024 e a Lei Complementar nº 101, de 4 de maio de 2000, para assegurar a participação social na definição das programações orçamentárias, ampliar a transparência e instituir o acompanhamento dos resultados de sua execução.",
+      "data": "2026-12-17T11:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667176"
     }
   ],
   "discursos": [
+    {
+      "data": "2026-12-15T20:44",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. REIMONT (Bloco/PT - RJ. Pela ordem. Sem revisão do orador.) - A Federação do PT orienta \"não\", Sr. Presidente. Há pouco, os Deputados do PL falaram em corte na carne. Eu queria lembrar que, nos ",
+      "transcricao": "O SR. REIMONT (Bloco/PT - RJ. Pela ordem. Sem revisão do orador.) - A Federação do PT orienta \"não\", Sr. Presidente. Há pouco, os Deputados do PL falaram em corte na carne. Eu queria lembrar que, nos últimos 3 anos  digo isto para dar uma orientação também ao PL, se assim posso fazê-lo , foram destinados ao PL 13 bilhões e 800 milhões em emenda parlamentar individual. Portanto, há aí um caminho para se fazer um corte na carne, sabiam disso? Os Deputados do PL indicaram, nos últimos 3 anos, 13,8 bilhões de reais! E nesse cálculo nem estão incluídas as emendas coletivas de bancada da Comissão. Foram 13,8 bilhões de reais em emendas do PL nos últimos 3 anos. Está aí um bom caminho para se cortar na carne. O Governo do Presidente Lula tem compromisso fiscal e compromisso social."
+    },
+    {
+      "data": "2026-12-15T20:00",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. REIMONT (Bloco/PT - RJ. Pela ordem. Sem revisão do orador.) - Presidente, o Deputado Arnaldo Jardim está de parabéns pelo relatório muito bem colocado e muito bem-feito. Dois projetos foram apen",
+      "transcricao": "O SR. REIMONT (Bloco/PT - RJ. Pela ordem. Sem revisão do orador.) - Presidente, o Deputado Arnaldo Jardim está de parabéns pelo relatório muito bem colocado e muito bem-feito. Dois projetos foram apensados, e o apensamento foi muito feliz, porque estamos tratando da reciclagem e da valorização dos catadores e estamos também, neste momento, trabalhando a questão do esporte e a da cultura, que são fundamentais para o progresso do nosso povo. Este projeto veio muito a calhar nesta semana. Houve aqui um ataque ao esporte brasileiro, de modo particular ao futebol feminino, e estamos dando uma resposta com este projeto. Aproveitando que estou aqui orientando pelo Governo, quero dizer que o Governo do Presidente Lula é muito comprometido com as crianças e adolescentes, é muito comprometido com a causa das pessoas com deficiência, é muito comprometido com o tratamento de câncer. Nós haveremos de avançar em relação a todas essas políticas. A orientação é \"sim\", Presidente."
+    },
+    {
+      "data": "2026-12-15T17:12",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. REIMONT (Bloco/PT - RJ. Pela ordem. Sem revisão do orador.) - Deputada Lídice da Mata, eu quero agradecer por tantos ensinamentos que recebemos da convivência com V.Exa. Lembro-me, na Comissão d",
+      "transcricao": "O SR. REIMONT (Bloco/PT - RJ. Pela ordem. Sem revisão do orador.) - Deputada Lídice da Mata, eu quero agradecer por tantos ensinamentos que recebemos da convivência com V.Exa. Lembro-me, na Comissão de Educação, do quanto V.Exa. norteia os nossos debates e as nossas lutas. A atividade política precisa ter ternura, e V.Exa. tem; precisa ter vigor, e isso não lhe falta. Então, queremos lhe agradecer muito. A Bahia perde sem a sua representação aqui no Congresso Nacional; o Congresso Nacional perde não tendo V.Exa. aqui; e o Brasil perde não tendo uma Parlamentar da sua envergadura, Deputada Lídice. Portanto, parabéns! Vi V.Exa. com lágrimas nos olhos, com emoção no coração, com a voz embargada, mas, com certeza, com a alma enlevada, porque o que V.Exa. fez e faz é motivo para se orgulhar muito. Muito obrigado."
+    },
+    {
+      "data": "2026-12-15T16:28",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. REIMONT (Bloco/PT - RJ. Pela ordem. Sem revisão do orador.) - Pelo PT do Rio de Janeiro, Deputada Benedita da Silva, eu tenho o prazer e a honra de cumprimentá-la e de dizer que você é para nós ",
+      "transcricao": "O SR. REIMONT (Bloco/PT - RJ. Pela ordem. Sem revisão do orador.) - Pelo PT do Rio de Janeiro, Deputada Benedita da Silva, eu tenho o prazer e a honra de cumprimentá-la e de dizer que você é para nós do Rio de Janeiro, para o nosso Partido das Trabalhadoras e dos Trabalhadores, um farol. Você chegou à Câmara Municipal do Rio de Janeiro em 1982, vinda do Morro do Chapéu Mangueira, vinda do Morro da Babilônia, daquela região de favela da Zona Sul do Rio de Janeiro, enfrentando aqueles e aquelas que diziam que a Câmara Municipal do Rio de Janeiro, apelidada de \"gaiola de ouro\", esse nome jocoso e ao mesmo tempo pejorativo, não era o lugar que você deveria ocupar. E depois você ainda ocupou tantos outros espaços! Benedita da Silva, você é um farol para nós! Muito obrigado por tanto e por tudo que você nos inspira!"
+    },
+    {
+      "data": "2026-12-15T14:52",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. REIMONT (Bloco/PT - RJ. Pela ordem. Sem revisão do orador.) - Sr. Presidente, quero retomar o assunto sobre o qual já falei hoje. Nesta terça-feira, 15 de dezembro de 2026, faço questão de dizer",
+      "transcricao": "O SR. REIMONT (Bloco/PT - RJ. Pela ordem. Sem revisão do orador.) - Sr. Presidente, quero retomar o assunto sobre o qual já falei hoje. Nesta terça-feira, 15 de dezembro de 2026, faço questão de dizer do meu orgulho de quem votou a favor e trabalhou incansavelmente, desde o início, por essa conquista histórica para a classe trabalhadora do Brasil, para os brasileiros e as brasileiras que constroem a nossa riqueza. Às 23h59min de hoje, encerra-se o julgamento no Supremo Tribunal Federal sobre a transição da escala 6 por 1 para a escala 5 por 2. No minuto seguinte, à zero hora desta quarta-feira, começa a valer, na prática, a primeira etapa dessa vitória, que é a redução da jornada máxima semanal de 44 para 42 horas. O momento exige muita atenção. O Supremo está a apenas 1 voto de formar maioria para rejeitar qualquer tentativa de adiamento, acompanhando o voto firme do equilibrado Relator Ministro Flávio Dino, já seguido por Gilmar Mendes, Cármen Lúcia, Alexandre de Moraes e, hoje pela manhã, de Cristiano Zanin. Sabemos que houve pressões de setores que tentam adiar essa conquista, inclusive com recomendações para adiar o início dessa transição, mas o Brasil não pode mais esperar, não pode mesmo. O fim da exaustiva escala 6 por 1 é uma questão de dignidade humana, de saúde mental e física, de direito ao convívio familiar. Ninguém aguenta mais trabalhar 6 dias seguidos para ter apenas 1 dia de descanso, muitas vezes gastando as suas energias apenas para recuperar forças para a semana seguinte. A partir de amanhã, Sr. Presidente, Srs. Deputados e Sras. Deputadas, milhões de brasileiras e brasileiros dão o primeiro passo rumo a uma vida com mais tempo para lazer, mais tempo para estudar, para cuidar dos filhos e também para viver com mais dignidade. É claro que estaremos vigilantes para que as regras de compensação e as negociações coletivas respeitem rigorosamente os direitos de quem produz a riqueza do nosso País, sem perda salarial e sem precarização. Hoje é dia de celebrar vitória, a vitória da mobilização popular e da sensibilidade desta Casa e do Supremo Tribunal Federal e do Presidente Lula. A escala 5 por 2 não é apenas uma mudança no relógio de ponto, é um resgate da cidadania. Seguimos firmes ao lado dos trabalhadores e trabalhadoras acompanhando cada passo dessa vitória nesta transição histórica. Viva a classe trabalhadora!"
+    },
+    {
+      "data": "2026-12-15T14:32",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. REIMONT (Bloco/PT - RJ. Pela ordem. Sem revisão do orador.) - Presidente, eu queria lembrar que amanhã, 16 de dezembro, entrará em vigor a escala 5 por 2, estabelecendo o fim da escala 6 por 1. ",
+      "transcricao": "O SR. REIMONT (Bloco/PT - RJ. Pela ordem. Sem revisão do orador.) - Presidente, eu queria lembrar que amanhã, 16 de dezembro, entrará em vigor a escala 5 por 2, estabelecendo o fim da escala 6 por 1. O Supremo Tribunal Federal, certamente até as 23h59min de hoje, reunirá os votos suficientes para manter a data de amanhã. Temos acompanhado Brasil afora notícias sobre a relevância do fim da escala 6 por 1 e da implementação da escala 5 por 2. Eu, que fiz parte da Comissão que tratou do assunto, levei como contribuição um estudo feito por umas lojas de shopping do Rio de Janeiro e de São Paulo, que dizia que, com a implementação da escala 5 por 2, o nível de absenteísmo diminui fortemente e a produtividade e a economicidade do empresário aumentam. Essa é uma realidade."
+    },
+    {
+      "data": "2026-12-15T13:44",
+      "fase": "Breves Comunicações",
+      "tipo": "BREVES COMUNICAÇÕES",
+      "resumo": "O SR. REIMONT (Bloco/PT - RJ. Sem revisão do orador.) - Presidenta, nós estamos na última semana de trabalho neste ano aqui na Câmara Federal. É muito bom a gente destacar alguns elementos que a gente",
+      "transcricao": "O SR. REIMONT (Bloco/PT - RJ. Sem revisão do orador.) - Presidenta, nós estamos na última semana de trabalho neste ano aqui na Câmara Federal. É muito bom a gente destacar alguns elementos que a gente não pode perder de vista. Há um desejo insaciável de encarceramento da nossa adolescência. Nós temos que livrar a nossa consciência desta ideia que querem passar para nós: de que, encarcerando nossos meninos e nossas meninas, nós estaremos resolvendo o problema da violência no Brasil. É preciso lembrar que, no Brasil, onde nós temos hoje quase 900 mil presidiários adultos, nós temos 12 mil adolescentes cumprindo medidas socioeducativas nas casas que fazem esse acolhimento. Portanto, quando dizem que os meninos e os adolescentes são responsáveis pela violência nas cidades, na verdade, estão nos enganando. Menos de 1% dos crimes  menos de 1%  é cometido por adolescentes. E é bom nós sabermos que quase 15% dos homicídios cometidos por adultos atingem diretamente nossos adolescentes. Nós precisamos entender isto: estamos dizendo que queremos encarcerar aqueles que têm sido vítimas da violência nas nossas cidades. A PEC 32/2015 não foi debatida exaustivamente  deve ser mais debatida , mas vem a Plenário, certamente, nesta semana. Nós faremos o debate correto. A sociedade precisa saber o que se passa e não pode ser enganada pelo entendimento de que os nossos adolescentes são os responsáveis pela violência nas nossas cidades e que, ao encarcerarmos esses adolescentes, estarão resolvidas as questões da violência nas nossas cidades, nos grandes centros urbanos. Não é verdade. Nós precisamos entender que a rede de proteção dos adolescentes que temos no Brasil ainda está muito aquém do que deveria ser. Cito como exemplo a cidade onde eu vivo, a cidade do Rio de Janeiro, onde temos cerca de 6,9 milhões de habitantes. De acordo com o Conselho Nacional dos Direitos da Criança e do Adolescente  Conanda, nós deveríamos ter um conselho tutelar para cada 100 mil habitantes. O Rio de Janeiro tem apenas dezenove conselhos tutelares. Se nós não cuidamos da nossa adolescência, se nós levamos a nossa adolescência para o cárcere, se nós não protegemos a nossa adolescência, nós damos um recado errado para a sociedade. É o que faremos se levarmos os nossos meninos para um espaço que, para eles, jamais será um espaço de ressocialização. Eles sairão desse espaço com muito mais ânsia e com muito mais vontade de estar nos caminhos equivocados. Portanto, nós vamos nos manifestar veementemente contra a redução da maioridade penal, aqui no Plenário da Câmara dos Deputados, nesta semana."
+    },
+    {
+      "data": "2026-12-15T12:56",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. REIMONT (Bloco/PT - RJ. Pela ordem. Sem revisão do orador.) - Presidente, no dia de ontem, o Rio de Janeiro viveu um momento de resgate. Há 33 anos aconteceu a chacina da Candelária, e ontem o M",
+      "transcricao": "O SR. REIMONT (Bloco/PT - RJ. Pela ordem. Sem revisão do orador.) - Presidente, no dia de ontem, o Rio de Janeiro viveu um momento de resgate. Há 33 anos aconteceu a chacina da Candelária, e ontem o Ministério dos Direitos Humanos e também o Governo do Estado foram fazer uma reparação a essa chacina covarde que assassinou crianças e adolescentes numa noite do ano de 1993. O ato de ontem, que aconteceu dentro da Igreja da Candelária ao final da tarde com uma celebração ecumênica, selou o compromisso do Governo brasileiro de pedir perdão às famílias daquelas crianças assassinadas e de selar também alguns atos de reparação. Cabe agora a nós, que sabemos que não é nenhum ato desses que vai apagar o sofrimento dessas famílias, perseguir isso para que esse processo seja verdadeiramente reparatório para essas famílias."
+    },
     {
       "data": "2026-12-02T21:56",
       "fase": "Ordem do Dia",

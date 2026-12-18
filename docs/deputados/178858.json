@@ -4,8 +4,8 @@
   "partido": "PSB",
   "uf": "BA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178858.jpg",
-  "score": 26.46,
-  "rank": 335,
+  "score": 27.36,
+  "rank": 308,
   "proposicoes": [
     {
       "id": 2665442,
@@ -17,7 +17,15 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-15T17:24",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. MÁRIO NEGROMONTE JR. (PSB - BA. Pela ordem. Sem revisão do orador.) - Minha querida Deputada Lídice da Mata, do nosso partido, o PSB, que Deus a continue abençoando e que eu possa também beber d",
+      "transcricao": "O SR. MÁRIO NEGROMONTE JR. (PSB - BA. Pela ordem. Sem revisão do orador.) - Minha querida Deputada Lídice da Mata, do nosso partido, o PSB, que Deus a continue abençoando e que eu possa também beber da sabedoria dessa grande mulher histórica do nosso Estado, primeira Prefeita da capital, Senadora do nosso Estado, Deputada Constituinte, Deputada Estadual. Eu tenho certeza, Lídice, de que você tem muito a contribuir para a Bahia e para o Brasil. Conte comigo! Vamos juntos ajudar a construir o nosso partido, o PSB, na Bahia, e a federação, junto com o PDT, que é uma federação histórica! Nós vamos ter uma missão grande pela frente ao lado de João Campos, do nosso Presidente Lula e do nosso Governador Jerônimo. Viva essa grande mulher! Um beijo no seu coração! Conte comigo, Lídice."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Comissão de Minas e Energia",

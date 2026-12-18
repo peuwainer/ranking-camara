@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/98057.jpg",
-  "score": 30.62,
-  "rank": 145,
+  "score": 31.06,
+  "rank": 141,
   "proposicoes": [
     {
       "id": 2664218,
@@ -60,9 +60,92 @@
       "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004.",
       "data": "2026-12-15T18:46",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665781"
+    },
+    {
+      "id": 2666726,
+      "tipo": "EMP",
+      "numero": 6,
+      "ano": 0,
+      "ementa": "Dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares e dá outras providências.",
+      "data": "2026-12-16T16:02",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666726"
+    },
+    {
+      "id": 2666894,
+      "tipo": "PL",
+      "numero": 6359,
+      "ano": 2026,
+      "ementa": "Institui o Sistema Nacional de Enfrentamento às Organizações Criminosas (SINEOC), estabelece seus objetivos, princípios, diretrizes, instrumentos de cooperação interfederativa e interinstitucional.",
+      "data": "2026-12-16T19:12",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666894"
+    },
+    {
+      "id": 2666895,
+      "tipo": "PL",
+      "numero": 6360,
+      "ano": 2026,
+      "ementa": "Altera o Decreto-Lei nº 37, de 18 de novembro de 1966, e o Decreto-Lei nº 1.455, de 7 de abril de 1976, para fortalecer o combate à pirataria no comércio eletrônico e para dispor sobre a aplicação da pena de perdimento de mercadorias em violação de direitos de propriedade intelectual.",
+      "data": "2026-12-16T19:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666895"
     }
   ],
   "discursos": [
+    {
+      "data": "2026-12-15T20:48",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. LAFAYETTE DE ANDRADA (PL - MG. Pela ordem. Sem revisão do orador.) - Sr. Presidente, a Constituição é muito clara: Art. 146. Cabe à lei complementar: ............................................",
+      "transcricao": "O SR. LAFAYETTE DE ANDRADA (PL - MG. Pela ordem. Sem revisão do orador.) - Sr. Presidente, a Constituição é muito clara: Art. 146. Cabe à lei complementar: ............................................................. III - ....................................................... a) definição de tributos e de suas espécies (...); E refere-se a crédito. Cabe à lei complementar. Este artigo fala de crédito. Em seguida, na própria Constituição Federal, o art. 62 fala de maneira bem clara: Art. 62. .................................................... § 1º É vedada a edição de medidas provisórias sobre matéria: ................................................................ III - reservada a lei complementar; Portanto, Sr. Presidente, é claramente inconstitucional este artigo. Por isso, a Minoria vota \"sim\", pela supressão do artigo."
+    },
+    {
+      "data": "2026-12-15T20:16",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. LAFAYETTE DE ANDRADA (PL - MG. Pela ordem. Sem revisão do orador.) - Sr. Presidente, o PL orienta \"sim\" ao destaque do Deputado Fred Costa. É uma questão de justiça. Na semana passada  é isso q",
+      "transcricao": "O SR. LAFAYETTE DE ANDRADA (PL - MG. Pela ordem. Sem revisão do orador.) - Sr. Presidente, o PL orienta \"sim\" ao destaque do Deputado Fred Costa. É uma questão de justiça. Na semana passada  é isso que todos precisam entender , o Governo encaminhou para cá, naquelas políticas fiscais, uma redução das políticas públicas, para todas as políticas públicas. Agora, o Governo voltou atrás. Achou importante retomar os patamares antigos para o esporte, o audiovisual, a cultura. O.k., mas está se esquecendo das pessoas com câncer, dos idosos  pelo amor de Deus! O destaque do Deputado Fred Costa é para que não nos esqueçamos também dessas categorias. Nós não podemos aqui massacrar o idoso, massacrar o paciente com câncer. Pelo amor de Deus, se o Governo voltou atrás para favorecer o esporte e o audiovisual, ele tem que voltar atrás também para favorecer os portadores de câncer, os portadores de deficiência, os idosos. O PL orienta \"sim\"."
+    },
+    {
+      "data": "2026-12-15T20:08",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. LAFAYETTE DE ANDRADA (PL - MG. Pela ordem. Sem revisão do orador.) - Eu acho que as pessoas não estão entendendo o que é o destaque. A cultura e o esporte estão salvos. O destaque do Deputado Fr",
+      "transcricao": "O SR. LAFAYETTE DE ANDRADA (PL - MG. Pela ordem. Sem revisão do orador.) - Eu acho que as pessoas não estão entendendo o que é o destaque. A cultura e o esporte estão salvos. O destaque do Deputado Fred Costa quer salvar também as pessoas com câncer, os idosos e os deficientes. O destaque não mexe na cultura, não mexe no esporte, isso já foi garantido."
+    },
+    {
+      "data": "2026-12-15T19:56",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. LAFAYETTE DE ANDRADA (PL - MG. Pela ordem. Sem revisão do orador.) - Sr. Presidente, a Oposição vai orientar \"não\" porque, na semana passada, esta Casa votou o ajuste fiscal  não com o nosso vo",
+      "transcricao": "O SR. LAFAYETTE DE ANDRADA (PL - MG. Pela ordem. Sem revisão do orador.) - Sr. Presidente, a Oposição vai orientar \"não\" porque, na semana passada, esta Casa votou o ajuste fiscal  não com o nosso voto  e houve um corte linear em todas as políticas públicas do Governo: as políticas da educação, da cultura, do esporte, dos deficientes, do combate ao câncer. Agora estamos repristinando, estamos blindando, com justiça, eu acho, os catadores. Não vai haver corte na política de incentivo aos catadores, e também na do esporte, e também na da cultura, mas está mantido o corte nas políticas de combate ao câncer e nas dos deficientes. Nós vamos salvar a do esporte e a Lei Rouanet, e vamos cortar as dos deficientes, vamos cortar as políticas de combate ao câncer, vamos cortar as dos idosos? É isso que vamos votar aqui agora? Entende a Oposição que este projeto não é bom. A Oposição orienta \"não\"."
+    },
+    {
+      "data": "2026-12-15T19:28",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. LAFAYETTE DE ANDRADA (PL - MG. Pela ordem. Sem revisão do orador.) - Foram \"blindados\", entre aspas, ou seja, foram retirados da redução o esporte e a cultura, e agora os recicláveis. Fica manti",
+      "transcricao": "O SR. LAFAYETTE DE ANDRADA (PL - MG. Pela ordem. Sem revisão do orador.) - Foram \"blindados\", entre aspas, ou seja, foram retirados da redução o esporte e a cultura, e agora os recicláveis. Fica mantida, então  essa é a minha pergunta  a redução para o deficiente, para o tratamento de câncer, para o idoso e para o adolescente? Quero só um esclarecimento, porque foram vários os pareceres. A minha pergunta é esta: o esporte, a cultura e, agora, os recicláveis vão ficar intactos? Vai haver redução para o idoso, para a criança, para o tratamento de câncer e para o deficiente? Esse é o esclarecimento que eu quero obter, Sr. Relator. Muito obrigado."
+    },
+    {
+      "data": "2026-12-15T15:16",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. LAFAYETTE DE ANDRADA (PL - MG. Pela ordem. Sem revisão do orador.) - Eu gostaria de fazer uma homenagem ao eminente Deputado Tarcísio Motta, do PSOL do Estado do Rio de Janeiro. Somos de campos ",
+      "transcricao": "O SR. LAFAYETTE DE ANDRADA (PL - MG. Pela ordem. Sem revisão do orador.) - Eu gostaria de fazer uma homenagem ao eminente Deputado Tarcísio Motta, do PSOL do Estado do Rio de Janeiro. Somos de campos políticos opostos: ele é do PSOL e eu sou do PL; ele representa a Esquerda e eu sou aqui um membro da Direita. Mas eu quero aqui, Deputado Tarcísio, dizer que V.Exa., neste Congresso, honrou o seu mandato, trouxe as suas ideias para o debate e lutou por aquilo em que acredita. E é disto que se faz a democracia: da discussão de altíssimo nível de ideias, o que V.Exa. sempre fez. Isso V.Exa. soube fazer aqui no Parlamento, soube defender com firmeza e coragem suas convicções, embora muitas vezes diferentes das minhas. Eu quero dizer que V.Exa. engrandeceu o Congresso Nacional com a sua presença na tribuna. Parabéns pelo seu mandato! Tenho certeza de que o Rio de Janeiro perde um grande Parlamentar, mas as salas de aula ganham um grande professor."
+    },
+    {
+      "data": "2026-12-14T19:24",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. LAFAYETTE DE ANDRADA (PL - MG. Pela ordem. Sem revisão do orador.) - Sr. Presidente, nós temos visto ultimamente avançarem muito no Código Penal vários tipos penais contra a mulher, contra o neg",
+      "transcricao": "O SR. LAFAYETTE DE ANDRADA (PL - MG. Pela ordem. Sem revisão do orador.) - Sr. Presidente, nós temos visto ultimamente avançarem muito no Código Penal vários tipos penais contra a mulher, contra o negro, contra o idoso ou contra a criança. É claro que tudo isso é causa, sim, de agravante, mas nós temos que voltar ao bom senso: que seja proibido agredir alguém, proibido matar alguém. Não interessa se esse alguém é criança, é velho, é novo, é preto, é branco, é homem ou é mulher. Nós temos que proibir a agressão a alguém, não interessa se é velho, se é novo, se é homem, se é mulher, se é preto ou se é branco. É um idoso? O.k. É um caso de aumento de pena. Era uma criança indefesa? É um caso de aumento de pena. Porém, o tipo penal, o crime é você agredir alguém, sem distinção de sexo, cor ou religião. Nós temos que voltar ao bom senso e à doutrina dos antigos, que eram os sábios: todos os tipos penais eram contra alguém, não interessava quem era esse alguém. Você não pode cometer um crime de violência contra ninguém, independentemente de ser mulher, de ser homem, de ser velho ou de ser novo. Ninguém! Então, os tipos penais têm que ser contra alguém. E aí, sim, deve haver as causas de aumento de pena. É um idoso desprotegido? O.k. É uma mulher? O.k. Nós temos que voltar ao bom senso. Nós estamos perdendo a racionalidade. Esse projeto da misoginia é um caso claro disso. Muito obrigado, Sr. Presidente."
+    },
+    {
+      "data": "2026-12-14T18:44",
+      "fase": "Breves Comunicações",
+      "tipo": "BREVES COMUNICAÇÕES",
+      "resumo": "O SR. LAFAYETTE DE ANDRADA (PL - MG. Sem revisão do orador.) - Sr. Presidente, Srs. Deputados, nós estamos com uma pauta extensa para a semana toda, são dezenas de projetos. Entre eles está o famoso p",
+      "transcricao": "O SR. LAFAYETTE DE ANDRADA (PL - MG. Sem revisão do orador.) - Sr. Presidente, Srs. Deputados, nós estamos com uma pauta extensa para a semana toda, são dezenas de projetos. Entre eles está o famoso projeto da misoginia, que está causando certa perplexidade, porque estão criando um novo crime, que não existe no linguajar do Direito: misoginia. Mas o que seria a misoginia? A intenção seria dar maior proteção à mulher. Porém, o que está escrito no texto da lei, com todo o respeito, é um absurdo jurídico: estão modificando a Lei do Racismo para proteger a mulher. Então, o texto que virá ao plenário, se não for modificado, está dizendo o seguinte  lembro que o crime de racismo é imprescritível e inafiançável , que foi acrescentado à Lei do Racismo: \"Serão punidos, na forma desta lei, os crimes resultantes de discriminação ou preconceito de raça, cor, etnia, religião, procedência nacional ou misoginia\". O problema é que misoginia é uma figura que não existe no Direito. Então a própria lei está especificando o que seria misoginia, que passaria a ser crime: \"Para fins desta lei, considera-se ato de misoginia a prática, a indução ou a incitação de violência, de restrição ao pleno exercício de direitos ou de hostilidade à mulher em razão da condição de mulher\". Quem conhece um pouco de Direito sabe que, especialmente no Direito Penal, os tipos penais, os crimes, têm que ser muito claros, definir qual a conduta que você não pode praticar, porque é crime. Matar alguém é crime, é claro. Ninguém tem dúvida sobre isso. Aqui, criaram o crime de misoginia, passou a ser crime. E o que é isso? \"Indução ou incitação de violência\", \"restrição ao pleno exercício de direito\". Você está sendo acusado de restrição ao pleno exercício dos direitos de uma mulher ou de demonstrar hostilidade contra ela. Imagine que você esteja no Maracanã, Deputado Luiz Lima, e diga: \"Sai da frente, mulher!\" Você pode ser acusado de crime de misoginia por ter sido hostil, tratado de maneira degradante uma mulher. E é um crime inafiançável e imprescritível. O que significa ser imprescritível? Ele é um crime que sempre pode ser julgado. Daqui a 10 anos, por exemplo, uma senhora que você nunca viu na vida  ou que já tenha visto, que seja sua conhecida  poderá dizer: \"Olha, Sargento Fahur, eu me recordo bem de que, há 12 anos, você me deu um solavanco na fila do Maracanã e me hostilizou, disse: Sai da frente, mulher!\" Daqui a 10 anos, mesmo que você não se lembre desse episódio, você poderá ser processado e preso. Estamos vivendo hoje, Sr. Presidente, uma situação gravíssima. Em função da Lei Maria da Penha, hoje, um princípio sagrado no Direito, que é a presunção de inocência, já não existe mais quando se trata de penalidades contra a mulher. Hoje, na prática, embora isso não esteja escrito em lugar nenhum, se alguma mulher acusar um homem de ter cometido contra ela qualquer tipo de violência, esse homem vai ser encaminhado à delegacia, e ela não precisa provar. O princípio da presunção de inocência é o contrário: quem acusa tem que provar. Mas, agora, está invertido: você tem que provar que não fez nada. Hoje está sendo assim. Eu vou rememorar aqui um caso que chegou ao meu conhecimento por meio de uma advogada. Ela me contou que uma mulher havia sido estuprada e disse que tinha sido fulano, fez a denúncia contra fulano. O fulano disse que não  e, de fato, não tinha sido ele. Foi preso, foi julgado. Ela tinha sido estuprada, de fato. Colheram o sêmen dentro dela, fruto do estupro. O cara acusado estava preso. Fizeram o exame de DNA, não batia com o do cara que estava preso. Mas o juiz disse que ela tinha sido muito enfática no depoimento, e o homem continuou preso! Então, a presunção de inocência, hoje, está assim: tudo o que é relativo à mulher foi para o espaço. E aqui, agora, estão querendo colocar na Lei do Racismo esse crime de misoginia. É muito mais para lacrar do que efetivamente para proteger a mulher. Se quisermos de fato  e acho que todos queremos  proteger a mulher, a Lei Maria da Penha já traz todos os crimes que se possa imaginar que podem ser cometidos contra a mulher, de violência tanto moral quanto psicológica e sexual. Qualquer tipo de crime que possa existir contra a mulher está previsto na Lei Maria da Penha. Porém, a Lei Maria da Penha só é válida no âmbito familiar. Então, se quisermos de fato proteger a mulher  e acho que isso é louvável , basta modificar a Lei Maria da Penha, tirar essa parte de que ela só é válida no âmbito familiar, e está resolvido o assunto. Aí estaremos efetivamente protegendo as mulheres. Criando um crime novo, que não existe, de misoginia, na Lei do Racismo, nós estamos cometendo um absurdo jurídico, e amanhã todos nós vamos sofrer e chorar muito por cometer esta aberração jurídica. Temos que votar contra esse texto que está sendo apresentado. Muito obrigado, Sr. Presidente."
+    },
     {
       "data": "2026-12-09T19:04",
       "fase": "Ordem do Dia",

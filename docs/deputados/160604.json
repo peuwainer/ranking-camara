@@ -4,27 +4,9 @@
   "partido": "PT",
   "uf": "SC",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160604.jpg",
-  "score": 34.65,
-  "rank": 58,
+  "score": 38.48,
+  "rank": 29,
   "proposicoes": [
-    {
-      "id": 2654382,
-      "tipo": "PLP",
-      "numero": 307,
-      "ano": 2026,
-      "ementa": "Institui o Imposto sobre Grandes  Fortunas, previsto no art. 153, inciso VII, da Constituição Federal.",
-      "data": "2026-11-17T10:55",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654382"
-    },
-    {
-      "id": 2654838,
-      "tipo": "PL",
-      "numero": 5889,
-      "ano": 2026,
-      "ementa": "Dispõe sobre a incidência do Imposto sobre a Renda das Pessoas Físicas sobre lucros e dividendos distribuídos por pessoas jurídicas, altera as Leis nº 9.249, de 26 de dezembro de 1995, e nº 9.250, de 26 de dezembro de 1995, e dá outras providências.",
-      "data": "2026-11-17T18:44",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654838"
-    },
     {
       "id": 2655613,
       "tipo": "PL",
@@ -132,9 +114,136 @@
       "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
       "data": "2026-12-15T12:33",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    },
+    {
+      "id": 2666988,
+      "tipo": "EMP",
+      "numero": 9,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+      "data": "2026-12-16T20:03",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666988"
+    },
+    {
+      "id": 2666989,
+      "tipo": "EMP",
+      "numero": 10,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+      "data": "2026-12-16T20:03",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666989"
+    },
+    {
+      "id": 2666990,
+      "tipo": "EMP",
+      "numero": 11,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+      "data": "2026-12-16T20:03",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666990"
+    },
+    {
+      "id": 2666991,
+      "tipo": "EMP",
+      "numero": 12,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+      "data": "2026-12-16T20:03",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666991"
+    },
+    {
+      "id": 2667015,
+      "tipo": "EMP",
+      "numero": 12,
+      "ano": 0,
+      "ementa": "Emenda aditiva que cria deveres de transparência para sistemas de recomendação e de publicidade direcionada, assegura interoperabilidade e portabilidade desde a concepção e fortalece a soberania digital, renumerando-se os demais dispositivos.",
+      "data": "2026-12-16T20:42",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667015"
+    },
+    {
+      "id": 2667024,
+      "tipo": "EMP",
+      "numero": 15,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-16T21:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667024"
+    },
+    {
+      "id": 2667060,
+      "tipo": "EMP",
+      "numero": 22,
+      "ano": 0,
+      "ementa": "Acrescenta dispositivos ao Projeto de Lei 2.338, de 2023, para prevenir e punir a criação e a divulgação de conteúdo sintético íntimo não consentido e de manipulações digitais ofensivas (deepfakes e deepnudes) contra mulheres",
+      "data": "2026-12-16T23:09",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667060"
+    },
+    {
+      "id": 2667174,
+      "tipo": "PL",
+      "numero": 6383,
+      "ano": 2026,
+      "ementa": "Institui diretrizes para a participação social no ciclo das políticas públicas federais, com educação popular e articulação territorial nos Estados e no Distrito Federal.",
+      "data": "2026-12-17T11:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667174"
+    },
+    {
+      "id": 2667175,
+      "tipo": "PL",
+      "numero": 6384,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 4.595, de 29 de junho de 1995, para inserir os princípios que devem reger a atuação do CMN e a ele adicionar novas competências, e a Lei nº 9.069, de 29 de junho de 1995, para adicionar novos integrantes ao Conselho Monetário Nacional.",
+      "data": "2026-12-17T11:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667175"
+    },
+    {
+      "id": 2667176,
+      "tipo": "PLP",
+      "numero": 360,
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024 e a Lei Complementar nº 101, de 4 de maio de 2000, para assegurar a participação social na definição das programações orçamentárias, ampliar a transparência e instituir o acompanhamento dos resultados de sua execução.",
+      "data": "2026-12-17T11:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667176"
+    },
+    {
+      "id": 2667416,
+      "tipo": "EMP",
+      "numero": 4,
+      "ano": 0,
+      "ementa": "Altera as Leis Complementares nº 123, de 14 de dezembro de 2006, e nº 214, de 16 de janeiro de 2025, e a Lei nº 8.212, de 24 de julho de 1991, para atualizar os limites de receita bruta aplicáveis ao Simples Nacional e ao Microempreendedor Individual (MEI) transportador autônomo de cargas e dispor sobre a contratação de serviços de MEI e sobre o recolhimento das competências remidas pela Lei Complementar nº 238, de 21 de outubro de 2026, além de outras providências.",
+      "data": "2026-12-17T19:26",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667416"
     }
   ],
   "discursos": [
+    {
+      "data": "2026-12-15T21:24",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. PEDRO UCZAI (Bloco/PT - SC. Pela ordem. Sem revisão do orador.) - A Maioria vai votar \"não\", porque é um tema muito discutido pelas Lideranças das nossas bancadas em várias oportunidades, inclus",
+      "transcricao": "O SR. PEDRO UCZAI (Bloco/PT - SC. Pela ordem. Sem revisão do orador.) - A Maioria vai votar \"não\", porque é um tema muito discutido pelas Lideranças das nossas bancadas em várias oportunidades, inclusive com a presença do nobre Relator André Figueiredo, que contemplou o debate das associações e dos sindicatos e democraticamente construiu um texto que permite às diferentes representações defenderem os seus direitos à livre negociação no espaço público dos servidores públicos. Por isso, a nossa Maioria vota \"não\", pela continuidade da discussão e para deliberarmos, esta noite, sobre a matéria, defendendo os servidores públicos do nosso Brasil."
+    },
+    {
+      "data": "2026-12-15T17:24",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. PEDRO UCZAI (Bloco/PT - SC. Pela ordem. Sem revisão do orador.) - Deputada Lídice da Mata, em nome da bancada do Partido dos Trabalhadores e das Trabalhadoras e da nossa federação, nós queremos ",
+      "transcricao": "O SR. PEDRO UCZAI (Bloco/PT - SC. Pela ordem. Sem revisão do orador.) - Deputada Lídice da Mata, em nome da bancada do Partido dos Trabalhadores e das Trabalhadoras e da nossa federação, nós queremos cumprimentá-la e saudá-la por toda a sua trajetória, toda a sua experiência política. Falar em Constituinte e em Constituição Cidadã é falar de Lídice da Mata. Falar em democracia, contra a ditadura, contra o autoritarismo é falar em Lídice da Mata. Falar em direito das mulheres, direito do povo trabalhador é falar em Lídice da Mata. Falar em lealdade, em coerência é falar em Lídice da Mata. Por isso, quero cumprimentá-la e parabenizá-la por toda a sua trajetória e pela sua experiência humana. Eu sei que vai haver muitas e boas lutas que V.Exa. vai travar, vai enfrentar daqui para frente. Muita força para para você, muita energia para você! Continue lutando pelas mulheres e pela justiça. Um abraço, Lídice, de toda a nossa bancada! Continue com essa energia, essa força, essa utopia do sempre esperançar de Paulo Freire! A senhora representa a síntese desse esperançar, que tem compreensão e tem luta. Parabéns, Lídice da Mata!"
+    },
+    {
+      "data": "2026-12-15T16:20",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. PEDRO UCZAI (Bloco/PT - SC. Pela ordem. Sem revisão do orador.) - Sr. Presidente, em nome da nossa bancada e da nossa federação, queremos cumprimentar a Deputada Benedita da Silva pela história ",
+      "transcricao": "O SR. PEDRO UCZAI (Bloco/PT - SC. Pela ordem. Sem revisão do orador.) - Sr. Presidente, em nome da nossa bancada e da nossa federação, queremos cumprimentar a Deputada Benedita da Silva pela história que construiu nos espaços de luta. Nossa colega, nossa Deputada Federal pelo Rio de Janeiro, nossa grande liderança e referência para nós nas lutas pela democracia, nas lutas pela diversidade, nas lutas pela cultura e pela justiça social neste País. Deputada Benedita, nós temos muito orgulho da sua trajetória e da sua história. Temos muito orgulho de tudo o que você construiu neste Parlamento brasileiro e junto à nossa bancada. Parabéns! O povo brasileiro lhe agradece. Os negros e as negras lhe agradecem. As mulheres brasileiras lhe agradecem. Os trabalhadores e as trabalhadoras lhe agradecem. A nossa bancada também lhe deixa um beijo e um abraço! Obrigado."
+    },
+    {
+      "data": "2026-12-15T14:04",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. PEDRO UCZAI (Bloco/PT - SC. Pela ordem. Sem revisão do orador.) - O Brasil tem um novo Plano Nacional de Cultura para os próximos 10 anos, sancionada ontem pelo Presidente Lula. Parabéns aos faz",
+      "transcricao": "O SR. PEDRO UCZAI (Bloco/PT - SC. Pela ordem. Sem revisão do orador.) - O Brasil tem um novo Plano Nacional de Cultura para os próximos 10 anos, sancionada ontem pelo Presidente Lula. Parabéns aos fazedores de cultura, ao Ministério da Cultura, à Ministra Margareth Menezes! Tive a honra, nesta Casa, de ser o Relator do novo Plano Nacional de Cultura, que vai pensar o Brasil diverso, com a riqueza cultural do nosso País, com mais democracia e mais cultura, trazendo a memória, a história e o fortalecimento das políticas públicas da cultura brasileira. Viva a democracia! Viva a cultura brasileira! Viva o novo Plano Nacional de Cultura! Parabéns, Presidente Lula!"
+    },
     {
       "data": "2026-12-10T23:44",
       "fase": "Ordem do Dia",
@@ -288,6 +397,12 @@
       "nome": "Comissão de Turismo",
       "sigla": "CTUR",
       "cargo": "Suplente",
+      "desde": "2026-12-16T00:00"
+    },
+    {
+      "nome": "Comissão do Esporte",
+      "sigla": "CESPO",
+      "cargo": "Titular",
       "desde": "2026-12-16T00:00"
     }
   ],

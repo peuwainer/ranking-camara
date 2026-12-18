@@ -4,27 +4,9 @@
   "partido": "PT",
   "uf": "ES",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178873.jpg",
-  "score": 31.65,
-  "rank": 111,
+  "score": 33.32,
+  "rank": 75,
   "proposicoes": [
-    {
-      "id": 2654382,
-      "tipo": "PLP",
-      "numero": 307,
-      "ano": 2026,
-      "ementa": "Institui o Imposto sobre Grandes  Fortunas, previsto no art. 153, inciso VII, da Constituição Federal.",
-      "data": "2026-11-17T10:55",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654382"
-    },
-    {
-      "id": 2654838,
-      "tipo": "PL",
-      "numero": 5889,
-      "ano": 2026,
-      "ementa": "Dispõe sobre a incidência do Imposto sobre a Renda das Pessoas Físicas sobre lucros e dividendos distribuídos por pessoas jurídicas, altera as Leis nº 9.249, de 26 de dezembro de 1995, e nº 9.250, de 26 de dezembro de 1995, e dá outras providências.",
-      "data": "2026-11-17T18:44",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654838"
-    },
     {
       "id": 2657784,
       "tipo": "PLP",
@@ -69,6 +51,60 @@
       "ementa": "Dispõe sobre os reajustes dos preços dos derivados básicos de petróleo e do gás natural nas unidades produtoras ou de processamento da Petrobrás.",
       "data": "2026-12-11T09:37",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664630"
+    },
+    {
+      "id": 2666723,
+      "tipo": "PL",
+      "numero": 6340,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998 (Lei de Crimes Ambientais), e a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para qualificar o incêndio florestal doloso, incluí-lo no rol de crimes hediondos e dá outras providências.",
+      "data": "2026-12-16T15:50",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666723"
+    },
+    {
+      "id": 2666877,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+      "data": "2026-12-16T18:54",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666877"
+    },
+    {
+      "id": 2666998,
+      "tipo": "PLP",
+      "numero": 359,
+      "ano": 2026,
+      "ementa": "Altera o art. 493-A da Lei Complementar nº 214, de 16 de janeiro de 2025, para prever que o desenvolvimento e a gestão dos módulos, dos sistemas e dos componentes relativos à administração compartilhada do IBS e da CBS deverão objetivar a previsibilidade orçamentária, a desburocratização administrativa e a redução dos custos de conformidade tributária.",
+      "data": "2026-12-16T20:10",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666998"
+    },
+    {
+      "id": 2667174,
+      "tipo": "PL",
+      "numero": 6383,
+      "ano": 2026,
+      "ementa": "Institui diretrizes para a participação social no ciclo das políticas públicas federais, com educação popular e articulação territorial nos Estados e no Distrito Federal.",
+      "data": "2026-12-17T11:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667174"
+    },
+    {
+      "id": 2667175,
+      "tipo": "PL",
+      "numero": 6384,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 4.595, de 29 de junho de 1995, para inserir os princípios que devem reger a atuação do CMN e a ele adicionar novas competências, e a Lei nº 9.069, de 29 de junho de 1995, para adicionar novos integrantes ao Conselho Monetário Nacional.",
+      "data": "2026-12-17T11:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667175"
+    },
+    {
+      "id": 2667176,
+      "tipo": "PLP",
+      "numero": 360,
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024 e a Lei Complementar nº 101, de 4 de maio de 2000, para assegurar a participação social na definição das programações orçamentárias, ampliar a transparência e instituir o acompanhamento dos resultados de sua execução.",
+      "data": "2026-12-17T11:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667176"
     }
   ],
   "discursos": [],

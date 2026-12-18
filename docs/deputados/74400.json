@@ -4,18 +4,9 @@
   "partido": "PT",
   "uf": "RS",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/74400.jpg",
-  "score": 35.48,
-  "rank": 51,
+  "score": 34.87,
+  "rank": 54,
   "proposicoes": [
-    {
-      "id": 2654382,
-      "tipo": "PLP",
-      "numero": 307,
-      "ano": 2026,
-      "ementa": "Institui o Imposto sobre Grandes  Fortunas, previsto no art. 153, inciso VII, da Constituição Federal.",
-      "data": "2026-11-17T10:55",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654382"
-    },
     {
       "id": 2658878,
       "tipo": "EMP",
@@ -72,6 +63,13 @@
     }
   ],
   "discursos": [
+    {
+      "data": "2026-12-15T21:20",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. PAULO PIMENTA (Bloco/PT - RS. Pela ordem. Sem revisão do orador.) - Presidente, este é um projeto extremamente importante para a classe trabalhadora brasileira. É um projeto que vem sendo debati",
+      "transcricao": "O SR. PAULO PIMENTA (Bloco/PT - RS. Pela ordem. Sem revisão do orador.) - Presidente, este é um projeto extremamente importante para a classe trabalhadora brasileira. É um projeto que vem sendo debatido há muito tempo, com grande esforço do nosso Relator, o Deputado André Figueiredo, e há uma enorme expectativa em torno desta conquista, da valorização da representação sindical, da oportunidade da presença forte e ativa dos representantes dos trabalhadores e das trabalhadoras do serviço público na negociação coletiva, no âmbito federal, estadual e municipal. Para fortalecer os sindicatos como representantes da classe trabalhadora e fortalecer o mecanismo de negociação democrática, o Governo apoia este projeto, quer a aprovação deste projeto hoje e encaminha contra este requerimento de adiamento da discussão."
+    },
     {
       "data": "2026-12-11T13:32",
       "fase": "Ordem do Dia",

@@ -4,36 +4,9 @@
   "partido": "REPUBLICANOS",
   "uf": "DF",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204372.jpg",
-  "score": 37.85,
-  "rank": 33,
+  "score": 36.99,
+  "rank": 39,
   "proposicoes": [
-    {
-      "id": 2654022,
-      "tipo": "PL",
-      "numero": 5859,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 15.439, de 26 de junho de 2026, para assegurar o fornecimento gratuito e contínuo de sistemas de monitoramento da glicose às pessoas com diabetes mellitus tipo 1, no âmbito do Sistema Único de Saúde (SUS).",
-      "data": "2026-11-16T11:21",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654022"
-    },
-    {
-      "id": 2654821,
-      "tipo": "SBT",
-      "numero": 1,
-      "ano": 0,
-      "ementa": "Dispõe sobre a possibilidade de restrição judicial de acesso a estádios, arenas e eventos esportivos por pessoas condenadas por violência contra a mulher, crimes sexuais, maus-tratos aos animais e devedores de obrigação alimentar em situação de inadimplência reiterada, voluntária e injustificada, institui medidas socioeducativas de responsabilização, prevenção e reparação cívica, estabelece diretrizes de controle de acesso, proteção de dados pessoais e cooperação institucional, em consonância com a Lei Geral do Esporte, e dá outras providências.",
-      "data": "2026-11-17T18:26",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654821"
-    },
-    {
-      "id": 2654826,
-      "tipo": "SBT",
-      "numero": 1,
-      "ano": 0,
-      "ementa": "Institui a Política Nacional Janaína Barcelos de Acessibilidade Pedagógica para Estudantes com Deficiência Visual.",
-      "data": "2026-11-17T18:34",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654826"
-    },
     {
       "id": 2657758,
       "tipo": "EMP",
@@ -150,9 +123,26 @@
       "ementa": "Institui, em âmbito nacional, o Sistema de Alerta Infantil Imediato (SAII) para difusão célere de informações sobre crianças e adolescentes desaparecidos em risco, e para recebimento e encaminhamento de denúncias de aliciamento infantil em ambientes digitais, por meio das redes de telefonia celular, plataformas digitais e meios oficiais, e dá outras providências.",
       "data": "2026-12-10T10:28",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664144"
+    },
+    {
+      "id": 2666800,
+      "tipo": "EMP",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Dispõe sobre a criação, a regulamentação e a valorização da profissão de Brigadista Florestal e dá outras providências.",
+      "data": "2026-12-16T17:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666800"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-15T15:48",
+      "fase": "Breves Comunicações",
+      "tipo": "BREVES COMUNICAÇÕES",
+      "resumo": "O SR. JULIO CESAR RIBEIRO (Bloco/REPUBLICANOS - DF. Sem revisão do orador.) - Sr. Presidente, Sras. e Srs. Deputados, subo hoje a esta tribuna para manifestar o meu posicionamento contrário ao Projeto",
+      "transcricao": "O SR. JULIO CESAR RIBEIRO (Bloco/REPUBLICANOS - DF. Sem revisão do orador.) - Sr. Presidente, Sras. e Srs. Deputados, subo hoje a esta tribuna para manifestar o meu posicionamento contrário ao Projeto de Lei nº 896, de 2023, conhecido como PL da Misoginia. Deixo claro que ser contrário a esse projeto não significa ser contrário à proteção das mulheres. Repudio veementemente qualquer forma de violência, discriminação ou desrespeito à mulher. Minha trajetória parlamentar e os projetos que apresentei nesta Casa demonstram o compromisso que sempre tive com a defesa das mulheres brasileiras. Entretanto, precisamos ter responsabilidade com aquilo que estamos prestes a votar. O projeto pretende incluir a misoginia na Lei do Racismo, estabelecendo consequências penais extremamente graves a partir de conceitos que considero excessivamente subjetivos. O texto aprovado pelo Senado define misoginia como \"a conduta que exteriorize ódio ou aversão às mulheres\". Já a nova redação, apresentada pela Relatora nesta Casa, utiliza como conceito, entre outras expressões, \"hostilidade degradante à mulher\". Eu pergunto aos nobres colegas: o que exatamente caracteriza uma hostilidade degradante? Onde termina uma opinião legítima e começa a conduta criminosa? Quem estabelecerá esse limite? Estamos falando de uma legislação que pode levar um cidadão à prisão. Quando se trata da liberdade de alguém, não podemos deixar margem para interpretações tão amplas. Reconheço que a Relatora buscou aperfeiçoar o texto, inclusive acrescentando uma garantia expressa à liberdade religiosa. Contudo, entendo que essa alteração ainda não resolve a insegurança jurídica presente na proposta. Como cristão e defensor das liberdades individuais, preocupa-me que pastores, padres, professores, comunicadores e até mesmo mulheres possam ser alvo de denúncias e processos por manifestarem suas convicções pessoais, familiares e religiosas. Não podemos permitir que divergências de opinião sejam confundidas com prática criminosa. O Brasil já possui instrumentos legais para punir ameaças, perseguições, agressões, violência psicológica e feminicídio. Precisamos fortalecer as delegacias especializadas, garantir o cumprimento das medidas protetivas e assegurar que os agressores sejam efetivamente punidos. Por essa razão, manifesto meu voto contrário ao PL 896/2023. Sr. Presidente, eu peço que meu pronunciamento seja incluído no programa A Voz do Brasil. Obrigado, Sr. Presidente."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Comissão Especial destinada a proferir parecer ao Projeto de Lei Complementar nº 234, de 2024, do Sr. Felipe Carreras, que \"dispõe sobre incentivos e benefícios para fomentar as atividades de caráter desportivo e dá outras providências\"",

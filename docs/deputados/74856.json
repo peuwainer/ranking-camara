@@ -4,18 +4,9 @@
   "partido": "PSD",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/74856.jpg",
-  "score": 51.24,
-  "rank": 5,
+  "score": 57.02,
+  "rank": 4,
   "proposicoes": [
-    {
-      "id": 2654577,
-      "tipo": "SBT",
-      "numero": 1,
-      "ano": 0,
-      "ementa": "Aprova o texto do Tratado entre a República Federativa do Brasil e a República Cooperativa da Guiana sobre Auxílio Jurídico Mútuo em Matéria Penal, assinado em Georgetown, em 6 de maio de 2022.",
-      "data": "2026-11-17T13:48",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654577"
-    },
     {
       "id": 2655173,
       "tipo": "SBT",
@@ -231,9 +222,225 @@
       "ementa": "Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica",
       "data": "2026-12-15T21:40",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665910"
+    },
+    {
+      "id": 2666761,
+      "tipo": "EMP",
+      "numero": 7,
+      "ano": 0,
+      "ementa": "Emenda Supressiva a ao PL 3024-2026 - Tokenização imobiliária - Emolumentos",
+      "data": "2026-12-16T16:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666761"
+    },
+    {
+      "id": 2666762,
+      "tipo": "EMP",
+      "numero": 8,
+      "ano": 0,
+      "ementa": "Emenda Modificativa ao PL 3024-2026 - Tokenização imobiliária - Gratuidade dos emolumentos",
+      "data": "2026-12-16T16:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666762"
+    },
+    {
+      "id": 2667209,
+      "tipo": "EMP",
+      "numero": 29,
+      "ano": 0,
+      "ementa": "Direitos autorais e treinamento de modelos de IA.",
+      "data": "2026-12-17T12:38",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667209"
+    },
+    {
+      "id": 2667210,
+      "tipo": "EMP",
+      "numero": 30,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T12:42",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667210"
+    },
+    {
+      "id": 2667212,
+      "tipo": "EMP",
+      "numero": 31,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T12:47",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667212"
+    },
+    {
+      "id": 2667214,
+      "tipo": "EMP",
+      "numero": 33,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T12:54",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667214"
+    },
+    {
+      "id": 2667215,
+      "tipo": "EMP",
+      "numero": 34,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T13:00",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667215"
+    },
+    {
+      "id": 2667219,
+      "tipo": "EMP",
+      "numero": 35,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T13:09",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667219"
+    },
+    {
+      "id": 2667221,
+      "tipo": "EMP",
+      "numero": 36,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T13:16",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667221"
+    },
+    {
+      "id": 2667232,
+      "tipo": "EMP",
+      "numero": 37,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T13:19",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667232"
+    },
+    {
+      "id": 2667233,
+      "tipo": "EMP",
+      "numero": 38,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T13:22",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667233"
+    },
+    {
+      "id": 2667234,
+      "tipo": "EMP",
+      "numero": 39,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T13:26",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667234"
+    },
+    {
+      "id": 2667356,
+      "tipo": "EMP",
+      "numero": 46,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T16:48",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667356"
+    },
+    {
+      "id": 2667378,
+      "tipo": "EMP",
+      "numero": 63,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T17:20",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667378"
+    },
+    {
+      "id": 2667390,
+      "tipo": "EMP",
+      "numero": 68,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T17:50",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667390"
+    },
+    {
+      "id": 2667395,
+      "tipo": "EMP",
+      "numero": 70,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T18:10",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667395"
+    },
+    {
+      "id": 2667426,
+      "tipo": "EMP",
+      "numero": 73,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T19:42",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667426"
     }
   ],
   "discursos": [
+    {
+      "data": "2026-12-15T22:04",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "A SRA. LAURA CARNEIRO (Bloco/PSD - RJ. Pela ordem. Sem revisão da oradora.) - Eu queria apenas fazer um registro. O item 2 da pauta é um requerimento de minha autoria que solicita urgência para a tram",
+      "transcricao": "A SRA. LAURA CARNEIRO (Bloco/PSD - RJ. Pela ordem. Sem revisão da oradora.) - Eu queria apenas fazer um registro. O item 2 da pauta é um requerimento de minha autoria que solicita urgência para a tramitação de um projeto de lei, também de minha autoria, que trata de IA. É um projeto, Sr. Presidente, muito simples, que trata apenas de estabelecer que, em uma publicação com IA, algo que todos nós fazemos eventualmente, deverá obrigatoriamente estar escrito: \"Feito com IA\". Ocorre que esse requerimento de urgência acabou puxando a discussão sobre o relatório do nobre Deputado Aguinaldo Ribeiro, que ainda não foi entregue. Sr. Presidente, esse relatório, que alguns querem votar até sexta-feira, tem mais de quatrocentas páginas. No meu entendimento, não pode ser votado sem ser lido. Todas as entidades do Brasil, as da área de saúde, por exemplo, e a CNI estão se manifestando contrariamente. Hoje mesmo, na nossa bancada, nós discutimos isso, e V.Exa. estava presente. Então, Sr. Presidente, solicitei a retirada do pedido de urgência e, ao mesmo tempo, a desapensação do meu projeto, porque não quero ser responsável por, no âmbito de uma urgência que pedi, votarmos um projeto de IA. que nenhum de nós sabe nem o que é. Obrigada a V.Exa."
+    },
+    {
+      "data": "2026-12-15T21:36",
+      "fase": "Ordem do Dia",
+      "tipo": "PARECER",
+      "resumo": "A SRA. LAURA CARNEIRO (Bloco/PSD - RJ. Para proferir parecer. Sem revisão da oradora.) - Sr. Presidente, eu vou ler de novo o parecer. Não há outro jeito. Eu queria parabenizar a Deputada Maria do Ros",
+      "transcricao": "A SRA. LAURA CARNEIRO (Bloco/PSD - RJ. Para proferir parecer. Sem revisão da oradora.) - Sr. Presidente, eu vou ler de novo o parecer. Não há outro jeito. Eu queria parabenizar a Deputada Maria do Rosário por este projeto, que tipifica o crime de indução, instigação ou auxílio ao suicídio no contexto da violência doméstica. Eu contava no relatório, Sr. Presidente, o que aconteceu com uma menina de 22 anos no Ceará. A investigação não eximiu seu companheiro de crime, mas fez com que ele respondesse apenas por violência, e não pelo induzimento ao suicídio, como ficou demonstrado no celular que ela havia perdido  eu dizia isso antes. A proposição, Sr. Presidente, \"volta-se para uma das faces menos visíveis da letalidade associada à violência doméstica e familiar contra a mulher: aquela que não se materializa no golpe desferido pelo agressor, mas no desfecho autoinfligido de um ciclo prolongado de opressão. Levantamento do Ministério da Saúde que cruzou as notificações de violência do Sistema de Informação de Agravos de Notificação (Sinan) com os registros do Sistema de Informações sobre Mortalidade (SIM), entre 2011 e 2016, apurou que mulheres adultas com notificação prévia de violência tinham chance cerca de 151 vezes maior de morrer por homicídio ou suicídio do que a população feminina em geral. Nesse grupo, homicídios e suicídios responderam, em conjunto, por 83% dos óbitos por causas externas\". Essa é a motivação do projeto, Sr. Presidente. Vou à conclusão do voto. \"Ante o exposto, no âmbito da Comissão de Segurança Pública e Combate ao Crime Organizado, somos pela aprovação do Projeto de Lei nº 2.493, de 2026. No âmbito da Comissão de Defesa dos Direitos da Mulher, somos pela aprovação do Projeto de Lei nº 2.493, de 2026. Por fim, na Comissão de Constituição e Justiça e de Cidadania, somos pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 2.493, de 2026, e, no mérito, somos pela aprovação na forma do substitutivo em anexo.\" Queria agradecer à assessoria técnica desta Casa e ao Ministério da Justiça, que contribuíram para que a gente aperfeiçoasse ainda mais o projeto, que, eu sei, não é só da Deputada Maria do Rosário, mas também do Deputado Pedro Uczai. Com este projeto, pelo menos nesta legislatura, a minha chance de estar na tribuna se finaliza. É o último projeto que eu relato, o qual defende a mulher brasileira, e isso me deixa muito feliz, Deputada Maria do Rosário. Obrigada a V.Exa., Presidente."
+    },
+    {
+      "data": "2026-12-15T21:32",
+      "fase": "Ordem do Dia",
+      "tipo": "PARECER",
+      "resumo": "A SRA. LAURA CARNEIRO (Bloco/PSD - RJ. Para proferir parecer. Sem revisão da oradora.) - Sr. Presidente, trata-se de um projeto da maior importância, de autoria da Deputada Maria do Rosário. O Projeto",
+      "transcricao": "A SRA. LAURA CARNEIRO (Bloco/PSD - RJ. Para proferir parecer. Sem revisão da oradora.) - Sr. Presidente, trata-se de um projeto da maior importância, de autoria da Deputada Maria do Rosário. O Projeto de Lei nº 2.493, de 2026, tipifica o crime de indução, instigação e auxílio ao suicídio no contexto da violência doméstica. Sr. Presidente, o relatório é muito amplo, mas já foi divulgado sobremaneira. Por isso, vou ser breve. Nós tivemos que fazer um substitutivo para adequar todas as propostas à questão específica da legislação penal, adequamos o texto ao Código Penal. Antes da conclusão do voto, vou só ler um episódio que aconteceu em Fortaleza, que merece ser ressaltado. Aliás, foi a partir desse episódio que a Deputada Maria do Rosário pensou neste projeto, ou seja, na velocidade de aprovação deste projeto, porque o projeto é anterior. \"II. Voto da Relatora (...) Episódio recente ocorrido em Fortaleza, Ceará, ilustra, com nitidez, as dificuldades que o sistema de persecução penal enfrenta diante dessas situações. Em setembro de 2026, a estudante Isabelle Caracristi, de 22 anos, morreu após cair do terraço do edifício onde residia com o então namorado. Embora a Perícia Forense do Estado do Ceará tenha concluído pela hipótese de precipitação voluntária, mensagens recuperadas de seu aparelho celular  danificado na queda  revelaram, segundo os investigadores, uma sequência progressiva de vigilância, e os depoimentos colhidos apontaram para um relacionamento abusivo, marcado por violência psicológica. O companheiro chegou a ter a prisão preventiva decretada sob suspeita de induzimento ao suicídio e de violência psicológica, mas foi solto dias depois. Ao final do inquérito, foi indiciado apenas por violência psicológica e fraude processual, e a investigação relativa ao induzimento ao suicídio e ao feminicídio acabou arquivada pela Justiça. (...) (...)\" A presente proposição tem o objetivo de suprir essa lacuna legislativa e evitar a impunidade de tantos homens que sufocam, agridem e violentam as mulheres brasileiras. Vou à conclusão do voto. \"II.1. Conclusão do voto Ante o exposto, no âmbito da Comissão de Segurança Pública e Combate ao Crime Organizado, somos pela aprovação do Projeto de Lei nº 2.493, de 2026. (...)\" (Pausa.) Eu já li o parecer das emendas. Foi por isso que eu falei: \"É o da Rosário?\". Ao Setembro Dourado eu já li o parecer das emendas. Vocês me mandaram ler o parecer sobre o projeto da Deputada Rosário, e eu estou lendo. (Pausa.) Eu já li os dois pareceres sobre o projeto da Deputada Silvia Cristina  o do projeto e o da emenda  e falei aqui. Agora, o povo tem que prestar atenção. Eu estou trabalhando, mas o povo tem que prestar atenção. Já vai ficar lido o parecer sobre o projeto da Deputada Rosário, viu? Eu já vou avisando que eu vou ler só a conclusão do voto. V.Exa. quer que eu leia novamente o parecer sobre a Emenda nº 1 ao projeto da Deputada Silvia Cristina, retome tudo? (Pausa.) V.Exa., Presidente, concluiu. O SR. PRESIDENTE (Charles Fernandes. Bloco/PSD - BA) - Obrigado, Deputada. A SRA. LAURA CARNEIRO (Bloco/PSD - RJ) - Obrigado pelo quê? Agora quem está mais confusa sou eu. O SR. PRESIDENTE (Charles Fernandes. Bloco/PSD - BA) - Passa-se à votação. A SRA. ERIKA KOKAY (Bloco/PT - DF) - Sr. Presidente... A SRA. LAURA CARNEIRO (Bloco/PSD - RJ) - Espere! Eu não terminei a leitura do parecer. O SR. PRESIDENTE (Charles Fernandes. Bloco/PSD - BA) - Em votação a subemenda substitutiva oferecida... A SRA. LAURA CARNEIRO (Bloco/PSD - RJ) - É qual projeto agora? A SRA. ERIKA KOKAY (Bloco/PT - DF) - Presidente, este é o PL 5.430, sobre o Setembro Dourado. A SRA. LAURA CARNEIRO (Bloco/PSD - RJ) - Sr. Presidente, no projeto da Deputada Silvia Cristina, eu li o relatório, li a conclusão do relatório, li o relatório da Emenda nº 1 e li a conclusão do relatório. Logo depois, V.Exa. abriu a votação do projeto da Deputada Maria do Rosário. Eu ainda perguntei: \"É o projeto da Maria do Rosário?\" V.Exa. disse que sim, e eu comecei a ler o relatório. A SRA. ERIKA KOKAY (Bloco/PT - DF) - Este é o projeto sobre o Setembro Dourado, o PL 5.430. A SRA. LAURA CARNEIRO (Bloco/PSD - RJ) - Não, esse a gente já votou. Eu já li esse relatório. Eu estou no da Deputada Maria do Rosário, que é o seguinte. A SRA. ERIKA KOKAY (Bloco/PT - DF) - Mas esse projeto não foi chamado, Deputada Laura. A SRA. LAURA CARNEIRO (Bloco/PSD - RJ) - Então, volte tudo de novo. Eu vou ler de novo. A SRA. ERIKA KOKAY (Bloco/PT - DF) - Qual é o número do projeto? Podiam consertar lá no painel. A SRA. LAURA CARNEIRO (Bloco/PSD - RJ) - Vamos ler novamente o parecer sobre as emendas ao projeto da Deputada Silvia Cristina. O SR. PRESIDENTE (Charles Fernandes. Bloco/PSD - BA) - Sra. Deputada... A SRA. LAURA CARNEIRO (Bloco/PSD - RJ) - Leio: \"I - Voto da Relatora (...) Ante o exposto, no âmbito da Comissão de Saúde, somos pela aprovação da Emenda de Plenário nº 1, na forma da subemenda substitutiva anexa. Na Comissão de Finanças e Tributação, somos pela não implicação sobre as despesas ou receitas públicas da Emenda de Plenário nº 1 e da subemenda substitutiva da Comissão de Saúde. Na Comissão de Constituição e Justiça e de Cidadania, somos pela constitucionalidade, juridicidade e boa técnica legislativa da Emenda de Plenário nº 1, na forma da subemenda substitutiva da Comissão de Saúde.\""
+    },
+    {
+      "data": "2026-12-15T21:28",
+      "fase": "Ordem do Dia",
+      "tipo": "PARECER",
+      "resumo": "A SRA. LAURA CARNEIRO (Bloco/PSD - RJ. Para proferir parecer. Sem revisão da oradora.) - Sr. Presidente, Srs. Deputados, este projeto da nobre Deputada Silvia Cristina visa promover uma campanha anual",
+      "transcricao": "A SRA. LAURA CARNEIRO (Bloco/PSD - RJ. Para proferir parecer. Sem revisão da oradora.) - Sr. Presidente, Srs. Deputados, este projeto da nobre Deputada Silvia Cristina visa promover uma campanha anual, no mês de setembro, de prevenção, detecção precoce e conscientização do câncer infantojuvenil. Portanto, este é um projeto absolutamente meritório. O projeto prevê informação, cuidados, serviços, divulgação de sinais, sintomas. Não poderia ser diferente um projeto da Deputada Silvia Cristina, sempre preocupada com o tema. Sr. Presidente, vou direto à conclusão do voto. \"Conclusão Ante o exposto, no âmbito da competência da Comissão de Constituição e Justiça e de Cidadania, o voto é: * pela constitucionalidade formal e material, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.430, de 2025, na forma do substitutivo de técnica legislativa em anexo; e * pela constitucionalidade formal e material, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.328, de 2026, apensado, na forma do substitutivo de técnica legislativa em anexo. (...)\" Sr. Presidente, a matéria recebeu emendas. \"I - Voto da Relatora (...) Ante o exposto, no âmbito da Comissão de Saúde, somos pela aprovação da Emenda de Plenário nº 1, na forma da subemenda substitutiva anexa. Na Comissão de Finanças e Tributação, somos pela não implicação sobre as despesas ou receitas públicas da Emenda de Plenário nº 1 e da subemenda substitutiva da Comissão de Saúde. Na Comissão de Constituição e Justiça e de Cidadania, somos pela constitucionalidade, juridicidade e boa técnica legislativa da Emenda de Plenário nº 1, na forma da subemenda substitutiva da Comissão de Saúde.\" É o parecer ao projeto e à emenda, Sr. Presidente."
+    },
+    {
+      "data": "2026-12-15T20:44",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "A SRA. LAURA CARNEIRO (Bloco/PSD - RJ. Pela ordem. Sem revisão da oradora.) - O bloco orienta \"não\". É impossível que a gente vote um destaque que retire a segurança jurídica. Então, o bloco vota \"não",
+      "transcricao": "A SRA. LAURA CARNEIRO (Bloco/PSD - RJ. Pela ordem. Sem revisão da oradora.) - O bloco orienta \"não\". É impossível que a gente vote um destaque que retire a segurança jurídica. Então, o bloco vota \"não\", mantendo a medida provisória, Sr. Presidente."
+    },
+    {
+      "data": "2026-12-15T19:44",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "A SRA. LAURA CARNEIRO (Bloco/PSD - RJ. Pela ordem. Sem revisão da oradora.) - Sr. Presidente, o bloco encaminha \"sim\". Não poderia ser diferente. Todos nós neste plenário, todos nós na Câmara dos Depu",
+      "transcricao": "A SRA. LAURA CARNEIRO (Bloco/PSD - RJ. Pela ordem. Sem revisão da oradora.) - Sr. Presidente, o bloco encaminha \"sim\". Não poderia ser diferente. Todos nós neste plenário, todos nós na Câmara dos Deputados defendemos a cultura, defendemos o esporte. Esse projeto apresentado pelo Deputado Reginaldo, pela Deputada Jandira Feghali, aqui acompanhados por Ana Moser, pelo nosso Presidente da APTR, é o símbolo de que, de alguma forma, precisamos resgatar os recursos que nós mesmos aprovamos no caso da Lei de Incentivo ao Esporte. O acordo, Sr. Presidente, foi feito pelos Deputados, pela Deputada Jandira com o Governo. Graças a Deus, vamos poder votar hoje, para que o Senado vote amanhã para resgatarmos os recursos tanto da cultura quanto do esporte brasileiro. Portanto, o bloco vota \"sim\", Sr. Presidente."
+    },
+    {
+      "data": "2026-12-15T17:16",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "A SRA. LAURA CARNEIRO (Bloco/PSD - RJ. Pela ordem. Sem revisão da oradora.) - Minha amiga, minha Senadora, minha Prefeita, minha Deputada, minha parceira de tantos anos, eu me lembro de que, quando eu",
+      "transcricao": "A SRA. LAURA CARNEIRO (Bloco/PSD - RJ. Pela ordem. Sem revisão da oradora.) - Minha amiga, minha Senadora, minha Prefeita, minha Deputada, minha parceira de tantos anos, eu me lembro de que, quando eu era assessora da Mesa Diretora desta Casa, na Constituinte, você já era Deputada. O seu trabalho é excepcional, maravilhoso. Você não defende só os seus princípios, você não defende só a democracia, você não defende só o Estado de Direito, Lídice. Você defende o brasileiro, o cidadão brasileiro. Não é só o baiano. O baiano você defende mais. De verdade, você, daqui a pouquinho, estará de volta, porque assim é o Parlamento: a gente vai e volta. Agora, o mais importante é que você vai continuar na luta. Se não for nesta trincheira, será em outra. É isso que vale quando a gente acredita no que faz, e você acredita. Eu tenho certeza de que, onde você estiver, vai sempre brilhar, porque você é brilho. Parabéns, minha amiga Lídice da Mata!"
+    },
+    {
+      "data": "2026-12-15T11:00",
+      "fase": "Encerramento",
+      "tipo": "DISCURSO ENCAMINHADO",
+      "resumo": "DISCURSO NA ÍNTEGRA ENCAMINHADO PELA SRA. DEPUTADA LAURA CARNEIRO (SEM REGISTRO TAQUIGRÁFICO). A Sra. Deputada LAURA CARNEIRO (PSD-RJ) pronuncia o seguinte discurso: Senhor Presidente, Deputadas e Dep",
+      "transcricao": "DISCURSO NA ÍNTEGRA ENCAMINHADO PELA SRA. DEPUTADA LAURA CARNEIRO (SEM REGISTRO TAQUIGRÁFICO). A Sra. Deputada LAURA CARNEIRO (PSD-RJ) pronuncia o seguinte discurso: Senhor Presidente, Deputadas e Deputados, Senhoras e Senhores, ocupo hoje a tribuna desta Casa do Povo para tratar de uma ferida aberta que sangra em silêncio nos lares brasileiros: a situação das crianças e dos adolescentes que sobrevivem à tragédia do feminicídio. Quando uma mulher é assassinada pela condição de ser mulher, o crime não encerra apenas uma vida; ele estilhaça toda uma estrutura familiar e deixa para trás vítimas invisíveis, que carregam o luto, o trauma e, muitas vezes, o completo desamparo material e emocional. É por esses órfãos do feminicídio que erguemos a nossa voz hoje, cobrando do Estado brasileiro que a proteção prevista em lei saia do papel e chegue, de fato, a quem dela precisa. Este Parlamento cumpriu o seu papel ao aprovar a Lei nº 14.717, sancionada em outubro de 2023, que instituiu a pensão especial no valor de um salário mínimo mensal destinada aos filhos e dependentes menores de dezoito anos de idade das vítimas de feminicídio, cuja renda familiar por pessoa seja igual ou inferior a um quarto do salário mínimo. Trata-se de uma conquista civilizatória fundamental, inclusive regulamentada pelo Decreto nº 12.636, de 2025, e que garante o benefício até mesmo para os casos ocorridos antes da publicação da norma, assegurando que essas crianças e jovens tenham o mínimo de dignidade para sobreviver e recomeçar. Contudo, meus caros, a lei por si só não alimenta, não acolhe e não cura traumas se esbarrar na frieza dos balcões administrativos. Não podemos admitir que famílias já dilaceradas pela violência, muitas vezes avós idosas ou tias que assumem subitamente a guarda dessas crianças, enfrentem uma verdadeira via-crúcis burocrática no Instituto Nacional do Seguro Social para ter acesso a um direito líquido e certo. Embora o prazo regulamentar para a análise dos requerimentos pelo INSS seja de até quarenta e cinco dias, a realidade mostra entraves na exigência de documentação, falhas na integração de dados com o Cadastro Único e até disputas judiciais para obrigar a autarquia a analisar os pedidos sem demora injustificada. Quem tem fome e quem acaba de perder a mãe não pode esperar pela lentidão da máquina pública. É urgente desburocratizar o fluxo entre as delegacias, o Ministério Público, a assistência social e o INSS, para que a concessão da pensão especial seja célere, humanizada e automática diante da comprovação do crime. Além do sustento financeiro, precisamos encarar com absoluta seriedade a saúde mental desses sobreviventes. A maioria dessas crianças presencia a violência dentro da própria casa ou convive com o horror da perda da mãe e, simultaneamente, com a prisão ou fuga do pai agressor. O trauma psicológico é profundo e atravessa gerações se não for tratado com rigor técnico e afeto. Por isso, cobramos a estruturação efetiva de uma rede de acompanhamento psicológico contínuo, permanente e especializado no Sistema Único de Saúde e nas escolas da rede pública de educação. A escola, que muitas vezes é o único porto seguro na rotina dessas crianças, precisa estar preparada com equipes multiprofissionais de psicólogos e assistentes sociais para identificar sinais de sofrimento, evitar a evasão escolar e oferecer acolhimento integral. Senhoras e Senhores Parlamentares, o enfrentamento ao feminicídio precisa ser tratado como uma política pública de Estado permanente e ininterrupta, que não fique à mercê de trocas de gestão ou de cortes orçamentários. Proteger a vida das mulheres exige prevenção e punição exemplar aos agressores, mas exige também responsabilidade integral com aqueles que ficam. Que o INSS agilize os procedimentos, que a saúde e a educação públicas abracem essas crianças e que esta Câmara dos Deputados siga vigilante na fiscalização do cumprimento da Lei nº 14.717. O futuro dos órfãos do feminicídio depende da nossa capacidade de transformar a solidariedade em ação concreta e imediata. Muito obrigada!"
+    },
+    {
+      "data": "2026-12-14T18:00",
+      "fase": "Encerramento",
+      "tipo": "DISCURSO ENCAMINHADO",
+      "resumo": "DISCURSO NA ÍNTEGRA ENCAMINHADO PELA SRA. DEPUTADA LAURA CARNEIRO (SEM REGISTRO TAQUIGRÁFICO). A Sra. Deputada LAURA CARNEIRO (PSD-RJ) pronuncia o seguinte discurso: Senhor Presidente, Deputadas e Dep",
+      "transcricao": "DISCURSO NA ÍNTEGRA ENCAMINHADO PELA SRA. DEPUTADA LAURA CARNEIRO (SEM REGISTRO TAQUIGRÁFICO). A Sra. Deputada LAURA CARNEIRO (PSD-RJ) pronuncia o seguinte discurso: Senhor Presidente, Deputadas e Deputados, Senhoras e Senhores, ocupo hoje a tribuna desta Casa do Povo para tratar de uma ferida aberta que sangra em silêncio nos lares brasileiros: a situação das crianças e dos adolescentes que sobrevivem à tragédia do feminicídio. Quando uma mulher é assassinada pela condição de ser mulher, o crime não encerra apenas uma vida; ele estilhaça toda uma estrutura familiar e deixa para trás vítimas invisíveis, que carregam o luto, o trauma e, muitas vezes, o completo desamparo material e emocional. É por esses órfãos do feminicídio que erguemos a nossa voz hoje, cobrando do Estado brasileiro que a proteção prevista em lei saia do papel e chegue, de fato, a quem dela precisa. Este Parlamento cumpriu o seu papel ao aprovar a Lei nº 14.717, sancionada em outubro de 2023, que instituiu a pensão especial no valor de um salário mínimo mensal destinada aos filhos e dependentes menores de dezoito anos de idade das vítimas de feminicídio, cuja renda familiar por pessoa seja igual ou inferior a um quarto do salário mínimo. Trata-se de uma conquista civilizatória fundamental, inclusive regulamentada pelo Decreto nº 12.636, de 2025, e que garante o benefício até mesmo para os casos ocorridos antes da publicação da norma, assegurando que essas crianças e jovens tenham o mínimo de dignidade para sobreviver e recomeçar. Contudo, meus caros, a lei por si só não alimenta, não acolhe e não cura traumas se esbarrar na frieza dos balcões administrativos. Não podemos admitir que famílias já dilaceradas pela violência, muitas vezes avós idosas ou tias que assumem subitamente a guarda dessas crianças, enfrentem uma verdadeira via-crúcis burocrática no Instituto Nacional do Seguro Social para ter acesso a um direito líquido e certo. Embora o prazo regulamentar para a análise dos requerimentos pelo INSS seja de até quarenta e cinco dias, a realidade mostra entraves na exigência de documentação, falhas na integração de dados com o Cadastro Único e até disputas judiciais para obrigar a autarquia a analisar os pedidos sem demora injustificada. Quem tem fome e quem acaba de perder a mãe não pode esperar pela lentidão da máquina pública. É urgente desburocratizar o fluxo entre as delegacias, o Ministério Público, a assistência social e o INSS, para que a concessão da pensão especial seja célere, humanizada e automática diante da comprovação do crime. Além do sustento financeiro, precisamos encarar com absoluta seriedade a saúde mental desses sobreviventes. A maioria dessas crianças presencia a violência dentro da própria casa ou convive com o horror da perda da mãe e, simultaneamente, com a prisão ou fuga do pai agressor. O trauma psicológico é profundo e atravessa gerações se não for tratado com rigor técnico e afeto. Por isso, cobramos a estruturação efetiva de uma rede de acompanhamento psicológico contínuo, permanente e especializado no Sistema Único de Saúde e nas escolas da rede pública de educação. A escola, que muitas vezes é o único porto seguro na rotina dessas crianças, precisa estar preparada com equipes multiprofissionais de psicólogos e assistentes sociais para identificar sinais de sofrimento, evitar a evasão escolar e oferecer acolhimento integral. Senhoras e Senhores Parlamentares, o enfrentamento ao feminicídio precisa ser tratado como uma política pública de Estado permanente e ininterrupta, que não fique à mercê de trocas de gestão ou de cortes orçamentários. Proteger a vida das mulheres exige prevenção e punição exemplar aos agressores, mas exige também responsabilidade integral com aqueles que ficam. Que o INSS agilize os procedimentos, que a saúde e a educação públicas abracem essas crianças e que esta Câmara dos Deputados siga vigilante na fiscalização do cumprimento da Lei nº 14.717. O futuro dos órfãos do feminicídio depende da nossa capacidade de transformar a solidariedade em ação concreta e imediata. Muito obrigada!"
+    },
     {
       "data": "2026-12-11T10:00",
       "fase": "Encerramento",
@@ -310,13 +517,6 @@
       "tipo": "PELA ORDEM",
       "resumo": "A SRA. LAURA CARNEIRO (Bloco/PSD - RJ. Pela ordem. Sem revisão da oradora.) - Agradeço a V.Exa., Sra. Presidente. Quero fazer o registro dos 96 anos da Ordem dos Advogados do Brasil e saudar essa inst",
       "transcricao": "A SRA. LAURA CARNEIRO (Bloco/PSD - RJ. Pela ordem. Sem revisão da oradora.) - Agradeço a V.Exa., Sra. Presidente. Quero fazer o registro dos 96 anos da Ordem dos Advogados do Brasil e saudar essa instituição, que é a grande defensora da democracia, das lutas democráticas, das liberdades, dos direitos do cidadão brasileiro. Faço esta saudação não só na pessoa do atual Presidente Nacional Beto Simonetti, mas também na de todos os outros Presidentes ao longo desses 96 anos, representados na figura do Dr. Felipe Santa Cruz. E, claro, quero saudar também a Presidente da OAB/RJ Ana Tereza Basilio. E lembro a aprovação nesta Casa de um projeto de lei de minha autoria que originou a Lei nº 14.612, de 2023, que, enfim, incluiu no Estatuto da OAB a possibilidade de combate à violência profissional contra mulheres. Até a sanção dessa lei, cujo projeto nós votamos nesta Legislatura, Deputado, o assédio e a discriminação contra advogadas e estagiárias não eram tipificados no Estatuto; então, poderiam não ser punidos os advogados que o fizessem. Com a nossa lei, hoje as mulheres advogadas e estagiárias não podem mais sofrer assédio, sob pena de aquele assediador perder a sua carteira da Ordem. Portanto, Sra. Presidente, é um dia especial para nós advogados, mas é também um dia especial para a democracia brasileira. Obrigada."
-    },
-    {
-      "data": "2026-11-17T13:55",
-      "fase": "Encerramento",
-      "tipo": "DISCURSO ENCAMINHADO",
-      "resumo": "DISCURSO NA ÍNTEGRA ENCAMINHADO PELA SRA. DEPUTADA LAURA CARNEIRO (SEM REGISTRO TAQUIGRÁFICO). A Sra. Deputada LAURA CARNEIRO (PFL-RJ) pronuncia o seguinte discurso: Senhor Presidente, Senhoras e Senh",
-      "transcricao": "DISCURSO NA ÍNTEGRA ENCAMINHADO PELA SRA. DEPUTADA LAURA CARNEIRO (SEM REGISTRO TAQUIGRÁFICO). A Sra. Deputada LAURA CARNEIRO (PFL-RJ) pronuncia o seguinte discurso: Senhor Presidente, Senhoras e Senhores Deputados, a publicação da Lei 15.440 de 2026 é uma grande vitória da sociedade brasileira. Fui relatora do PL 2142/2025 na Comissão de Constituição e Justiça e de Cidadania e propus a sua aprovação porque a medida é muito benéfica para todos os consumidores de produtos farmacológicos deste País. Afinal, a certificação de Boas Práticas de Fabricação tem grande potencial para aprimorar a qualidade dos medicamentos e insumos farmacêuticos. Com a nova regulamentação, o registro de fármacos de fabricação nacional ou estrangeira alinha-se com as disposições da Constituição Federal, favorecendo o respeito aos princípios da isonomia, da livre iniciativa e, sobretudo, da proteção à saúde. Ora, Senhor Presidente, a qualidade dos medicamentos oferecidos à população não pode ser negligenciada. Muito mais do que formalidades burocráticas, as Boas Práticas de Fabricação são padrões técnicos reconhecidos internacionalmente como aprimoradores da qualidade na produção de medicamentos e insumos farmacêuticos. Por isso, a exigência de certificação para registro do produto tende a reduzir riscos sanitários e a ampliar a confiança da sociedade nos produtos farmacológicos. Infelizmente, não são raras as pessoas inescrupulosas que se aproveitam da vulnerabilidade alheia para obter vantagens indevidas. Destaca-se, portanto, a importância desse novo marco regulatório, que é mais uma proteção contra fraudes que costumam ocorrer no setor de saúde. Ocorre que esse importante benefício imediato está longe de ser o único. Além dele, é muito importante destacar o efeito positivo que a isonomia e a transparência acarretam ao ambiente de negócios. Afinal, alcançando os fabricantes nacionais e os estrangeiros, a medida favorece a concorrência comprometida com elevados padrões de produção. Ademais, favorecendo a segurança jurídica, o setor torna-se mais atrativo de investimentos. Assim, considerando que a autoridade sanitária brasileira já é respeitada mundialmente, a nova lei tende a contribuir para ampliar a competitividade internacional de nossa produção farmacêutica. Dada a atual relevância da biotecnologia para a economia global, medidas como essa tem o potencial de elevar a importância econômica do nosso País. Desse modo, é inegável que a publicação da lei 15.440 de 2026 caracteriza importantes avanços da regulação do setor farmacêutico brasileiro. Afinal, tenho muito orgulho de ter participado dos debates que levaram à aprovação dessa importante medida que, a um só tempo, promove a saúde e fortalece a economia deste País. Muito obrigada."
     }
   ],
   "orgaos": [

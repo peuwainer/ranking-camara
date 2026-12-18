@@ -4,8 +4,8 @@
   "partido": "REPUBLICANOS",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220599.jpg",
-  "score": 28.18,
-  "rank": 261,
+  "score": 29.78,
+  "rank": 196,
   "proposicoes": [
     {
       "id": 2664031,
@@ -24,6 +24,24 @@
       "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
       "data": "2026-12-15T12:33",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    },
+    {
+      "id": 2667132,
+      "tipo": "PL",
+      "numero": 6381,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 15.211, de 17 de setembro de 2025 (Estatuto Digital da Criança e do Adolescente), e a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para instituir deveres de prevenção ao uso de ferramentas de geração ou manipulação digital de imagens, vídeos e áudios na produção de material de violência sexual contra criança ou adolescente e aperfeiçoar a resposta das instituições de ensino a essas ocorrências.",
+      "data": "2026-12-17T09:59",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667132"
+    },
+    {
+      "id": 2667133,
+      "tipo": "PL",
+      "numero": 6382,
+      "ano": 2026,
+      "ementa": "Institui o Programa Nacional de Incentivo ao Trabalho da Pessoa Idosa – EmpregabilIDADE e o Selo Nacional Empresa Amiga da Pessoa Idosa, e altera a Lei nº 10.741, de 1º de outubro de 2003\n(Estatuto da Pessoa Idosa), e a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos).",
+      "data": "2026-12-17T09:59",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667133"
     }
   ],
   "discursos": [],

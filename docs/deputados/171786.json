@@ -4,26 +4,35 @@
   "partido": "PT",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/171786.jpg",
-  "score": 26.08,
-  "rank": 348,
+  "score": 26.84,
+  "rank": 330,
   "proposicoes": [
     {
-      "id": 2654382,
-      "tipo": "PLP",
-      "numero": 307,
+      "id": 2667174,
+      "tipo": "PL",
+      "numero": 6383,
       "ano": 2026,
-      "ementa": "Institui o Imposto sobre Grandes  Fortunas, previsto no art. 153, inciso VII, da Constituição Federal.",
-      "data": "2026-11-17T10:55",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654382"
+      "ementa": "Institui diretrizes para a participação social no ciclo das políticas públicas federais, com educação popular e articulação territorial nos Estados e no Distrito Federal.",
+      "data": "2026-12-17T11:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667174"
     },
     {
-      "id": 2654838,
+      "id": 2667175,
       "tipo": "PL",
-      "numero": 5889,
+      "numero": 6384,
       "ano": 2026,
-      "ementa": "Dispõe sobre a incidência do Imposto sobre a Renda das Pessoas Físicas sobre lucros e dividendos distribuídos por pessoas jurídicas, altera as Leis nº 9.249, de 26 de dezembro de 1995, e nº 9.250, de 26 de dezembro de 1995, e dá outras providências.",
-      "data": "2026-11-17T18:44",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654838"
+      "ementa": "Altera a Lei nº 4.595, de 29 de junho de 1995, para inserir os princípios que devem reger a atuação do CMN e a ele adicionar novas competências, e a Lei nº 9.069, de 29 de junho de 1995, para adicionar novos integrantes ao Conselho Monetário Nacional.",
+      "data": "2026-12-17T11:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667175"
+    },
+    {
+      "id": 2667176,
+      "tipo": "PLP",
+      "numero": 360,
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024 e a Lei Complementar nº 101, de 4 de maio de 2000, para assegurar a participação social na definição das programações orçamentárias, ampliar a transparência e instituir o acompanhamento dos resultados de sua execução.",
+      "data": "2026-12-17T11:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667176"
     }
   ],
   "discursos": [

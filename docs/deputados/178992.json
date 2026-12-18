@@ -4,8 +4,8 @@
   "partido": "PSD",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178992.jpg",
-  "score": 26.07,
-  "rank": 350,
+  "score": 31.79,
+  "rank": 118,
   "proposicoes": [
     {
       "id": 2659544,
@@ -60,6 +60,159 @@
       "ementa": "Cria o Comitê de Triagem e Cooperação para Investimentos Estrangeiros Diretos no Brasil-CTIE e dá outras providências.",
       "data": "2026-12-16T09:14",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666009"
+    },
+    {
+      "id": 2666894,
+      "tipo": "PL",
+      "numero": 6359,
+      "ano": 2026,
+      "ementa": "Institui o Sistema Nacional de Enfrentamento às Organizações Criminosas (SINEOC), estabelece seus objetivos, princípios, diretrizes, instrumentos de cooperação interfederativa e interinstitucional.",
+      "data": "2026-12-16T19:12",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666894"
+    },
+    {
+      "id": 2666895,
+      "tipo": "PL",
+      "numero": 6360,
+      "ano": 2026,
+      "ementa": "Altera o Decreto-Lei nº 37, de 18 de novembro de 1966, e o Decreto-Lei nº 1.455, de 7 de abril de 1976, para fortalecer o combate à pirataria no comércio eletrônico e para dispor sobre a aplicação da pena de perdimento de mercadorias em violação de direitos de propriedade intelectual.",
+      "data": "2026-12-16T19:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666895"
+    },
+    {
+      "id": 2666897,
+      "tipo": "PL",
+      "numero": 6361,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 6.830, de 22 de setembro de 1980, para dispor sobre o alcance da indisponibilidade de ativos na execução fiscal, o dever de resposta discriminada das instituições destinatárias das ordens e a responsabilidade pelo valor não tornado indisponível, e dispõe sobre a identificação do beneficiário final das pessoas jurídicas e das entidades sem personalidade jurídica.",
+      "data": "2026-12-16T19:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666897"
+    },
+    {
+      "id": 2666899,
+      "tipo": "PL",
+      "numero": 6362,
+      "ano": 2026,
+      "ementa": "Altera o Decreto-Lei nº 37, de 18 de novembro de 1966, o Decreto-Lei nº 1.804, de 3 de setembro de 1980, e a Lei nº 9.019, de 30 de março de 1995, para dispor sobre a informação aduaneira e a divulgação de estatísticas das remessas internacionais, a responsabilidade da empresa de comércio eletrônico, a inclusão da migração de consumo para canais irregulares na avaliação do regime de tributação simplificada, a admissão de bens nesse regime, o limite anual de importações por pessoa física e a aplicação de direitos antidumping e compensatórios às remessas internacionais.",
+      "data": "2026-12-16T19:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666899"
+    },
+    {
+      "id": 2666901,
+      "tipo": "PLP",
+      "numero": 357,
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 225, de 8 de janeiro de 2026, para dispor sobre a caracterização do devedor contumaz envolvido com mercadoria de origem ilícita ou irregular e sobre as medidas aplicáveis, e a Lei Complementar nº 214, de 16 de janeiro de 2025, para incluir os efeitos sobre o mercado ilegal na avaliação do Imposto Seletivo.",
+      "data": "2026-12-16T19:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666901"
+    },
+    {
+      "id": 2666902,
+      "tipo": "PLP",
+      "numero": 358,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para dispor sobre a responsabilidade solidária de integrantes de grupo econômico, sobre a indisponibilidade de bens e direitos do devedor tributário, sobre o fornecimento de informações protegidas por sigilo fiscal a órgãos e entidades de fiscalização, de regulação e de defesa comercial e a órgãos de persecução penal, sobre o intercâmbio eletrônico de informações e sobre a divulgação de dados estatísticos agregados e anonimizados.",
+      "data": "2026-12-16T19:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666902"
+    },
+    {
+      "id": 2667026,
+      "tipo": "EMP",
+      "numero": 16,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-16T21:14",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667026"
+    },
+    {
+      "id": 2667027,
+      "tipo": "EMP",
+      "numero": 17,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-16T21:14",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667027"
+    },
+    {
+      "id": 2667028,
+      "tipo": "EMP",
+      "numero": 18,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-16T21:14",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667028"
+    },
+    {
+      "id": 2667251,
+      "tipo": "EMP",
+      "numero": 40,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T13:58",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667251"
+    },
+    {
+      "id": 2667252,
+      "tipo": "EMP",
+      "numero": 41,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T13:58",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667252"
+    },
+    {
+      "id": 2667253,
+      "tipo": "EMP",
+      "numero": 42,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T13:58",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667253"
+    },
+    {
+      "id": 2667254,
+      "tipo": "EMP",
+      "numero": 43,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T13:58",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667254"
+    },
+    {
+      "id": 2667357,
+      "tipo": "EMP",
+      "numero": 47,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T16:51",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667357"
+    },
+    {
+      "id": 2667358,
+      "tipo": "EMP",
+      "numero": 48,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T16:51",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667358"
+    },
+    {
+      "id": 2667359,
+      "tipo": "EMP",
+      "numero": 49,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T16:51",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667359"
+    },
+    {
+      "id": 2667364,
+      "tipo": "EMP",
+      "numero": 50,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T17:05",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667364"
     }
   ],
   "discursos": [],

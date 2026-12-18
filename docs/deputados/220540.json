@@ -4,45 +4,9 @@
   "partido": "PODE",
   "uf": "RR",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220540.jpg",
-  "score": 41.37,
-  "rank": 22,
+  "score": 62.23,
+  "rank": 2,
   "proposicoes": [
-    {
-      "id": 2654237,
-      "tipo": "PLP",
-      "numero": 306,
-      "ano": 2026,
-      "ementa": "Dispõe sobre transparência, motivação, reavaliação contínua e racionalização procedimental na aplicação e execução de transferências do Fundo Nacional de Saúde relativas a emendas parlamentares destinadas a ações e serviços públicos de saúde, e dá outras providências.",
-      "data": "2026-11-16T17:01",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654237"
-    },
-    {
-      "id": 2654424,
-      "tipo": "SBT",
-      "numero": 2,
-      "ano": 0,
-      "ementa": "Altera a Lei nº 13.146, de 6 de julho de 2015, que institui a Lei Brasileira de Inclusão da Pessoa com Deficiência - Estatuto da Pessoa com Deficiência.",
-      "data": "2026-11-17T11:52",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654424"
-    },
-    {
-      "id": 2654795,
-      "tipo": "PL",
-      "numero": 5886,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 9.656, de 3 de junho de 1998, para estabelecer prazos máximos de pagamento aos prestadores de serviços de saúde e disciplinar o faturamento, a auditoria e as glosas.",
-      "data": "2026-11-17T17:27",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654795"
-    },
-    {
-      "id": 2654842,
-      "tipo": "SBT",
-      "numero": 2,
-      "ano": 0,
-      "ementa": "Altera a Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), e a Lei nº 13.146, de 6 de julho de 2015 (Lei Brasileira de Inclusão da Pessoa com Deficiência), para dispor sobre a implantação de espaços de acomodação sensorial em áreas e equipamentos públicos urbanos.",
-      "data": "2026-11-17T19:02",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654842"
-    },
     {
       "id": 2661319,
       "tipo": "SBT",
@@ -267,6 +231,654 @@
       "ementa": "Dispõe sobre a instalação de sinalização visual para orientação da população sobre sinais de acidente vascular cerebral – AVC.",
       "data": "2026-12-10T09:46",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664138"
+    },
+    {
+      "id": 2666921,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Institui o Banco de Empregos para a Juventude.",
+      "data": "2026-12-16T19:29",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666921"
+    },
+    {
+      "id": 2666925,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Institui o Programa Nacional de Oportunidades e Inclusão para Pessoas com Deficiência ou Reabilitadas e dá outras providências.",
+      "data": "2026-12-16T19:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666925"
+    },
+    {
+      "id": 2666931,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Institui o Cadastro Nacional de Profissionais com Deficiência (CNPD), com o objetivo de criar uma base de dados integrada, digital e acessível, para fomentar a inclusão de pessoas com deficiência no mercado de trabalho formal e estimular políticas públicas de empregabilidade e qualificação profissional.",
+      "data": "2026-12-16T19:36",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666931"
+    },
+    {
+      "id": 2666992,
+      "tipo": "PL",
+      "numero": 6363,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.656, de 3 de junho de 1998, para dispor sobre a cobertura de fisioterapia aquática para crianças e adolescentes com deficiência pelos planos privados de assistência à saúde com cobertura ambulatorial.",
+      "data": "2026-12-16T19:51",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666992"
+    },
+    {
+      "id": 2666994,
+      "tipo": "PL",
+      "numero": 6364,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.656, de 3 de junho de 1998, para estabelecer a cobertura obrigatória de musicoterapia clínica pediátrica pelos planos privados de assistência à saúde que incluam atendimento ambulatorial.",
+      "data": "2026-12-16T19:51",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666994"
+    },
+    {
+      "id": 2666997,
+      "tipo": "PL",
+      "numero": 6365,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.656, de 3 de junho de 1998, para estabelecer a cobertura obrigatória de sessões domiciliares de habilitação e reabilitação para crianças e adolescentes com deficiência nos planos privados de assistência à saúde que incluam atendimento ambulatorial.",
+      "data": "2026-12-16T19:51",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666997"
+    },
+    {
+      "id": 2666999,
+      "tipo": "PL",
+      "numero": 6366,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.656, de 3 de junho de 1998, para estabelecer a cobertura obrigatória de equoterapia pediátrica pelos planos privados de assistência à saúde que incluam atendimento ambulatorial.",
+      "data": "2026-12-16T19:51",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666999"
+    },
+    {
+      "id": 2667000,
+      "tipo": "PL",
+      "numero": 6367,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.656, de 3 de junho de 1998, para estabelecer a cobertura obrigatória de exercício físico adaptado com finalidade terapêutica para crianças e adolescentes pelos planos privados de assistência à saúde que incluam atendimento ambulatorial.",
+      "data": "2026-12-16T20:00",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667000"
+    },
+    {
+      "id": 2667001,
+      "tipo": "PL",
+      "numero": 6368,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.656, de 3 de junho de 1998, para estabelecer a cobertura obrigatória de recursos individualizados de comunicação aumentativa e alternativa e dos serviços necessários ao seu uso por crianças e adolescentes nos planos privados de assistência à saúde que incluam atendimento ambulatorial.",
+      "data": "2026-12-16T20:00",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667001"
+    },
+    {
+      "id": 2667007,
+      "tipo": "PL",
+      "numero": 6369,
+      "ano": 2026,
+      "ementa": "Dispõe sobre a avaliação e a realização de projetos-piloto de terapia assistida por animais para crianças e adolescentes com deficiência e estabelece critérios para a avaliação de sua incorporação à cobertura obrigatória dos planos privados de assistência à saúde.",
+      "data": "2026-12-16T20:00",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667007"
+    },
+    {
+      "id": 2667008,
+      "tipo": "PL",
+      "numero": 6370,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.656, de 3 de junho de 1998, para garantir a cobertura de programas de reabilitação intensiva para crianças e adolescentes com paralisia cerebral e disciplinar a avaliação da cobertura de vestes terapêuticas na saúde suplementar.",
+      "data": "2026-12-16T20:00",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667008"
+    },
+    {
+      "id": 2667009,
+      "tipo": "PL",
+      "numero": 6371,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.656, de 3 de junho de 1998, para estabelecer a cobertura obrigatória do atendimento em psicomotricidade clínica para crianças e adolescentes nos planos privados de assistência à saúde que incluam atendimento ambulatorial.",
+      "data": "2026-12-16T20:00",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667009"
+    },
+    {
+      "id": 2667220,
+      "tipo": "PL",
+      "numero": 6388,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 10.820, de 17 de dezembro de 2003, para estabelecer limite máximo para a taxa de juros remuneratórios nas operações realizadas por meio de cartão de crédito consignado, assegurar a amortização progressiva do saldo devedor, prevenir o prolongamento excessivo do endividamento e ampliar a transparência e a proteção dos beneficiários.",
+      "data": "2026-12-17T13:15",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667220"
+    },
+    {
+      "id": 2667222,
+      "tipo": "PL",
+      "numero": 6389,
+      "ano": 2026,
+      "ementa": "Dispõe sobre a portabilidade competitiva de operações de crédito contratadas por pessoas naturais, para ampliar a concorrência, reduzir o custo das dívidas e assegurar ao consumidor acesso transparente e padronizado a propostas concorrentes.",
+      "data": "2026-12-17T13:15",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667222"
+    },
+    {
+      "id": 2667223,
+      "tipo": "PL",
+      "numero": 6390,
+      "ano": 2026,
+      "ementa": "Institui o Programa de Readequação das Prestações Habitacionais para famílias de baixa e média renda e estabelece medidas destinadas à prevenção da inadimplência nos contratos do Programa Minha Casa, Minha Vida e do Programa Casa Verde e Amarela.",
+      "data": "2026-12-17T13:15",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667223"
+    },
+    {
+      "id": 2667224,
+      "tipo": "PL",
+      "numero": 6391,
+      "ano": 2026,
+      "ementa": "Estabelece normas para a vistoria, o recebimento e a entrega das chaves de imóveis novos, disciplina a correção de vícios construtivos e assegura a reparação integral dos danos causados ao adquirente.",
+      "data": "2026-12-17T13:15",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667224"
+    },
+    {
+      "id": 2667225,
+      "tipo": "PL",
+      "numero": 6392,
+      "ano": 2026,
+      "ementa": "Institui o Painel Nacional de Saúde Financeira das Famílias, destinado ao monitoramento público do endividamento, do comprometimento de renda, do custo do crédito e da vulnerabilidade financeira das famílias brasileiras.",
+      "data": "2026-12-17T13:15",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667225"
+    },
+    {
+      "id": 2667226,
+      "tipo": "PL",
+      "numero": 6393,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990, para estabelecer critérios realistas de preservação do mínimo existencial familiar e instituir tratamento pré-judicial do superendividamento.",
+      "data": "2026-12-17T13:15",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667226"
+    },
+    {
+      "id": 2667227,
+      "tipo": "PL",
+      "numero": 6394,
+      "ano": 2026,
+      "ementa": "Institui a Lei Nacional de Informação e Acesso ao Tratamento do Superendividamento, altera a Lei nº 8.078, de 11 de setembro de 1990, e estabelece medidas de divulgação, orientação e encaminhamento do consumidor pessoa natural.",
+      "data": "2026-12-17T13:15",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667227"
+    },
+    {
+      "id": 2667228,
+      "tipo": "PL",
+      "numero": 6395,
+      "ano": 2026,
+      "ementa": "Institui a Lei de Transparência da Influência Regulatória, cria a Matriz de Influência Regulatória e estabelece regras de rastreabilidade, participação equilibrada, conflitos de interesse e análise distributiva no processo regulatório federal.",
+      "data": "2026-12-17T13:15",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667228"
+    },
+    {
+      "id": 2667229,
+      "tipo": "PL",
+      "numero": 6396,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.460, de 26 de junho de 2017, para instituir padrões de precisão das orientações, habilitação para funções de atendimento, avaliação individual objetiva e integração dos resultados à avaliação de desempenho e ao desenvolvimento funcional, observada a legislação de cada carreira.",
+      "data": "2026-12-17T13:15",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667229"
+    },
+    {
+      "id": 2667230,
+      "tipo": "PL",
+      "numero": 6397,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, e estabelece normas nacionais para assegurar atendimento ininterrupto em hospitais, unidades e serviços integrantes do Sistema Único de Saúde durante o respectivo horário oficial de funcionamento.",
+      "data": "2026-12-17T13:15",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667230"
+    },
+    {
+      "id": 2667241,
+      "tipo": "PL",
+      "numero": 6399,
+      "ano": 2026,
+      "ementa": "Institui normas nacionais de prevenção do acesso indevido a torres e outras infraestruturas de energia elétrica, estabelece proteção prioritária em áreas habitadas e territórios socialmente vulneráveis e altera a Lei nº 8.987, de 13 de fevereiro de 1995.",
+      "data": "2026-12-17T13:36",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667241"
+    },
+    {
+      "id": 2667242,
+      "tipo": "PL",
+      "numero": 6400,
+      "ano": 2026,
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), a Lei nº 7.716, de 5 de janeiro de 1989, e a Lei nº 8.072, de 25 de julho de 1990, para agravar a resposta penal à violência grave praticada contra pessoa, povo ou comunidade indígena por motivo étnico ou com finalidade de intimidação, expulsão, deslocamento ou impedimento do exercício de direitos.",
+      "data": "2026-12-17T13:36",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667242"
+    },
+    {
+      "id": 2667243,
+      "tipo": "PL",
+      "numero": 6401,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 15.344, de 12 de janeiro de 2026, e a Lei nº 9.394, de 20 de dezembro de 1996, para instituir diagnóstico nacional da escassez docente, residência docente remunerada, programa de indução profissional, incentivos para áreas e localidades de difícil provimento e mecanismos de melhoria das condições de trabalho e de permanência no magistério público da educação básica.",
+      "data": "2026-12-17T13:36",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667243"
+    },
+    {
+      "id": 2667244,
+      "tipo": "PL",
+      "numero": 6402,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 4.591, de 16 de dezembro de 1964, para estabelecer a previsão de espaço destinado à convivência e ao manejo de animais de companhia em novos condomínios residenciais multifamiliares e disciplinar sua informação, implantação e entrega.",
+      "data": "2026-12-17T13:36",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667244"
+    },
+    {
+      "id": 2667245,
+      "tipo": "PL",
+      "numero": 6403,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 4.591, de 16 de dezembro de 1964, e a Lei nº 10.406, de 10 de janeiro de 2002 – Código Civil, para dispor sobre equipamentos de higiene e coleta de dejetos nos espaços condominiais destinados aos animais de companhia.",
+      "data": "2026-12-17T13:36",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667245"
+    },
+    {
+      "id": 2667246,
+      "tipo": "PL",
+      "numero": 6404,
+      "ano": 2026,
+      "ementa": "Altera as Leis nº 6.019, de 3 de janeiro de 1974, e nº 14.133, de 1º de abril de 2021, para instituir mecanismos de proteção do pagamento de salários e demais verbas trabalhistas nos contratos de prestação de serviços com dedicação exclusiva ou predominância de mão de obra.",
+      "data": "2026-12-17T13:36",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667246"
+    },
+    {
+      "id": 2667247,
+      "tipo": "PL",
+      "numero": 6405,
+      "ano": 2026,
+      "ementa": "Altera a Consolidação das Leis do Trabalho para disciplinar o acúmulo de atribuições e assegurar adicional remuneratório, com regras específicas para porteiros, recepcionistas, controladores de acesso e zeladores responsáveis pela gestão de encomendas.",
+      "data": "2026-12-17T13:36",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667247"
+    },
+    {
+      "id": 2667248,
+      "tipo": "PL",
+      "numero": 6406,
+      "ano": 2026,
+      "ementa": "Regulamenta o exercício das profissões de cuidador de pessoa idosa e de cuidador de pessoa com deficiência; estabelece requisitos de qualificação, direitos, deveres, piso salarial e proteção ocupacional; e dá outras providências.",
+      "data": "2026-12-17T13:36",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667248"
+    },
+    {
+      "id": 2667249,
+      "tipo": "PL",
+      "numero": 6407,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 5.889, de 8 de junho de 1973, para instituir medidas de proteção contra o calor extremo e assegurar água potável, alojamento digno, transporte seguro e fiscalização efetiva no trabalho rural.",
+      "data": "2026-12-17T13:36",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667249"
+    },
+    {
+      "id": 2667250,
+      "tipo": "PL",
+      "numero": 6408,
+      "ano": 2026,
+      "ementa": "Altera as Leis nº 12.305, de 2 de agosto de 2010, e nº 14.133, de 1º de abril de 2021, para instituir a remuneração pelos serviços ambientais urbanos de recuperação de materiais e ampliar a prioridade das organizações de catadores nas contratações públicas.",
+      "data": "2026-12-17T13:36",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667250"
+    },
+    {
+      "id": 2667258,
+      "tipo": "PL",
+      "numero": 6410,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 14.967, de 9 de setembro de 2024, e o Decreto-Lei nº 5.452, de 1º de maio de 1943, para instituir o piso salarial profissional nacional, o adicional especial de risco, o seguro de vida com coberturas mínimas e a assistência psicológica aos profissionais de segurança privada.",
+      "data": "2026-12-17T14:02",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667258"
+    },
+    {
+      "id": 2667259,
+      "tipo": "PL",
+      "numero": 6411,
+      "ano": 2026,
+      "ementa": "Institui normas de proteção ao trabalho na construção civil e altera a Consolidação das Leis do Trabalho e a Lei nº 14.133, de 1º de abril de 2021, para fortalecer a segurança, o alojamento, a alimentação, o transporte e a garantia do pagamento dos salários.",
+      "data": "2026-12-17T14:02",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667259"
+    },
+    {
+      "id": 2667260,
+      "tipo": "PL",
+      "numero": 6412,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 15.432, de 13 de junho de 2026, para instituir regras de promoção da concorrência, contestabilidade, prevenção à concentração econômica e acesso a infraestruturas essenciais nas contratações de operadores de transporte público coletivo.",
+      "data": "2026-12-17T14:02",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667260"
+    },
+    {
+      "id": 2667261,
+      "tipo": "PL",
+      "numero": 6413,
+      "ano": 2026,
+      "ementa": "Altera a Consolidação das Leis do Trabalho para assegurar ao empregado proteção contra violência ou assédio praticado por cliente, usuário ou terceiro, inclusive o direito de interromper o contato sem sofrer punição ou prejuízo remuneratório.",
+      "data": "2026-12-17T14:02",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667261"
+    },
+    {
+      "id": 2667262,
+      "tipo": "PL",
+      "numero": 6414,
+      "ano": 2026,
+      "ementa": "Altera as Leis nº 8.069, de 13 de julho de 1990, e nº 8.078, de 11 de setembro de 1990, a Consolidação das Leis do Trabalho e a Lei Complementar nº 150, de 1º de junho de 2015, para fortalecer a prevenção de riscos à gestação e ao desenvolvimento infantil, assegurar informação acessível sobre direitos e estabelecer medidas de proteção, adaptação das atividades e registro das providências adotadas em relação às trabalhadoras gestantes e lactantes, inclusive terceirizadas e domésticas.",
+      "data": "2026-12-17T14:02",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667262"
+    },
+    {
+      "id": 2667264,
+      "tipo": "PL",
+      "numero": 6415,
+      "ano": 2026,
+      "ementa": "Institui o Programa de Auxílio-Enxoval do Trabalhador, destinado ao apoio durante a gestação, com participação financeira dos empregadores e ressarcimento parcial pela União.",
+      "data": "2026-12-17T14:02",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667264"
+    },
+    {
+      "id": 2667266,
+      "tipo": "PL",
+      "numero": 6416,
+      "ano": 2026,
+      "ementa": "Altera a Consolidação das Leis do Trabalho e a Lei nº 14.457, de 21 de setembro de 2022, para prevenir e combater práticas de humilhação organizacional no trabalho.",
+      "data": "2026-12-17T14:02",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667266"
+    },
+    {
+      "id": 2667267,
+      "tipo": "PL",
+      "numero": 6417,
+      "ano": 2026,
+      "ementa": "Altera a Consolidação das Leis do Trabalho para assegurar proteção imediata aos empregados expostos a eventos críticos no exercício de suas atividades.",
+      "data": "2026-12-17T14:02",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667267"
+    },
+    {
+      "id": 2667268,
+      "tipo": "PL",
+      "numero": 6418,
+      "ano": 2026,
+      "ementa": "Dispõe sobre a transparência dos sistemas automatizados de gestão do trabalho e assegura aos empregados informação, contestação e revisão humana de decisões que afetem suas condições de trabalho.",
+      "data": "2026-12-17T14:02",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667268"
+    },
+    {
+      "id": 2667269,
+      "tipo": "PL",
+      "numero": 6419,
+      "ano": 2026,
+      "ementa": "Dispõe sobre a transparência, a razoabilidade e a revisão das metas profissionais nas relações de emprego e estabelece medidas de prevenção de práticas abusivas de cobrança de resultados.",
+      "data": "2026-12-17T14:02",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667269"
+    },
+    {
+      "id": 2667287,
+      "tipo": "PL",
+      "numero": 6421,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), para disciplinar a dispensa de requerimento administrativo ou extrajudicial prévio quando demonstrada a resistência à pretensão e estabelecer garantias na apreciação de procedimentos administrativos e internos.",
+      "data": "2026-12-17T14:23",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667287"
+    },
+    {
+      "id": 2667288,
+      "tipo": "PL",
+      "numero": 6422,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), para proteger o exercício legítimo do direito de recorrer, vedar sanções antecipadas pela interposição de recurso e assegura contraditório e fundamentação específica na aplicação de sanções relacionadas à atividade recursal.",
+      "data": "2026-12-17T14:23",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667288"
+    },
+    {
+      "id": 2667289,
+      "tipo": "PL",
+      "numero": 6423,
+      "ano": 2026,
+      "ementa": "Institui o Dia Nacional do Brasil com Menos Impostos e estabelece diretrizes para a redução temporária da tributação sobre o consumo, o repasse dos benefícios ao consumidor e a valorização dos trabalhadores envolvidos.",
+      "data": "2026-12-17T14:23",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667289"
+    },
+    {
+      "id": 2667290,
+      "tipo": "PL",
+      "numero": 6424,
+      "ano": 2026,
+      "ementa": "Altera as Leis nº 6.001, de 19 de dezembro de 1973, e nº 11.343, de 23 de agosto de 2006, para reprimir o fornecimento predatório de bebidas alcoólicas e o aliciamento de integrantes de comunidades indígenas com drogas, e assegurar proteção às vítimas.",
+      "data": "2026-12-17T14:23",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667290"
+    },
+    {
+      "id": 2667291,
+      "tipo": "PL",
+      "numero": 6425,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para assegurar atenção psicossocial intercultural e prevenção do uso prejudicial de álcool e outras drogas às populações indígenas, com continuidade do cuidado, participação comunitária e transparência na execução.",
+      "data": "2026-12-17T14:23",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667291"
+    },
+    {
+      "id": 2667292,
+      "tipo": "PL",
+      "numero": 6426,
+      "ano": 2026,
+      "ementa": "Estabelece medidas de controle territorial do comércio, da entrega e da promoção de bebidas alcoólicas em terras indígenas, normas para pactos territoriais de proteção e sanções administrativas.",
+      "data": "2026-12-17T14:23",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667292"
+    },
+    {
+      "id": 2667298,
+      "tipo": "PL",
+      "numero": 6427,
+      "ano": 2026,
+      "ementa": "Dispõe sobre a proteção contra retaliação nas relações de emprego pelo exercício de direitos, pela comunicação de irregularidades e pela colaboração em sua apuração.",
+      "data": "2026-12-17T14:23",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667298"
+    },
+    {
+      "id": 2667299,
+      "tipo": "PL",
+      "numero": 6428,
+      "ano": 2026,
+      "ementa": "Estabelece deveres de informação, justificação clínica e prevenção de práticas abusivas na prestação de serviços médico-veterinários, dispõe sobre sanções e reparação de danos e acrescenta o art. 33-A à Lei nº 5.517, de 23 de outubro de 1968.",
+      "data": "2026-12-17T14:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667299"
+    },
+    {
+      "id": 2667300,
+      "tipo": "PL",
+      "numero": 6429,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 12.651, de 25 de maio de 2012, para aperfeiçoar a rastreabilidade e a integridade do comércio de madeira nativa, estabelece infrações administrativas e medidas de verificação de origem nas contratações públicas e dá outras providências.",
+      "data": "2026-12-17T14:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667300"
+    },
+    {
+      "id": 2667306,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera a Lei n° 8.918, de 14 de julho de 1994, que dispõe sobre a padronização, a classificação, o registro, a inspeção, a produção e a fiscalização de bebidas, autoriza a criação da Comissão Intersetorial de Bebidas e dá outras providências, para incluir, nas ações de inspeção da vigilância sanitária, a utilização de testes rápidos para detecção de metanol em bebidas.",
+      "data": "2026-12-17T14:57",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667306"
+    },
+    {
+      "id": 2667318,
+      "tipo": "PL",
+      "numero": 6433,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 14.944, de 31 de julho de 2024, para estabelecer medidas de prevenção tecnológica de incêndios florestais, com previsão de riscos, detecção antecipada e comunicação de alertas.",
+      "data": "2026-12-17T15:11",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667318"
+    },
+    {
+      "id": 2667319,
+      "tipo": "PL",
+      "numero": 6434,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 12.965, de 23 de abril de 2014, para estabelecer garantias de proteção de dados, informações territoriais e conhecimentos dos povos indígenas e das comunidades tradicionais da Amazônia Legal no uso da internet.",
+      "data": "2026-12-17T15:11",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667319"
+    },
+    {
+      "id": 2667320,
+      "tipo": "PL",
+      "numero": 6435,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.123, de 20 de maio de 2015, para disciplinar o acesso a informações digitais sobre patrimônio genético e conhecimento tradicional associado em atividades de pesquisa e desenvolvimento de inteligência artificial.",
+      "data": "2026-12-17T15:11",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667320"
+    },
+    {
+      "id": 2667321,
+      "tipo": "PL",
+      "numero": 6436,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 10.650, de 16 de abril de 2003, para estabelecer requisitos de governança, segurança e continuidade das bases de dados ambientais estratégicos.",
+      "data": "2026-12-17T15:11",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667321"
+    },
+    {
+      "id": 2667322,
+      "tipo": "PL",
+      "numero": 6437,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 12.651, de 25 de maio de 2012, para estabelecer requisitos de rastreabilidade digital e verificação da origem de produtos e subprodutos florestais madeireiros de espécies nativas.",
+      "data": "2026-12-17T15:11",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667322"
+    },
+    {
+      "id": 2667323,
+      "tipo": "PL",
+      "numero": 6438,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 12.651, de 25 de maio de 2012, para estabelecer requisitos de monitoramento e verificação dos resultados de projetos de recuperação da vegetação nativa financiados com recursos públicos.",
+      "data": "2026-12-17T15:11",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667323"
+    },
+    {
+      "id": 2667324,
+      "tipo": "PL",
+      "numero": 6439,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.998, de 17 de agosto de 2000, para estabelecer diretrizes de conectividade para proteção ambiental e comunicação de riscos em áreas remotas.",
+      "data": "2026-12-17T15:11",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667324"
+    },
+    {
+      "id": 2667325,
+      "tipo": "PL",
+      "numero": 6440,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 10.973, de 2 de dezembro de 2004, para fortalecer a pesquisa, a inovação e a autonomia tecnológica na Amazônia Legal.",
+      "data": "2026-12-17T15:11",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667325"
+    },
+    {
+      "id": 2667326,
+      "tipo": "PL",
+      "numero": 6441,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 10.650, de 16 de abril de 2003, para estabelecer requisitos de transparência e avaliação de tecnologias ambientais financiadas com recursos públicos.",
+      "data": "2026-12-17T15:11",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667326"
+    },
+    {
+      "id": 2667327,
+      "tipo": "PL",
+      "numero": 6442,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 12.305, de 2 de agosto de 2010, para estabelecer requisitos de gestão do ciclo de vida de equipamentos utilizados em atividades ambientais adquiridos com recursos públicos federais.",
+      "data": "2026-12-17T15:11",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667327"
+    },
+    {
+      "id": 2667328,
+      "tipo": "PL",
+      "numero": 6443,
+      "ano": 2026,
+      "ementa": "Dispõe sobre os padrões de qualidade dos Serviços de Atendimento ao Consumidor de instituições financeiras e instituições de pagamento e sobre a reparação de danos decorrentes de falhas no atendimento.",
+      "data": "2026-12-17T15:11",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667328"
+    },
+    {
+      "id": 2667331,
+      "tipo": "PL",
+      "numero": 6444,
+      "ano": 2026,
+      "ementa": "Acrescenta os arts. 43-A e 44-A à Lei nº 8.078, de 11 de setembro de 1990, para assegurar a conservação e o acesso aos registros de atendimento ao consumidor e a transparência de seus resultados.",
+      "data": "2026-12-17T15:11",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667331"
+    },
+    {
+      "id": 2667333,
+      "tipo": "PL",
+      "numero": 6445,
+      "ano": 2026,
+      "ementa": "Acrescenta o art. 26-I à Lei nº 8.080, de 19 de setembro de 1990, para definir a competência sanitária relativa aos receituários eletrônicos emitidos em telessaúde.",
+      "data": "2026-12-17T15:11",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667333"
+    },
+    {
+      "id": 2667334,
+      "tipo": "PL",
+      "numero": 6446,
+      "ano": 2026,
+      "ementa": "Acrescenta o art. 2º-A à Lei nº 9.782, de 26 de janeiro de 1999, para assegurar procedimento remoto e padronizado de solicitação de numeração de receituários eletrônicos.",
+      "data": "2026-12-17T15:11",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667334"
+    },
+    {
+      "id": 2667335,
+      "tipo": "PL",
+      "numero": 6447,
+      "ano": 2026,
+      "ementa": "Acrescenta o art. 7º-A à Lei nº 9.782, de 26 de janeiro de 1999, para estabelecer medidas de continuidade e transparência do Sistema Nacional de Controle de Receituários.",
+      "data": "2026-12-17T15:11",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667335"
+    },
+    {
+      "id": 2667336,
+      "tipo": "PL",
+      "numero": 6448,
+      "ano": 2026,
+      "ementa": "Acrescenta dispositivos ao art. 35 da Lei nº 5.991, de 17 de dezembro de 1973, para vedar a exigência de impressão de receita eletrônica pelo paciente.",
+      "data": "2026-12-17T15:11",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667336"
+    },
+    {
+      "id": 2667337,
+      "tipo": "PL",
+      "numero": 6449,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 6.938, de 31 de agosto de 1981, para estabelecer a integração de dados de monitoramento ambiental da Amazônia Legal.",
+      "data": "2026-12-17T15:11",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667337"
+    },
+    {
+      "id": 2667338,
+      "tipo": "PL",
+      "numero": 6450,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 10.973, de 2 de dezembro de 2004, para estimular o desenvolvimento e a aplicação de inteligência artificial voltados à conservação e ao desenvolvimento sustentável da Amazônia Legal.",
+      "data": "2026-12-17T15:11",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667338"
+    },
+    {
+      "id": 2667339,
+      "tipo": "PL",
+      "numero": 6451,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para estabelecer requisitos para o uso de inteligência artificial na fiscalização e na apuração de infrações administrativas ambientais.",
+      "data": "2026-12-17T15:11",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667339"
+    },
+    {
+      "id": 2667340,
+      "tipo": "PL",
+      "numero": 6452,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 14.129, de 29 de março de 2021, para estabelecer requisitos de autonomia tecnológica na utilização de sistemas de inteligência artificial pela administração pública federal.",
+      "data": "2026-12-17T15:11",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667340"
     }
   ],
   "discursos": [],

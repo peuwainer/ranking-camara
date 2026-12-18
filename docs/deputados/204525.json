@@ -4,9 +4,19 @@
   "partido": "PL",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204525.jpg",
-  "score": 29.3,
-  "rank": 202,
-  "proposicoes": [],
+  "score": 30.31,
+  "rank": 163,
+  "proposicoes": [
+    {
+      "id": 2667351,
+      "tipo": "PL",
+      "numero": 6458,
+      "ano": 2026,
+      "ementa": "Estabelece a Política Nacional de Prevenção da Violência contra a Mulher em espaços de isolamento, recolhimento, acolhimento, cuidado ou difícil acesso.",
+      "data": "2026-12-17T16:25",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667351"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {

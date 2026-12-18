@@ -4,27 +4,9 @@
   "partido": "PT",
   "uf": "BA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178857.jpg",
-  "score": 23.42,
-  "rank": 416,
+  "score": 25.72,
+  "rank": 361,
   "proposicoes": [
-    {
-      "id": 2654382,
-      "tipo": "PLP",
-      "numero": 307,
-      "ano": 2026,
-      "ementa": "Institui o Imposto sobre Grandes  Fortunas, previsto no art. 153, inciso VII, da Constituição Federal.",
-      "data": "2026-11-17T10:55",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654382"
-    },
-    {
-      "id": 2654838,
-      "tipo": "PL",
-      "numero": 5889,
-      "ano": 2026,
-      "ementa": "Dispõe sobre a incidência do Imposto sobre a Renda das Pessoas Físicas sobre lucros e dividendos distribuídos por pessoas jurídicas, altera as Leis nº 9.249, de 26 de dezembro de 1995, e nº 9.250, de 26 de dezembro de 1995, e dá outras providências.",
-      "data": "2026-11-17T18:44",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654838"
-    },
     {
       "id": 2660404,
       "tipo": "PL",
@@ -42,9 +24,95 @@
       "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
       "data": "2026-12-15T12:33",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    },
+    {
+      "id": 2666988,
+      "tipo": "EMP",
+      "numero": 9,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+      "data": "2026-12-16T20:03",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666988"
+    },
+    {
+      "id": 2666989,
+      "tipo": "EMP",
+      "numero": 10,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+      "data": "2026-12-16T20:03",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666989"
+    },
+    {
+      "id": 2666990,
+      "tipo": "EMP",
+      "numero": 11,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+      "data": "2026-12-16T20:03",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666990"
+    },
+    {
+      "id": 2666991,
+      "tipo": "EMP",
+      "numero": 12,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+      "data": "2026-12-16T20:03",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666991"
+    },
+    {
+      "id": 2667015,
+      "tipo": "EMP",
+      "numero": 12,
+      "ano": 0,
+      "ementa": "Emenda aditiva que cria deveres de transparência para sistemas de recomendação e de publicidade direcionada, assegura interoperabilidade e portabilidade desde a concepção e fortalece a soberania digital, renumerando-se os demais dispositivos.",
+      "data": "2026-12-16T20:42",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667015"
+    },
+    {
+      "id": 2667174,
+      "tipo": "PL",
+      "numero": 6383,
+      "ano": 2026,
+      "ementa": "Institui diretrizes para a participação social no ciclo das políticas públicas federais, com educação popular e articulação territorial nos Estados e no Distrito Federal.",
+      "data": "2026-12-17T11:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667174"
+    },
+    {
+      "id": 2667175,
+      "tipo": "PL",
+      "numero": 6384,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 4.595, de 29 de junho de 1995, para inserir os princípios que devem reger a atuação do CMN e a ele adicionar novas competências, e a Lei nº 9.069, de 29 de junho de 1995, para adicionar novos integrantes ao Conselho Monetário Nacional.",
+      "data": "2026-12-17T11:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667175"
+    },
+    {
+      "id": 2667176,
+      "tipo": "PLP",
+      "numero": 360,
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024 e a Lei Complementar nº 101, de 4 de maio de 2000, para assegurar a participação social na definição das programações orçamentárias, ampliar a transparência e instituir o acompanhamento dos resultados de sua execução.",
+      "data": "2026-12-17T11:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667176"
     }
   ],
   "discursos": [
+    {
+      "data": "2026-12-15T17:12",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. JORGE SOLLA (Bloco/PT - BA. Pela ordem. Sem revisão do orador.) - Obrigado, Presidente. Deputada Lídice, a primeira palavra que tenho a dizer é de agradecimento pela oportunidade de ter tido a h",
+      "transcricao": "O SR. JORGE SOLLA (Bloco/PT - BA. Pela ordem. Sem revisão do orador.) - Obrigado, Presidente. Deputada Lídice, a primeira palavra que tenho a dizer é de agradecimento pela oportunidade de ter tido a honra e o prazer de conviver contigo neste período como Deputada, compartilhando as lutas, as dificuldades, as vitórias e as derrotas no Parlamento. Por tudo o que a gente passou nestes anos aqui, foi muito importante tê-la como parceira. Não posso deixar de registrar o quanto V.Exa. é uma referência para a política da Bahia, para todos nós. Quando V.Exa. assumiu o cargo de Vereadora, eu estava no DCE da UFBA. De lá para cá, depois de Vereadora, foi a primeira mulher Prefeita de Salvador e, até hoje, a única  deixa saudade, tanto tempo depois, nos soteropolitanos. Eu ainda estou na época em que ela foi Prefeita, porque depois ela foi Deputada Estadual, Deputada Federal Constituinte, ajudou a escrever o texto da Constituição. Em seguida, ela foi nossa Senadora, primeira e única mulher, até hoje, que ocupou uma vaga no Senado pelo nosso Estado, e voltou a esta Casa. Sempre, por onde passou, em cada um desses espaços, ela deixou a marca da sua atuação. Por fim, quero lhe agradecer por ter sido a Coordenadora da nossa bancada da Bahia nestes últimos anos  não é, Deputado Joseildo? Fez muita diferença para todos nós ter V.Exa. nos liderando nestes últimos anos aqui na Câmara dos Deputados. Tenho certeza de que ficaremos sabendo qual será seu próximo desafio. Estamos aqui à disposição. Espero que possamos também contribuir um pouquinho com você, porque V.Exa. contribuiu muito conosco. Obrigado."
+    },
+    {
+      "data": "2026-12-15T12:40",
+      "fase": "Breves Comunicações",
+      "tipo": "BREVES COMUNICAÇÕES",
+      "resumo": "O SR. JORGE SOLLA (Bloco/PT - BA. Sem revisão do orador.) - Obrigado, Presidente. Primeiro, tenho que manifestar também, Deputado Antonio Brito, os nossos parabéns. Tenho a honra de ter no Deputado An",
+      "transcricao": "O SR. JORGE SOLLA (Bloco/PT - BA. Sem revisão do orador.) - Obrigado, Presidente. Primeiro, tenho que manifestar também, Deputado Antonio Brito, os nossos parabéns. Tenho a honra de ter no Deputado Antonio Brito mais do que um colega Parlamentar, um amigo de longas datas. Já atuamos juntos em outros espaços, em outras lutas, sempre na defesa das políticas públicas, especialmente da saúde. Mas, Presidente, eu subo hoje à tribuna desta Casa com o coração apertado, assim como a maioria dos brasileiros, pela perda de um dos maiores brasileiros da nossa história: o Cacique Raoni, que nos deixou aos 94 anos. O Brasil está de luto, decretado pelo Presidente Lula. Mas o sentimento que toma conta de todos que lutam por justiça social, democracia e soberania vai muito além de qualquer decreto presidencial. Perdemos uma referência moral, uma voz incansável que atravessou fronteiras e gerações para lembrar ao mundo que não existe futuro para a humanidade sem o respeito aos povos originários e sem a floresta preservada. Como médico sanitarista e militante histórico da saúde pública e dos direitos humanos, sempre olhei para a trajetória de Raoni com profundo respeito. A defesa da vida não se faz apenas dentro dos hospitais ou nas políticas de saúde; ela começa na garantia do território, da água limpa, da alimentação saudável e da dignidade de cada povo. Raoni sabia disso como ninguém. Desde a década de 1950, enfrentando a ditadura militar, o garimpo ilegal, o desmatamento e os grandes projetos predatórios, ele transformou sua liderança no povo Kayapó em um escudo vivo em defesa da Amazônia e da Constituição de 1988. Nunca nos esqueceremos da imagem histórica de janeiro de 2023, quando Raoni subiu a rampa do Palácio do Planalto ao lado do Presidente Luiz Inácio Lula da Silva, representando a reconstrução democrática do País após anos de retrocessos e ataques violentos aos direitos indígenas promovidos pelo Governo anterior da extrema direita, que tanto mal fez ao nosso País. Há um simbolismo emocionante no fato de que, poucas semanas antes de partir, em novembro deste ano, ele pôde ver assinado o reconhecimento da terra indígena, uma luta que ele travava desde os anos 1980. Foi uma vitória tardia, mas justa, que honrou sua resistência até os últimos dias. A Bahia e todo o Brasil reverenciam o legado deste gigante. Como disse o próprio Raoni ao longo de toda a sua vida, sua batalha não foi apenas por si ou pelo presente, mas também pelas próximas gerações, por aqueles que ainda vão nascer. Que a memória de Raoni siga nos guiando neste Parlamento, para barrar qualquer tentativa de retrocesso contra os direitos territoriais e ambientais! Meu abraço solidário aos familiares, ao povo caiapó e a todos do Brasil. Presidente, peço que meu pronunciamento seja divulgado pelos meios de comunicação desta Casa. Obrigado."
+    },
     {
       "data": "2026-12-02T15:28",
       "fase": "Breves Comunicações",

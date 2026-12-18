@@ -4,8 +4,8 @@
   "partido": "PODE",
   "uf": "TO",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/143084.jpg",
-  "score": 29.72,
-  "rank": 179,
+  "score": 29.76,
+  "rank": 197,
   "proposicoes": [
     {
       "id": 2665892,
@@ -17,7 +17,15 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665892"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-15T20:40",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. TIAGO DIMAS (Bloco/PODE - TO. Pela ordem. Sem revisão do orador.) - Sr. Presidente, rapidamente, eu quero só fazer uma saudação ao Padre Bruno Rodrigues, que até então dirigiu o Hospital Dom Ori",
+      "transcricao": "O SR. TIAGO DIMAS (Bloco/PODE - TO. Pela ordem. Sem revisão do orador.) - Sr. Presidente, rapidamente, eu quero só fazer uma saudação ao Padre Bruno Rodrigues, que até então dirigiu o Hospital Dom Orione, na minha querida cidade em Araguaína, no Tocantins, desde 2021, e agora se despede rumo a novos desafios em Manaus. Ao longo desse período, é evidente a evolução que a instituição teve. Eu tive a oportunidade de colaborar e de contribuir diretamente para o seu desenvolvimento, inclusive agora, assegurando mais uma emenda, mais recursos para modernizar o hospital e permitir a aquisição de mais equipamentos para a UTI neonatal. Enfrentamos a pandemia da Covid-19, e ele chegou bem em meio à pandemia. O Padre Bruno é um araguainense muito querido por todos os araguainenses, vai deixar muitas saudades. Tenho certeza de que a sua missão foi muito bem cumprida. Portanto, na condição de araguainense e de tocantinense, deixo aqui os meus registros de agradecimento ao Padre Bruno Rodrigues."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Comissão de Minas e Energia",

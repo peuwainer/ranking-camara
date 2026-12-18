@@ -4,8 +4,8 @@
   "partido": "UNIÃO",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/141531.jpg",
-  "score": 31.11,
-  "rank": 126,
+  "score": 31.8,
+  "rank": 116,
   "proposicoes": [
     {
       "id": 2660621,
@@ -42,9 +42,25 @@
       "ementa": "Moderniza e amplia o regime jurídico da produção antecipada de prova no processo civil brasileiro.",
       "data": "2026-12-15T17:20",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665682"
+    },
+    {
+      "id": 2667087,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+      "data": "2026-12-17T01:14",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667087"
     }
   ],
   "discursos": [
+    {
+      "data": "2026-12-15T17:36",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. RODRIGO DE CASTRO (Bloco/UNIÃO - MG. Pela ordem. Sem revisão do orador.) - Presidente, eu gostaria de cumprimentar o Deputado Júlio Cesar e dizer que a ida dele ao Senado honra esta Casa. Meu pa",
+      "transcricao": "O SR. RODRIGO DE CASTRO (Bloco/UNIÃO - MG. Pela ordem. Sem revisão do orador.) - Presidente, eu gostaria de cumprimentar o Deputado Júlio Cesar e dizer que a ida dele ao Senado honra esta Casa. Meu pai teve o privilégio de ser seu colega de bancada aqui, assim como eu. Você honrou esta Casa. Foi um grande Deputado, um Deputado exemplar, que honrou seu Estado, honrou sua região e melhorou muito o nível do Congresso com suas propostas, sempre com sua visão moderna de Estado. Está de parabéns o hoje Deputado Júlio Cesar, amanhã Senador Júlio Cesar. Quem ganha com isso é o Congresso Nacional, mas é claro que fica nesta Casa uma grande saudade do seu trabalho e da sua postura, Deputado Júlio Cesar. O SR. JÚLIO CESAR (Bloco/PSD - PI. Pela ordem. Sem revisão do orador.) - Muito obrigado pelo seu reconhecimento e pelo trabalho que você faz. Desejo que continue representando muito bem o seu Estado, um grande Estado, Minas Gerais. Muito obrigado."
+    },
     {
       "data": "2026-12-02T21:16",
       "fase": "Ordem do Dia",

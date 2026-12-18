@@ -4,8 +4,8 @@
   "partido": "PP",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/74253.jpg",
-  "score": 26.18,
-  "rank": 344,
+  "score": 30.94,
+  "rank": 144,
   "proposicoes": [
     {
       "id": 2661727,
@@ -24,9 +24,133 @@
       "ementa": "Emenda ao PL 3716/2026, que \"Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004.\"",
       "data": "2026-12-03T14:16",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661979"
+    },
+    {
+      "id": 2666894,
+      "tipo": "PL",
+      "numero": 6359,
+      "ano": 2026,
+      "ementa": "Institui o Sistema Nacional de Enfrentamento às Organizações Criminosas (SINEOC), estabelece seus objetivos, princípios, diretrizes, instrumentos de cooperação interfederativa e interinstitucional.",
+      "data": "2026-12-16T19:12",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666894"
+    },
+    {
+      "id": 2666895,
+      "tipo": "PL",
+      "numero": 6360,
+      "ano": 2026,
+      "ementa": "Altera o Decreto-Lei nº 37, de 18 de novembro de 1966, e o Decreto-Lei nº 1.455, de 7 de abril de 1976, para fortalecer o combate à pirataria no comércio eletrônico e para dispor sobre a aplicação da pena de perdimento de mercadorias em violação de direitos de propriedade intelectual.",
+      "data": "2026-12-16T19:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666895"
+    },
+    {
+      "id": 2666897,
+      "tipo": "PL",
+      "numero": 6361,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 6.830, de 22 de setembro de 1980, para dispor sobre o alcance da indisponibilidade de ativos na execução fiscal, o dever de resposta discriminada das instituições destinatárias das ordens e a responsabilidade pelo valor não tornado indisponível, e dispõe sobre a identificação do beneficiário final das pessoas jurídicas e das entidades sem personalidade jurídica.",
+      "data": "2026-12-16T19:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666897"
+    },
+    {
+      "id": 2666899,
+      "tipo": "PL",
+      "numero": 6362,
+      "ano": 2026,
+      "ementa": "Altera o Decreto-Lei nº 37, de 18 de novembro de 1966, o Decreto-Lei nº 1.804, de 3 de setembro de 1980, e a Lei nº 9.019, de 30 de março de 1995, para dispor sobre a informação aduaneira e a divulgação de estatísticas das remessas internacionais, a responsabilidade da empresa de comércio eletrônico, a inclusão da migração de consumo para canais irregulares na avaliação do regime de tributação simplificada, a admissão de bens nesse regime, o limite anual de importações por pessoa física e a aplicação de direitos antidumping e compensatórios às remessas internacionais.",
+      "data": "2026-12-16T19:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666899"
+    },
+    {
+      "id": 2666901,
+      "tipo": "PLP",
+      "numero": 357,
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 225, de 8 de janeiro de 2026, para dispor sobre a caracterização do devedor contumaz envolvido com mercadoria de origem ilícita ou irregular e sobre as medidas aplicáveis, e a Lei Complementar nº 214, de 16 de janeiro de 2025, para incluir os efeitos sobre o mercado ilegal na avaliação do Imposto Seletivo.",
+      "data": "2026-12-16T19:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666901"
+    },
+    {
+      "id": 2666902,
+      "tipo": "PLP",
+      "numero": 358,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para dispor sobre a responsabilidade solidária de integrantes de grupo econômico, sobre a indisponibilidade de bens e direitos do devedor tributário, sobre o fornecimento de informações protegidas por sigilo fiscal a órgãos e entidades de fiscalização, de regulação e de defesa comercial e a órgãos de persecução penal, sobre o intercâmbio eletrônico de informações e sobre a divulgação de dados estatísticos agregados e anonimizados.",
+      "data": "2026-12-16T19:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666902"
+    },
+    {
+      "id": 2667140,
+      "tipo": "EMP",
+      "numero": 23,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T10:02",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667140"
+    },
+    {
+      "id": 2667195,
+      "tipo": "EMP",
+      "numero": 24,
+      "ano": 0,
+      "ementa": "Emenda modificativa ao substitutivo ao Projeto de Lei nº 2.338, de 2023.",
+      "data": "2026-12-17T12:20",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667195"
+    },
+    {
+      "id": 2667196,
+      "tipo": "EMP",
+      "numero": 25,
+      "ano": 0,
+      "ementa": "Emenda modificativa ao substitutivo ao Projeto de Lei nº 2.338, de 2023.",
+      "data": "2026-12-17T12:20",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667196"
+    },
+    {
+      "id": 2667197,
+      "tipo": "EMP",
+      "numero": 26,
+      "ano": 0,
+      "ementa": "Emenda modificativa ao substitutivo ao Projeto de Lei nº 2.338, de 2023.",
+      "data": "2026-12-17T12:21",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667197"
+    },
+    {
+      "id": 2667198,
+      "tipo": "EMP",
+      "numero": 27,
+      "ano": 0,
+      "ementa": "Emenda supressiva ao substitutivo ao Projeto de Lei nº 2.338, de 2023.",
+      "data": "2026-12-17T12:21",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667198"
+    },
+    {
+      "id": 2667199,
+      "tipo": "EMP",
+      "numero": 28,
+      "ano": 0,
+      "ementa": "Emenda modificativa ao substitutivo ao Projeto de Lei nº 2.338, de 2023.",
+      "data": "2026-12-17T12:21",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667199"
+    },
+    {
+      "id": 2667350,
+      "tipo": "EMP",
+      "numero": 44,
+      "ano": 0,
+      "ementa": "Emenda ao PL 2338/2023.",
+      "data": "2026-12-17T16:21",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667350"
     }
   ],
   "discursos": [
+    {
+      "data": "2026-12-15T16:24",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. JULIO LOPES (Bloco/PP - RJ. Pela ordem. Sem revisão do orador.) - Deputada Benedita da Silva, em nome do PP, em nome de todos os Deputados do Rio de Janeiro e da população daquele Estado, quero ",
+      "transcricao": "O SR. JULIO LOPES (Bloco/PP - RJ. Pela ordem. Sem revisão do orador.) - Deputada Benedita da Silva, em nome do PP, em nome de todos os Deputados do Rio de Janeiro e da população daquele Estado, quero dizer que a senhora é um ícone da política do Brasil, um ícone deste Congresso. Benedita, a senhora é um orgulho para o Brasil! Quero aqui parabenizá-la, do fundo da minha alma, por tudo que a senhora representou para cada jovem, para cada jovem negro do Brasil. Meus parabéns pela sua trajetória! Que Deus a ilumine!"
+    },
     {
       "data": "2026-11-25T19:16",
       "fase": "Breves Comunicações",

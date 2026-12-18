@@ -4,8 +4,8 @@
   "partido": "PODE",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178989.jpg",
-  "score": 29.62,
-  "rank": 186,
+  "score": 29.8,
+  "rank": 193,
   "proposicoes": [
     {
       "id": 2661288,
@@ -150,6 +150,24 @@
       "ementa": "Tipifica o recebimento e o pagamento de vantagem econômica pela exploração comercial de relato sobre participação em crime praticado com violência ou grave ameaça à pessoa e dispõe sobre a destinação dos valores.",
       "data": "2026-12-11T15:09",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664816"
+    },
+    {
+      "id": 2667040,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Parecer Preliminar de Plenário nº 3 pelas Comissões de Previdência, Assistência Social, Infância, Adolescência e Família; Comunicação; Segurança Pública e Combate ao Crime Organizado; Finanças e Tributação; e Constituição e Justiça e de Cidadania ao Projeto de Lei Nº 2.366, de 2026 .",
+      "data": "2026-12-16T22:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667040"
+    },
+    {
+      "id": 2667348,
+      "tipo": "PL",
+      "numero": 6457,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 15.524, de 28 de setembro de 2026, para incluir a cooperação entre especialidades médicas e o uso de tecnologias de apoio ao diagnóstico entre as diretrizes de qualidade da assistência à saúde.",
+      "data": "2026-12-17T16:09",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667348"
     }
   ],
   "discursos": [],

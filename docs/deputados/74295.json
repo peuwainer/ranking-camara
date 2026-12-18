@@ -4,27 +4,9 @@
   "partido": "PCdoB",
   "uf": "CE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/74295.jpg",
-  "score": 20.18,
-  "rank": 466,
+  "score": 22.0,
+  "rank": 445,
   "proposicoes": [
-    {
-      "id": 2654382,
-      "tipo": "PLP",
-      "numero": 307,
-      "ano": 2026,
-      "ementa": "Institui o Imposto sobre Grandes  Fortunas, previsto no art. 153, inciso VII, da Constituição Federal.",
-      "data": "2026-11-17T10:55",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654382"
-    },
-    {
-      "id": 2654838,
-      "tipo": "PL",
-      "numero": 5889,
-      "ano": 2026,
-      "ementa": "Dispõe sobre a incidência do Imposto sobre a Renda das Pessoas Físicas sobre lucros e dividendos distribuídos por pessoas jurídicas, altera as Leis nº 9.249, de 26 de dezembro de 1995, e nº 9.250, de 26 de dezembro de 1995, e dá outras providências.",
-      "data": "2026-11-17T18:44",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654838"
-    },
     {
       "id": 2655613,
       "tipo": "PL",
@@ -42,9 +24,32 @@
       "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
       "data": "2026-12-15T12:33",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    },
+    {
+      "id": 2667238,
+      "tipo": "PRC",
+      "numero": 62,
+      "ano": 2026,
+      "ementa": "Cria a Bancada do Povo de Terreiro e das Comunidades Tradicionais da Câmara dos Deputados e dá outras providências",
+      "data": "2026-12-17T13:34",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667238"
     }
   ],
   "discursos": [
+    {
+      "data": "2026-12-15T20:08",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. INÁCIO ARRUDA (Bloco/PCdoB - CE. Pela ordem. Sem revisão do orador.) - O Governo vota \"não\", Sr. Presidente. A excepcionalidade ao esporte, à cultura e ao audiovisual é uma conquista da sociedad",
+      "transcricao": "O SR. INÁCIO ARRUDA (Bloco/PCdoB - CE. Pela ordem. Sem revisão do orador.) - O Governo vota \"não\", Sr. Presidente. A excepcionalidade ao esporte, à cultura e ao audiovisual é uma conquista da sociedade brasileira."
+    },
+    {
+      "data": "2026-12-15T13:16",
+      "fase": "Breves Comunicações",
+      "tipo": "BREVES COMUNICAÇÕES",
+      "resumo": "O SR. INÁCIO ARRUDA (Bloco/PCdoB - CE. Sem revisão do orador.) - Sr. Presidente, Sras. e Srs. Deputados, quero aproveitar este momento para fazer uma denúncia de agressão de uma grande potência milita",
+      "transcricao": "O SR. INÁCIO ARRUDA (Bloco/PCdoB - CE. Sem revisão do orador.) - Sr. Presidente, Sras. e Srs. Deputados, quero aproveitar este momento para fazer uma denúncia de agressão de uma grande potência militar e econômica contra um pequeno país, uma pequena ilha caribenha, um país de resistência, de luta pela sua soberania e de transformações sociais gigantescas: Cuba, esta ilha que está sob ataque, sob cerco econômico, sob cerco militar criminoso, que têm levado à morte centenas e centenas de crianças, exaurido sua economia por todos os meios. Assim como assistimos a Netanyahu causar um genocídio em Gaza, sob o patrocínio dos Estados Unidos da América, nós não podemos assistir ao mesmo fato acontecer aqui, perto do nosso País, perto do Brasil, com uma nação amiga, uma nação que resolveu todo o problema de analfabetismo, uma nação que formou seu povo, uma nação que se destaca por oferecer, nas crises, médicos profissionais para socorrer outras nações, como é o caso do Brasil, que foi socorrido por médicos cubanos no Programa Mais Médicos. É inaceitável um país como esse, que lança a saúde, a pesquisa, a produção científica, tecnológica, ser submetido a um cerco brutal de mais de 6 décadas! Nós não podemos assistir calados a um cerco que tem o objetivo de asfixiar completamente essa pequena nação caribenha. Portanto, eu apelo para o Brasil, para os democratas, para os lutadores da nossa Nação que não querem intervenção estrangeira no Brasil e abominaram há pouco, na eleição, a intervenção que era tentada por todos os meios, para nós que defendemos nossa soberania, para nós temos que temos deixado clara a defesa da democracia e da soberania do nosso País: não podemos aceitar que uma nação tão poderosa e tão rica submeta um pequeno país a um cerco brutal. Isso é inaceitável! Por essa razão, nós temos defendido em todo o nosso País, em todo o Brasil, o apoio a esse pequeno país, a esse povo resistente, um povo de luta, um povo corajoso, um povo destemido. Dos tempos de José Martí até hoje, esse é um povo destemido, um povo que não vai aceitar calado, que não vai aceitar ser atacado nem vai se acovardar. Por isso, precisamos estar atentos e dar nosso apoio ao importante povo cubano. Muito obrigado."
+    },
     {
       "data": "2026-12-09T20:24",
       "fase": "Ordem do Dia",

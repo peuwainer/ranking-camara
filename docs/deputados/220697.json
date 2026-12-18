@@ -4,8 +4,8 @@
   "partido": "REPUBLICANOS",
   "uf": "PI",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220697.jpg",
-  "score": 27.56,
-  "rank": 281,
+  "score": 28.81,
+  "rank": 241,
   "proposicoes": [
     {
       "id": 2664040,
@@ -42,6 +42,51 @@
       "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990, para estabelecer garantias ao consumidor na suspensão ou no encerramento de conta e na retirada do acesso a conteúdo digital pago",
       "data": "2026-12-15T19:14",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665807"
+    },
+    {
+      "id": 2667354,
+      "tipo": "EMP",
+      "numero": 45,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-17T16:39",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667354"
+    },
+    {
+      "id": 2667388,
+      "tipo": "EMP",
+      "numero": 66,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana",
+      "data": "2026-12-17T17:46",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667388"
+    },
+    {
+      "id": 2667389,
+      "tipo": "EMP",
+      "numero": 67,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana",
+      "data": "2026-12-17T17:46",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667389"
+    },
+    {
+      "id": 2667417,
+      "tipo": "EMP",
+      "numero": 71,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana",
+      "data": "2026-12-17T19:27",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667417"
+    },
+    {
+      "id": 2667418,
+      "tipo": "EMP",
+      "numero": 72,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana",
+      "data": "2026-12-17T19:27",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667418"
     }
   ],
   "discursos": [],

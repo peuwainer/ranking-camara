@@ -4,18 +4,9 @@
   "partido": "PCdoB",
   "uf": "RS",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220555.jpg",
-  "score": 36.74,
-  "rank": 39,
+  "score": 37.58,
+  "rank": 34,
   "proposicoes": [
-    {
-      "id": 2654382,
-      "tipo": "PLP",
-      "numero": 307,
-      "ano": 2026,
-      "ementa": "Institui o Imposto sobre Grandes  Fortunas, previsto no art. 153, inciso VII, da Constituição Federal.",
-      "data": "2026-11-17T10:55",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654382"
-    },
     {
       "id": 2655613,
       "tipo": "PL",
@@ -42,6 +33,15 @@
       "ementa": "Dispõe e regulamenta a atualização da Lei Nº 11.788, de 25 de Setembro de 2008, que dispõe sobre o estágio de estudantes, e da legislação correlata",
       "data": "2026-11-24T14:10",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659209"
+    },
+    {
+      "id": 2667238,
+      "tipo": "PRC",
+      "numero": 62,
+      "ano": 2026,
+      "ementa": "Cria a Bancada do Povo de Terreiro e das Comunidades Tradicionais da Câmara dos Deputados e dá outras providências",
+      "data": "2026-12-17T13:34",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667238"
     }
   ],
   "discursos": [

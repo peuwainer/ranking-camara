@@ -4,27 +4,9 @@
   "partido": "PL",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220611.jpg",
-  "score": 28.8,
-  "rank": 227,
+  "score": 28.45,
+  "rank": 253,
   "proposicoes": [
-    {
-      "id": 2654012,
-      "tipo": "SBT",
-      "numero": 2,
-      "ano": 0,
-      "ementa": "Dispõe sobre a criminalização do disparo massivo de chamadas telefônicas automáticas (\"robocalls\") e determina que as multas aplicadas sejam destinadas ao Sistema Único de Segurança Pública (SUSP).",
-      "data": "2026-11-16T11:59",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654012"
-    },
-    {
-      "id": 2654419,
-      "tipo": "SBT",
-      "numero": 3,
-      "ano": 0,
-      "ementa": "Dispõe sobre a criminalização do disparo massivo de chamadas telefônicas automáticas (\"robocalls\") e determina que as multas aplicadas sejam destinadas ao Sistema Único de Segurança Pública (SUSP).",
-      "data": "2026-11-17T11:39",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654419"
-    },
     {
       "id": 2655469,
       "tipo": "SBT",
@@ -87,6 +69,15 @@
       "ementa": "Altera a Lei nº 8.723, de 28 de dezembro de 1993, para dispor sobre a obrigatoriedade de oferta de gasolina integralmente isenta de etanol anidro para a preservação de veículos de coleção e proteção da frota de veículos não biocombustíveis.",
       "data": "2026-12-09T14:28",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663789"
+    },
+    {
+      "id": 2667109,
+      "tipo": "PL",
+      "numero": 6380,
+      "ano": 2026,
+      "ementa": "Institui o Fundo Nacional de Descomissionamento de Ativos Marítimos e Submarinos - FNDM e a contribuição destinada ao seu custeio, e dispõe sobre a destinação final de embarcações, plataformas e estruturas marítimas e submarinas ao término de sua vida útil.",
+      "data": "2026-12-17T09:32",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667109"
     }
   ],
   "discursos": [],

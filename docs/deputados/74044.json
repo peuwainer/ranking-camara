@@ -4,8 +4,8 @@
   "partido": "REPUBLICANOS",
   "uf": "PB",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/74044.jpg",
-  "score": 24.76,
-  "rank": 382,
+  "score": 24.63,
+  "rank": 388,
   "proposicoes": [
     {
       "id": 2664044,
@@ -15,6 +15,15 @@
       "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para estabelecer medidas de proteção aos ocupantes de veículos removidos.",
       "data": "2026-12-09T18:27",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664044"
+    },
+    {
+      "id": 2667081,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Parecer Preliminar de Plenário ao Projeto de Lei nº 6.147, DE 2026 que \"Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo.\"",
+      "data": "2026-12-17T01:06",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667081"
     }
   ],
   "discursos": [],

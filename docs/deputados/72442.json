@@ -4,10 +4,28 @@
   "partido": "PSB",
   "uf": "PE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/72442.jpg",
-  "score": 29.04,
-  "rank": 216,
-  "proposicoes": [],
-  "discursos": [],
+  "score": 31.1,
+  "rank": 140,
+  "proposicoes": [
+    {
+      "id": 2666720,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares e dá outras providências.",
+      "data": "2026-12-16T15:58",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666720"
+    }
+  ],
+  "discursos": [
+    {
+      "data": "2026-12-15T17:00",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. FELIPE CARRERAS (PSB - PE. Pela ordem. Sem revisão do orador.) - Presidente, eu não poderia deixar de fazer o registro, como membro do PSB de Pernambuco, de agradecimento a todo o trabalho e a t",
+      "transcricao": "O SR. FELIPE CARRERAS (PSB - PE. Pela ordem. Sem revisão do orador.) - Presidente, eu não poderia deixar de fazer o registro, como membro do PSB de Pernambuco, de agradecimento a todo o trabalho e a toda convivência com a Deputada Lídice da Mata. Lídice, que tem história, cujo traço, na sua carreira e na sua trajetória, é de coerência, de altivez, de firmeza  sempre uma grande líder. Obrigado, Deputada Lídice, pelos ensinamentos à nossa bancada, a Pernambuco e ao Partido Socialista Brasileiro, de Miguel Arraes de Alencar. Eu me lembro de V.Exa. sentada à mesa com o saudoso Miguel Arraes de Alencar; não me esqueço de V.Exa. sentada à mesa com Eduardo Campos, e agora com o nosso João Campos e com Carlos Siqueira. V.Exa. é um símbolo de história e vai continuar contribuindo com o nosso partido, porque Lídice da Mata é um patrimônio da política brasileira. Muito obrigado."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Representação Brasileira no Parlamento do Mercosul",

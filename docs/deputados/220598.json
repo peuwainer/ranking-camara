@@ -4,36 +4,9 @@
   "partido": "PSOL",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220598.jpg",
-  "score": 42.53,
-  "rank": 15,
+  "score": 42.43,
+  "rank": 14,
   "proposicoes": [
-    {
-      "id": 2654159,
-      "tipo": "SBT",
-      "numero": 1,
-      "ano": 0,
-      "ementa": "Dá nova redação ao § 2º do art. 44 da Lei nº 9.394, de 20 de dezembro de 1996, que estabelece as diretrizes e bases da educação nacional.",
-      "data": "2026-11-16T14:17",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654159"
-    },
-    {
-      "id": 2654382,
-      "tipo": "PLP",
-      "numero": 307,
-      "ano": 2026,
-      "ementa": "Institui o Imposto sobre Grandes  Fortunas, previsto no art. 153, inciso VII, da Constituição Federal.",
-      "data": "2026-11-17T10:55",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654382"
-    },
-    {
-      "id": 2654838,
-      "tipo": "PL",
-      "numero": 5889,
-      "ano": 2026,
-      "ementa": "Dispõe sobre a incidência do Imposto sobre a Renda das Pessoas Físicas sobre lucros e dividendos distribuídos por pessoas jurídicas, altera as Leis nº 9.249, de 26 de dezembro de 1995, e nº 9.250, de 26 de dezembro de 1995, e dá outras providências.",
-      "data": "2026-11-17T18:44",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654838"
-    },
     {
       "id": 2657779,
       "tipo": "EMP",
@@ -168,9 +141,90 @@
       "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
       "data": "2026-12-15T18:32",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665756"
+    },
+    {
+      "id": 2667015,
+      "tipo": "EMP",
+      "numero": 12,
+      "ano": 0,
+      "ementa": "Emenda aditiva que cria deveres de transparência para sistemas de recomendação e de publicidade direcionada, assegura interoperabilidade e portabilidade desde a concepção e fortalece a soberania digital, renumerando-se os demais dispositivos.",
+      "data": "2026-12-16T20:42",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667015"
+    },
+    {
+      "id": 2667060,
+      "tipo": "EMP",
+      "numero": 22,
+      "ano": 0,
+      "ementa": "Acrescenta dispositivos ao Projeto de Lei 2.338, de 2023, para prevenir e punir a criação e a divulgação de conteúdo sintético íntimo não consentido e de manipulações digitais ofensivas (deepfakes e deepnudes) contra mulheres",
+      "data": "2026-12-16T23:09",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667060"
     }
   ],
   "discursos": [
+    {
+      "data": "2026-12-15T23:00",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. TARCÍSIO MOTTA (Bloco/PSOL - RJ. Pela ordem. Sem revisão do orador.) - Obrigado. Também prometo ser breve. Presidente. Temos aqui algumas situações muito importantes: as escolas confessionais, c",
+      "transcricao": "O SR. TARCÍSIO MOTTA (Bloco/PSOL - RJ. Pela ordem. Sem revisão do orador.) - Obrigado. Também prometo ser breve. Presidente. Temos aqui algumas situações muito importantes: as escolas confessionais, comunitárias e filantrópicas, sem fins lucrativos, conveniadas, cumprem um papel importante na ausência do Estado, porque a educação é direito de toda criança. Portanto, naquele lugar onde não há vaga na creche e não há vaga na escola do primeiro segmento, as escolas conveniadas cumprem esse papel. Mas a gente não pode naturalizar de tal forma a desobrigar o poder público de continuar construindo creches públicas para que a gente amplie as vagas para isso. Segundo, a inclusão desses estudantes num tempo de ajuste fiscal não pode impedir reajuste anual do valor per capita para merenda, porque precisamos saber como conseguir esse dinheiro para dar alimentação de qualidade e saudável para todos os estudantes brasileiros. Aprovamos o projeto, mas é preciso fazer essas ressalvas."
+    },
+    {
+      "data": "2026-12-15T21:28",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. TARCÍSIO MOTTA (Bloco/PSOL - RJ. Pela ordem. Sem revisão do orador.) - Nós somos contrários ao adiamento da discussão. Queremos fazer este debate agora. Consideramos que o relatório do Deputado ",
+      "transcricao": "O SR. TARCÍSIO MOTTA (Bloco/PSOL - RJ. Pela ordem. Sem revisão do orador.) - Nós somos contrários ao adiamento da discussão. Queremos fazer este debate agora. Consideramos que o relatório do Deputado André Figueiredo está maduro o suficiente para ir a voto. Será uma conquista para o conjunto dos servidores públicos no Brasil inteiro ter o direito de negociação, negado há 40 anos e sancionado pela própria OIT. A gente precisa entender que, no debate de representatividade dos servidores, cabe aos próprios servidores tomar esse tipo de decisão. O critério do tempo de existência, anterior à lei, e de representação dos servidores é suficiente para que se consiga discutir junto com os sindicatos que representam as categorias, aqueles que estarão nas mesas de negociação. Essa é a mediação possível para respeitar o direito dos sindicatos brasileiros e daquelas associações que representam legitimamente parte do funcionalismo. Vamos à discussão e vamos ao voto!"
+    },
+    {
+      "data": "2026-12-15T19:12",
+      "fase": "Ordem do Dia",
+      "tipo": "DISCUSSÃO",
+      "resumo": "O SR. TARCÍSIO MOTTA (Bloco/PSOL - RJ. Sem revisão do orador.) - Presidente, prometo que serei rápido, até porque também me interessa muito a aprovação deste projeto. Venho a esta tribuna dizer duas c",
+      "transcricao": "O SR. TARCÍSIO MOTTA (Bloco/PSOL - RJ. Sem revisão do orador.) - Presidente, prometo que serei rápido, até porque também me interessa muito a aprovação deste projeto. Venho a esta tribuna dizer duas coisas. Primeiro, parabenizo o movimento social da cultura e do esporte, que militou muito para que a gente pudesse, ainda neste ano, corrigir uma injustiça na questão tributária, sobretudo no que diz respeito às leis de incentivo à cultura e ao esporte. Nós seguimos defendendo arduamente que cultura e esporte são direitos do povo brasileiro e, portanto, devem ser financiados pelo Estado brasileiro, inclusive, porque isso traz um retorno para todos nós, na forma de garantia desses direitos e, ao mesmo tempo, de movimentação da própria economia brasileira, gerando emprego, renda, saúde, saúde mental e vida plena para todos. Esse projeto, que começou com o debate sobre a reciclagem, hoje se destina a garantir que a gente corrija aquilo que foi um equívoco: a não excepcionalidade das leis de incentivo à cultura e ao esporte na questão do Estado brasileiro. Isso não é perda de despesa; ao contrário, é garantia de direitos e movimentação da economia. O segundo elemento é um alerta. Foi introduzido, neste projeto, outro dispositivo, que prevê a antecipação de recursos do Fundo Social para a saúde e a educação, de 2028 e 2029, para que sejam cumpridos os mínimos constitucionais em 2027. Há um dado positivo: torna a antecipação uma exceção à regra do arcabouço fiscal. Nós não seremos contra esse dispositivo, mas ele, mais uma vez, demonstra que a lógica fiscal do Estado brasileiro atual é incompatível com os mínimos constitucionais de saúde e educação. E isso continuará a ser um problema a ser resolvido por este Plenário e pelo nosso Governo nos próximos anos. Eu quero chamar a atenção para o fato de que, ao se antecipar a receita, resolve-se o problema em 2027, mas mantém-se o problema para 2028 e 2029. Nós vamos precisar resolver isso do ponto de vista estrutural. E, obviamente, não será acabando com os mínimos constitucionais, mas com o fortalecimento e a modificação dessa lógica fiscal que, infelizmente, impera. Então, vamos à aprovação do projeto. Viva a cultura nacional! Viva o esporte brasileiro!"
+    },
+    {
+      "data": "2026-12-15T18:48",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. TARCÍSIO MOTTA (Bloco/PSOL - RJ. Pela ordem. Sem revisão do orador.) - A bancada do PSOL tem determinadas discordâncias com relação, inclusive, à proporcionalidade das penas; reconhece a necessi",
+      "transcricao": "O SR. TARCÍSIO MOTTA (Bloco/PSOL - RJ. Pela ordem. Sem revisão do orador.) - A bancada do PSOL tem determinadas discordâncias com relação, inclusive, à proporcionalidade das penas; reconhece a necessidade de reparação àqueles que são vítimas de crimes patrimoniais, mas acha que está desmedida a relação entre as penas estabelecidas. Por isso, a gente queria só registrar o nosso voto contrário."
+    },
+    {
+      "data": "2026-12-15T17:08",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. TARCÍSIO MOTTA (Bloco/PSOL - RJ. Pela ordem. Sem revisão do orador.) - Minha querida amiga Lídice da Mata, receba um abraço. O Deputado Chico Alencar já falou em nome da bancada do PSOL, mas eu ",
+      "transcricao": "O SR. TARCÍSIO MOTTA (Bloco/PSOL - RJ. Pela ordem. Sem revisão do orador.) - Minha querida amiga Lídice da Mata, receba um abraço. O Deputado Chico Alencar já falou em nome da bancada do PSOL, mas eu queria falar um pouquinho também de um ponto de vista pessoal. Na CCJ, na Comissão de Educação, na Comissão de Cultura, em cada lugar deste Plenário, a sua presença sempre foi um ponto de confiança. Agradeço muito pela honra e pelo orgulho de ter convivido com você nesses espaços. Quero dizer ainda outra coisa: você me ensinou a amar ainda mais a Bahia. Lembro-me de que cheguei a cantar neste Plenário na defesa de um projeto ligado ao axé; antes, havia relatado um projeto sobre o samba-reggae; depois, defendi o 2 de Julho como uma data mais importante que o 7 de Setembro. Saiba que levarei esse aprendizado para as salas de aula, já que em fevereiro darei aulas. Quando for falar da Independência, dedicarei uma aula inteira ao 2 de Julho, falando de você e da importância da Bahia. A gente é a soma de todas as pessoas que passam por nossas vidas. Obrigado por você ter passado pela nossa. Salve, Lídice da Mata!"
+    },
+    {
+      "data": "2026-12-15T16:24",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. TARCÍSIO MOTTA (Bloco/PSOL - RJ. Pela ordem. Sem revisão do orador.) - Viva Bené! Viva Benedita da Silva! Em nome da bancada do PSOL, eu a abraço hoje e lhe digo do orgulho que todos nós tivemos",
+      "transcricao": "O SR. TARCÍSIO MOTTA (Bloco/PSOL - RJ. Pela ordem. Sem revisão do orador.) - Viva Bené! Viva Benedita da Silva! Em nome da bancada do PSOL, eu a abraço hoje e lhe digo do orgulho que todos nós tivemos de conviver esses anos com você. E digo pessoalmente, do menino que, aos 17 anos, acompanhava admirado sua campanha para a Prefeitura do Rio de Janeiro em 1992, ao colega de Parlamento, consciente de ter testemunhado a sua história aqui, junto. Muito obrigado por todas as lutas, Bené da cultura, dos direitos do povo, da luta contra o racismo, Bené da democracia e da vida plena para todo mundo! Um viva, um salve, um abraço meu e de toda a bancada do PSOL!"
+    },
+    {
+      "data": "2026-12-15T15:08",
+      "fase": "Breves Comunicações",
+      "tipo": "COMO LÍDER",
+      "resumo": "O SR. TARCÍSIO MOTTA (Bloco/PSOL - RJ. Como Líder. Sem revisão do orador.) - Presidente, apenas porque este é o meu discurso de despedida, gostaria que V.Exa., se pudesse, acrescentasse o meu tempo de",
+      "transcricao": "O SR. TARCÍSIO MOTTA (Bloco/PSOL - RJ. Como Líder. Sem revisão do orador.) - Presidente, apenas porque este é o meu discurso de despedida, gostaria que V.Exa., se pudesse, acrescentasse o meu tempo de Líder  eu sou Líder da bancada. Obrigado. Bom, é chegado o momento de me despedir desta tribuna. É claro que amanhã e hoje ainda haverá debates, ainda teremos a votação da LDO. Mas resolvi aproveitar esse momento de menos debates acalorados entre nós para fazer um balanço e me despedir, ou pelo menos dizer até logo. Eu recebi 69.407 votos do povo fluminense. Infelizmente, isso não foi capaz de me colocar entre os eleitos da bancada da Federação PSOL REDE, mas sigo na luta e queria aqui fazer algum tipo de balanço desse processo. Aqui, desta tribuna, nós defendemos a educação, lutamos contra o novo ensino médio, que retirava direitos do currículo dos estudantes de todo o Brasil. Aqui defendemos o Plano Nacional de Educação  PNE, não apenas desta tribuna, mas também na Comissão Especial que elaborou o texto do novo PNE, que será aplicado nos próximos anos. Aqui defendemos o Sistema Nacional de Educação inclusive contra aqueles que tentaram inserir elementos privatistas e meritocráticos em um sistema que deve continuar apontando para o avanço da educação democrática e emancipatória no Brasil. Aqui defendemos direitos para melhorar salários de professores e funcionários, para garantir o sagrado tempo de planejamento de cada professor. Aqui, desta tribuna, defendemos a cultura por conta do Marco Regulatório do Fomento à Cultura, que garante desburocratização para aqueles que recebem recursos públicos para fomentar a cultura em todo o Brasil. Aqui defendemos o Plano Nacional de Cultura, com metas que serão estabelecidas. Aqui defendemos e aprovamos a Política Nacional Mais Cultura nas Escolas, uma articulação entre educação e cultura, e o projeto agora segue no Senado. Aqui defendemos os recursos da Lei Aldir Blanc, quando a sanha dos ajustes fiscais tentou retirar recursos que chegam, lá na ponta, àqueles que produzem cultura no Brasil. Aqui defendemos as condições para que o Governo Lula implemente políticas que melhorem a vida do nosso povo. Em 2023, estivemos juntos com a bancada do PSOL contra o arcabouço fiscal e, recentemente, denunciamos os pontos do ajuste fiscal que amarram ainda mais o Governo na execução de suas políticas públicas. Aqui, da tribuna deste plenário, defendemos a democracia, insurgindo-nos contra todas as tentativas de anistiar aqueles que tentaram o golpe em 2023, porque não reconheciam  e passaram 4 anos não reconhecendo  o resultado das urnas. Aqui defendemos a democracia quando defendemos o mandato do Deputado Glauber Braga contra uma tentativa absurda de cassação. Aliás, defendemos aqui a democracia todas as vezes em que denunciamos os esquemas das emendas parlamentares, que crescem em volume e em possibilidades de corrupção Brasil afora. Aqui defendemos os direitos humanos todas as vezes em que o populismo penal e o racismo institucionalizado miravam a juventude pobre e negra sob o pretexto de combater a criminalidade. Na prática, usavam o medo para sustentar uma política falida que não garante direitos à nossa população. Aqui defendemos os trabalhadores quando estivemos na linha de frente para acabar com a famigerada escala 6 por 1 e implantar uma jornada mais justa. Aqui defendemos os trabalhadores, sim, quando lutamos pela isenção do Imposto de Renda para quem ganha até 5 mil reais e todas as vezes que viemos a esta tribuna para falar que a reforma tributária que interessa ao Brasil é a aquela que vai trazer justiça fiscal e proporcionalidade nas cobranças de impostos. Foram muitas lutas que é impossível lembrar todas. Aqui defendemos o meio ambiente quando nos insurgirmos contra a tentativa de aprovar o marco temporal. Perdemos a votação e recorremos à Justiça, sim, porque consideramos absurdo o marco temporal. Aqui lutamos contra qualquer tentativa de desmontar a legislação ambiental brasileira em nome de um desenvolvimento que nos levará à morte. Aqui defendemos o tempo inteiro a vida, a possibilidade de pensar a economia a partir da vida de todos e todas, e não a partir de uma lógica de crescimento que nos levará à morte. Como diz Fernando Brant, na voz de Milton Nascimento: \"Se muito vale o já feito, mais vale o que será\". Em fevereiro eu volto, Deputado Paulo Lemos, para a sala de aula. Pegarei lá turmas de sétimo ano, de primeiro ano do ensino médio e da Educação de Jovens e Adultos para ensinar História, para fazer aquilo a que eu me dediquei e com que sonhei a minha vida. Lá, certamente, seguirei na luta pela educação, seguirei na luta pelos direitos do povo e seguirei no meu partido, o Partido Socialismo e Liberdade, porque acredito na superação dessa forma de organização da sociedade que a gente chama de capitalismo; porque acredito que a luta social do povo organizado será capaz de produzir uma vida melhor para todos nós; porque acredito que a saída é pela esquerda e pela luta incessante pela igualdade de direitos e pela liberdade de todos e todas, o que só se alcançará no momento em que a opressão e a exploração forem definitivamente derrotadas. Eu tenho muito orgulho da bancada que liderei este ano. Tenho muito orgulho de cada discurso feito, de cada voto dado e terei muito mais orgulho ainda da continuidade das lutas, já que só a luta muda a vida. Obrigado."
+    },
+    {
+      "data": "2026-12-14T19:56",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. TARCÍSIO MOTTA (Bloco/PSOL - RJ. Pela ordem. Sem revisão do orador.) - Presidente Elmar Nascimento, já que um nobre Deputado quis discutir, da forma mais enviesada possível, o necessário PL da M",
+      "transcricao": "O SR. TARCÍSIO MOTTA (Bloco/PSOL - RJ. Pela ordem. Sem revisão do orador.) - Presidente Elmar Nascimento, já que um nobre Deputado quis discutir, da forma mais enviesada possível, o necessário PL da Misoginia, quero ressuscitar alguns fantasmas que percorreram esta Câmara ao longo do ano. Na verdade, parece que o Deputado esquece que, caso alguma mulher tivesse se sentido ofendida pela Deputada Erika Hilton, teria todo o direito de entrar na Justiça; e a Deputada teria todo o direito de responder, conforme o devido processo legal. Praticaram, de fato, misoginia aqueles que tentaram impedir a legítima indicação do Partido Socialismo e Liberdade para que a Deputada Erika Hilton fosse Presidenta da Comissão de Defesa dos Direitos da Mulher. E ela exerce essa Presidência apesar de toda a sabotagem que, nesta Câmara dos Deputados, a Direita resolveu fazer, impedindo que pautas fundamentais para as mulheres brasileiras pudessem tramitar naquela Comissão. Para concluir, eu quero declarar, nesta última semana, o orgulho que tenho da Presidenta Erika Hilton, que exerce a Presidência daquela Comissão, assim como já a exerceu a minha companheira Deputada Célia Xakriabá. Historicamente, é do PSOL a primeira mulher trans que preside a Comissão da Mulher. Viva Erika Hilton!"
+    },
+    {
+      "data": "2026-12-14T19:28",
+      "fase": "Breves Comunicações",
+      "tipo": "BREVES COMUNICAÇÕES",
+      "resumo": "O SR. TARCÍSIO MOTTA (Bloco/PSOL - RJ. Sem revisão do orador.) - Sr. Presidente, Sras. Deputadas e Srs. Deputados e todos os que nos assistem, boa noite. Hoje o Brasil chora, chora a morte de um dos s",
+      "transcricao": "O SR. TARCÍSIO MOTTA (Bloco/PSOL - RJ. Sem revisão do orador.) - Sr. Presidente, Sras. Deputadas e Srs. Deputados e todos os que nos assistem, boa noite. Hoje o Brasil chora, chora a morte de um dos seus maiores líderes, e digo mais, um dos maiores líderes de todo o mundo nas questões indígena e ambiental. O cacique Raoni nos deixou hoje. Acho que não é possível que algum de nós suba a esta tribuna hoje sem fazer referência a esta grande liderança dos povos indígenas, que simbolizou, ao mesmo tempo, a luta pela preservação da Amazônia e a luta pela demarcação de terras e pelos direitos dos povos indígenas. Eu, historiador que sou, sei da importância não apenas de celebrarmos as pessoas ainda em vida, mas também de reverenciá-las no momento de sua passagem, para que sua memória permaneça. Cada liderança, indígena ou não, que seguir na luta pela demarcação das terras indígenas e pela defesa da Amazônia terá, sem sombra de dúvida, como inspiração a vida e a dedicação do cacique Raoni a estas causas. É exatamente por isso que venho, desta tribuna, prestar esta singela homenagem, ao lado da Deputada Célia Xakriabá e da Deputada Sônia Guajajara, ambas do meu partido. Elas protocolaram uma moção de pesar, e peço aos Líderes que a assinem para que sua urgência e seu mérito sejam aprovados nesta que será nossa última semana de funcionamento deste ano legislativo na Câmara dos Deputados. Raoni merece muito mais que isso. Merece que o gesto do Presidente Lula, ao visitá-lo no hospital e ao consolidar o reconhecimento de sua terra indígena como terra demarcada, se consolide como direito de todas as populações indígenas que seguem clamando pela demarcação de suas terras e exigindo a garantia de seus direitos fundamentais, para que possamos manter a floresta de pé e nossa biodiversidade preservada, com o entendimento de que nossa relação com a natureza não deve continuar sendo uma relação de exploração e de apropriação de bens naturais, que deveriam e precisam ser bens coletivos de todos nós. Precisamos aprender com a luta dos povos indígenas. A luta e a vida do cacique Raoni, sem sombra de dúvida, muito nos ensinam, sobretudo na ideia, Deputado Charles Fernandes, do bem comum e do bem-viver. Precisamos entender nossa relação com nosso corpo, com nossa vida e com nosso entorno a partir de uma ideia do bem-viver, do envolvimento, e não apenas do desenvolvimento; a partir de uma lógica que nos interprete como parte desta natureza que precisa ser preservada, especialmente neste momento em que a Terra ameaça não ter mais condições de suportar a vida humana por causa desta economia capitalista absolutamente avassaladora, que segue na exploração dos combustíveis fósseis e que nos leva, sim, à beira da extinção. Aliás, nós já estamos sofrendo com o Super El Niño. Por tudo isso, viva o cacique Raoni! Cacique Raoni, presente!"
+    },
     {
       "data": "2026-12-08T19:48",
       "fase": "Ordem do Dia",

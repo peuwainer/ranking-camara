@@ -4,9 +4,19 @@
   "partido": "PDT",
   "uf": "PA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204496.jpg",
-  "score": 26.57,
-  "rank": 330,
-  "proposicoes": [],
+  "score": 27.45,
+  "rank": 304,
+  "proposicoes": [
+    {
+      "id": 2666796,
+      "tipo": "PRC",
+      "numero": 60,
+      "ano": 2026,
+      "ementa": "Institui, no âmbito da Câmara dos Deputados, a Medalha Cacique Raoni, destinada ao reconhecimento de pessoas, comunidades e instituições que se destaquem na defesa dos direitos dos povos indígenas, na valorização das culturas originárias e na preservação do meio ambiente.",
+      "data": "2026-12-16T16:39",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666796"
+    }
+  ],
   "discursos": [],
   "orgaos": [],
   "url_votacoes": "https://www.camara.leg.br/deputados/204496/votacoes-nominais-plenario/2026"

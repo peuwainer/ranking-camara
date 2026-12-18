@@ -4,38 +4,53 @@
   "partido": "PT",
   "uf": "AP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/233592.jpg",
-  "score": 29.64,
-  "rank": 185,
+  "score": 29.61,
+  "rank": 204,
   "proposicoes": [
     {
-      "id": 2654041,
-      "tipo": "SBT",
-      "numero": 1,
-      "ano": 0,
-      "ementa": "Garante às pessoas com Transtorno do Espectro Autista (TEA) e outras neurodivergências o direito de escolher tecidos adaptados às vestimentas em instituições de ensino e ambientes de trabalho, e dá outras providências.",
-      "data": "2026-11-16T12:45",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654041"
-    },
-    {
-      "id": 2654382,
-      "tipo": "PLP",
-      "numero": 307,
-      "ano": 2026,
-      "ementa": "Institui o Imposto sobre Grandes  Fortunas, previsto no art. 153, inciso VII, da Constituição Federal.",
-      "data": "2026-11-17T10:55",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654382"
-    },
-    {
-      "id": 2654838,
+      "id": 2667174,
       "tipo": "PL",
-      "numero": 5889,
+      "numero": 6383,
       "ano": 2026,
-      "ementa": "Dispõe sobre a incidência do Imposto sobre a Renda das Pessoas Físicas sobre lucros e dividendos distribuídos por pessoas jurídicas, altera as Leis nº 9.249, de 26 de dezembro de 1995, e nº 9.250, de 26 de dezembro de 1995, e dá outras providências.",
-      "data": "2026-11-17T18:44",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654838"
+      "ementa": "Institui diretrizes para a participação social no ciclo das políticas públicas federais, com educação popular e articulação territorial nos Estados e no Distrito Federal.",
+      "data": "2026-12-17T11:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667174"
+    },
+    {
+      "id": 2667175,
+      "tipo": "PL",
+      "numero": 6384,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 4.595, de 29 de junho de 1995, para inserir os princípios que devem reger a atuação do CMN e a ele adicionar novas competências, e a Lei nº 9.069, de 29 de junho de 1995, para adicionar novos integrantes ao Conselho Monetário Nacional.",
+      "data": "2026-12-17T11:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667175"
+    },
+    {
+      "id": 2667176,
+      "tipo": "PLP",
+      "numero": 360,
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024 e a Lei Complementar nº 101, de 4 de maio de 2000, para assegurar a participação social na definição das programações orçamentárias, ampliar a transparência e instituir o acompanhamento dos resultados de sua execução.",
+      "data": "2026-12-17T11:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667176"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-15T15:16",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. PAULO LEMOS (Bloco/PT - AP. Pela ordem. Sem revisão do orador.) - Obrigado, Presidente. Seguindo na mesma linha, quero saudar o Deputado Tarcísio. Estou aqui na Câmara há pouco tempo, cerca de 6",
+      "transcricao": "O SR. PAULO LEMOS (Bloco/PT - AP. Pela ordem. Sem revisão do orador.) - Obrigado, Presidente. Seguindo na mesma linha, quero saudar o Deputado Tarcísio. Estou aqui na Câmara há pouco tempo, cerca de 6 meses, mas acompanhei seu trabalho de perto e já tenho uma relação próxima com ele. Fui filiado ao PSOL, Deputado pelo PSOL, e posso dizer que o seu mandato nos orgulha muito, Deputado Tarcísio  nos orgulha mesmo. É um mandato trabalhador, que percorre as Comissões e que entrega resultados, principalmente para a educação do nosso País. Então, é um orgulho muito grande ter compartilhado esse pouco tempo na bancada do PSOL aqui na Câmara. Eu sei que será um até logo, que o Deputado Tarcísio logo, logo estará de volta ao Congresso Nacional. Muito obrigado."
+    },
+    {
+      "data": "2026-12-15T14:56",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. PAULO LEMOS (Bloco/PT - AP. Pela ordem. Sem revisão do orador.) - Quero só registrar aqui no plenário, representando o nosso povo do Amapá, a presença da Deputada Janete Capiberibe, que frequent",
+      "transcricao": "O SR. PAULO LEMOS (Bloco/PT - AP. Pela ordem. Sem revisão do orador.) - Quero só registrar aqui no plenário, representando o nosso povo do Amapá, a presença da Deputada Janete Capiberibe, que frequentou esta Casa por muitos e muitos anos e nos honrou sempre muito, e do Senador João Alberto Capiberibe, que foi Governador do Estado do Amapá. É sempre um grande prazer revê-lo e registrar a presença importante de vocês nesta Casa. Vocês contribuíram muito com o Brasil. O Senador é o pai da Lei da Transparência, que é fundamental para o Brasil que vivemos hoje. Sejam bem-vindos, Capi e Janete, a esta Casa que sempre foi de vocês! Obrigado."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B",

@@ -4,27 +4,9 @@
   "partido": "PT",
   "uf": "ES",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220527.jpg",
-  "score": 30.55,
-  "rank": 147,
+  "score": 32.26,
+  "rank": 103,
   "proposicoes": [
-    {
-      "id": 2654382,
-      "tipo": "PLP",
-      "numero": 307,
-      "ano": 2026,
-      "ementa": "Institui o Imposto sobre Grandes  Fortunas, previsto no art. 153, inciso VII, da Constituição Federal.",
-      "data": "2026-11-17T10:55",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654382"
-    },
-    {
-      "id": 2654838,
-      "tipo": "PL",
-      "numero": 5889,
-      "ano": 2026,
-      "ementa": "Dispõe sobre a incidência do Imposto sobre a Renda das Pessoas Físicas sobre lucros e dividendos distribuídos por pessoas jurídicas, altera as Leis nº 9.249, de 26 de dezembro de 1995, e nº 9.250, de 26 de dezembro de 1995, e dá outras providências.",
-      "data": "2026-11-17T18:44",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654838"
-    },
     {
       "id": 2660880,
       "tipo": "SBT",
@@ -51,9 +33,59 @@
       "ementa": "Institui o Dia Nacional da Escrevivência.",
       "data": "2026-12-16T11:02",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666537"
+    },
+    {
+      "id": 2667060,
+      "tipo": "EMP",
+      "numero": 22,
+      "ano": 0,
+      "ementa": "Acrescenta dispositivos ao Projeto de Lei 2.338, de 2023, para prevenir e punir a criação e a divulgação de conteúdo sintético íntimo não consentido e de manipulações digitais ofensivas (deepfakes e deepnudes) contra mulheres",
+      "data": "2026-12-16T23:09",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667060"
+    },
+    {
+      "id": 2667174,
+      "tipo": "PL",
+      "numero": 6383,
+      "ano": 2026,
+      "ementa": "Institui diretrizes para a participação social no ciclo das políticas públicas federais, com educação popular e articulação territorial nos Estados e no Distrito Federal.",
+      "data": "2026-12-17T11:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667174"
+    },
+    {
+      "id": 2667175,
+      "tipo": "PL",
+      "numero": 6384,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 4.595, de 29 de junho de 1995, para inserir os princípios que devem reger a atuação do CMN e a ele adicionar novas competências, e a Lei nº 9.069, de 29 de junho de 1995, para adicionar novos integrantes ao Conselho Monetário Nacional.",
+      "data": "2026-12-17T11:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667175"
+    },
+    {
+      "id": 2667176,
+      "tipo": "PLP",
+      "numero": 360,
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024 e a Lei Complementar nº 101, de 4 de maio de 2000, para assegurar a participação social na definição das programações orçamentárias, ampliar a transparência e instituir o acompanhamento dos resultados de sua execução.",
+      "data": "2026-12-17T11:07",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667176"
     }
   ],
   "discursos": [
+    {
+      "data": "2026-12-15T17:04",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "A SRA. JACK ROCHA (Bloco/PT - ES. Pela ordem. Sem revisão da oradora.) - Sr. Presidente, nobres colegas Deputados e Deputadas, hoje é um dia de muita emoção. Fico muito emocionada de estar aqui faland",
+      "transcricao": "A SRA. JACK ROCHA (Bloco/PT - ES. Pela ordem. Sem revisão da oradora.) - Sr. Presidente, nobres colegas Deputados e Deputadas, hoje é um dia de muita emoção. Fico muito emocionada de estar aqui falando para V.Exa., Deputada Lídice. Já pudemos falar sobre V.Exa. na sessão solene. Mas eu quero dizer que V.Exa. é um patrimônio da nossa democracia, esse substantivo feminino que podemos levar para todos os espaços e que V.Exa. defendeu em toda a sua trajetória, de Prefeita a dirigente política e Parlamentar, e em qualquer outro espaço. O que nós queremos expressar a V.Exa. neste momento é gratidão pela sua existência. Obrigada por abrir caminhos para que eu pudesse estar aqui, para que outras Parlamentares também pudessem estar aqui, e por sempre acreditar na política como um instrumento de transformação. Eu tenho certeza de que nós vamos seguir juntas, de uma forma ou de outra, porque a sua história não se finda com a saída do Parlamento. O que eu quero muito, Sr. Presidente, V.Exa. que é um bom baiano, assim como a Deputada Lídice  eu sou do Sudeste, na divisa com um Estado tão bonito; e digo que o Espírito Santo existe para não deixar o Rio de Janeiro e a Bahia ficarem juntos, para haver bastante harmonia, senão seria muita festa neste Brasil , é que as futuras gerações ouçam falar quem foi, quem é e quem sempre será Lídice da Mata. Muito obrigada, Deputada Lídice, por tudo aquilo que V.Exa. semeou e que a gente continua colhendo, que é a democracia, que é a participação política de mulheres de luta como V.Exa."
+    },
+    {
+      "data": "2026-12-15T16:20",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "A SRA. JACK ROCHA (Bloco/PT - ES. Pela ordem. Sem revisão da oradora.) - Sr. Presidente, hoje é um dia em que este plenário é tomado pela grandiosidade do que significa Benedita da Silva para todo o n",
+      "transcricao": "A SRA. JACK ROCHA (Bloco/PT - ES. Pela ordem. Sem revisão da oradora.) - Sr. Presidente, hoje é um dia em que este plenário é tomado pela grandiosidade do que significa Benedita da Silva para todo o nosso País. Benedita da Silva é a síntese das conquistas que nós colocamos na Constituição. É a síntese de milhares de mulheres e também de homens da classe trabalhadora que ousaram, um dia, estar aqui, subindo à plenária deste Parlamento, que possui 200 anos de existência. Talvez a Bené, para fazer a relação com a capital, que já foi o Rio de Janeiro, no Estado que ela representa, estivesse aqui hoje fazendo a política de reparação dos nossos ancestrais. Portanto, este é um dia em que toma conta a emoção, não somente pela sua trajetória, da qual ela se despede neste Parlamento, Sr. Presidente, mas sobretudo por aquilo que nós ainda vemos em sua trajetória e que devemos construir. Portanto, eu diria que esta é a palavra de hoje: nesses 200 anos de Parlamento, nunca pisou nem pisará nesta Casa alguém da estatura dessa brasileira chamada Benedita da Silva. Por isso, a ela rendemos todas as nossas homenagens e dirigimos uma palavra simples, mas de significado profundo: gratidão."
+    },
     {
       "data": "2026-12-09T20:28",
       "fase": "Ordem do Dia",

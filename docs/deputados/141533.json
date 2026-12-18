@@ -4,27 +4,9 @@
   "partido": "PSB",
   "uf": "DF",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/141533.jpg",
-  "score": 31.61,
-  "rank": 113,
+  "score": 32.81,
+  "rank": 87,
   "proposicoes": [
-    {
-      "id": 2654244,
-      "tipo": "SBT",
-      "numero": 1,
-      "ano": 0,
-      "ementa": "Parecer do relator ao PL 1740/2026, que \"Institui a Campanha Nacional de Conscientização para a Inclusão das Pessoas com Deficiência nas instituições de ensino da educação básica.\"",
-      "data": "2026-11-16T17:18",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654244"
-    },
-    {
-      "id": 2654263,
-      "tipo": "SBT",
-      "numero": 1,
-      "ano": 0,
-      "ementa": "Parecer do relator ao PL 3340/2026, que \"Institui a Carteira Nacional do Cuidador Familiar Atípico (CCFA), estabelece direitos, diretrizes de proteção social, mecanismos de identificação e apoio às pessoas responsáveis pelo cuidado permanente de pessoas com deficiência, transtornos do neurodesenvolvimento, doenças raras, condições incapacitantes ou outras situações que demandem apoio continuado, cria o Cadastro Nacional dos Cuidadores Familiares Atípicos e dá outras providências.\"",
-      "data": "2026-11-16T17:36",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654263"
-    },
     {
       "id": 2661664,
       "tipo": "SBT",
@@ -42,9 +24,69 @@
       "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
       "data": "2026-12-15T12:33",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    },
+    {
+      "id": 2667018,
+      "tipo": "PL",
+      "numero": 6372,
+      "ano": 2026,
+      "ementa": "Acrescenta o art. 171-B ao Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de pirâmide financeira; altera as Leis nºs 1.521, de 26 de dezembro de 1951, e 10.446, de 8 de maio de 2002; e dispõe sobre medidas de interrupção da atividade criminosa, de recuperação de ativos e de reparação das vítimas.",
+      "data": "2026-12-16T20:47",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667018"
+    },
+    {
+      "id": 2667034,
+      "tipo": "PL",
+      "numero": 6374,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 15.519, de 22 de setembro de 2026, para dispor sobre a habilitação para o exercício da atividade de psicopedagogia.",
+      "data": "2026-12-16T21:31",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667034"
     }
   ],
   "discursos": [
+    {
+      "data": "2026-12-15T20:04",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. RODRIGO ROLLEMBERG (PSB - DF. Pela ordem. Sem revisão do orador.) - O PSB orienta \"não\", com o parecer do Relator. E quero aproveitar a oportunidade para registrar, Sr. Presidente, com muita ale",
+      "transcricao": "O SR. RODRIGO ROLLEMBERG (PSB - DF. Pela ordem. Sem revisão do orador.) - O PSB orienta \"não\", com o parecer do Relator. E quero aproveitar a oportunidade para registrar, Sr. Presidente, com muita alegria, que o Senado acaba de aprovar o projeto de lei que define as diretrizes para a política industrial brasileira. Tive a honra de ter sido o Relator e o autor do substitutivo. O Deputado Heitor Schuch foi o autor original da proposta, junto com a bancada do PSB. Esse projeto é extremamente importante para dar segurança jurídica, proteger a indústria nacional e criar instrumentos de competitividade para a indústria brasileira. Quero agradecer a V.Exa. por ter enviado os autógrafos da Política Nacional de Bioeconomia. Estamos trabalhando para que ela seja aprovada ainda este ano no Senado. Muito obrigado, Sr. Presidente. A orientação é \"não\" às emendas."
+    },
+    {
+      "data": "2026-12-15T20:00",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. RODRIGO ROLLEMBERG (PSB - DF. Pela ordem. Sem revisão do orador.) - Sr. Presidente, o PSB orienta \"sim\", parabenizando o Deputado Arnaldo Jardim. Não faz sentido que um produto reciclado seja ma",
+      "transcricao": "O SR. RODRIGO ROLLEMBERG (PSB - DF. Pela ordem. Sem revisão do orador.) - Sr. Presidente, o PSB orienta \"sim\", parabenizando o Deputado Arnaldo Jardim. Não faz sentido que um produto reciclado seja mais caro do que um produto virgem. Com a reciclagem, poupamos recursos naturais e fazemos bem ao planeta. Parabéns ao Deputado Arnaldo Jardim, que é um Parlamentar exemplar. Relatou temas da maior importância nesta Casa ao longo do seu mandato e mais uma vez relata um projeto relevante para o País. O PSB orienta \"sim\"."
+    },
+    {
+      "data": "2026-12-15T17:28",
+      "fase": "Breves Comunicações",
+      "tipo": "BREVES COMUNICAÇÕES",
+      "resumo": "O SR. RODRIGO ROLLEMBERG (PSB - DF. Sem revisão do orador.) - Sr. Presidente, Sras. e Srs.Parlamentares, é com muita emoção que subo a esta tribuna hoje para agradecer à população do Distrito Federal,",
+      "transcricao": "O SR. RODRIGO ROLLEMBERG (PSB - DF. Sem revisão do orador.) - Sr. Presidente, Sras. e Srs.Parlamentares, é com muita emoção que subo a esta tribuna hoje para agradecer à população do Distrito Federal, que me honrou com a possibilidade de ser Deputado Distrital, Deputado Federal, Senador, Governador do Distrito Federal. Infelizmente, em função da morosidade da Justiça brasileira, só pude exercer o meu mandato por menos de 1 ano e meio. Contudo, faço questão de prestar contas desse período. Nesse período, Sr. Presidente, apresentei quase vinte projetos de lei. Terei a oportunidade de ter um projeto de minha autoria votado hoje, apensado a outros  ele aumenta o limite da receita dos microempreendedores individuais. Apresentei também um projeto que permite ao Governo criar uma empresa pública para a exploração de minerais críticos, minerais estratégicos e terras raras, a Terrabras; um projeto que destina 20% dos royalties da exploração da Margem Equatorial para investimentos em bioeconomia; outro projeto que proíbe as bets no Brasil  quero parabenizar o Presidente Lula pela decisão de proibir as bets no Brasil, o que já está tendo consequências extremamente positivas para o consumo das famílias; outro projeto que torna inelegíveis aqueles que praticam violência contra mulheres; outro que amplia o BPC para famílias que têm renda per capita de até meio salário mínimo; e, agora, vou apresentar um que pune o crime de pirâmide financeira, que vem trazendo muitos prejuízos a tantas famílias. Nesse período, Presidente, também tive a honra de presidir a Comissão de Defesa dos Direitos das Pessoas com Deficiência  CPD. Ali, tive a oportunidade de abrir um diálogo permanente, uma escuta ativa, com entidades representativas das pessoas com deficiência e com pessoas com deficiência de todo o Brasil e de garantir a efetivação e a ampliação de direitos. Ali, analisamos 97 projetos de lei e trabalhamos muito para a aprovação da PEC da Assistência Social, que vai mais do que dobrar, se aprovada no Senado, os recursos da assistência social, garantindo recursos públicos para sustentar as políticas necessárias para o País. Também quero dizer que, com as nossas emendas parlamentares, procuramos fortalecer entidades e instituições importantes para o Distrito Federal na área de saúde, como o Hospital da Criança, o Hospital Sarah Kubitschek, o Hospital Universitário de Brasília  HUB, bem como instituições como a Embrapa e a Universidade de Brasília  UnB. Sr. Presidente, lamento que esta Casa não tenha instalado a CPI do Banco Master, como propusemos ainda em dezembro de 2025. Com ela, teríamos tido a oportunidade de esclarecer esse que é o maior escândalo de corrupção da história do Brasil, protagonizado por um ex-Governador que hoje foi alvo de uma operação da Polícia Federal  todos nós do Distrito Federal sabemos que quem comandou e defendeu pessoalmente toda essa operação, com entusiasmo, foi o ex-Governador Ibaneis Rocha. Deixo o meu agradecimento ao Líder do PSB, o Deputado Jonas Donizette; a toda a nossa bancada; aos colegas Deputados, Deputadas, Senadoras e Senadores com os quais convivi neste último ano e meio  com alguns já tinha convivido em outros mandatos; a todos os servidores da Liderança do PSB, assim como aos servidores do meu gabinete. Sem eles, certamente não teríamos conseguido realizar o nosso trabalho. Quero fazer um agradecimento também ao Vice-Presidente e Ministro Geraldo Alckmin, que me honrou, no período anterior à minha assunção do mandato, com a oportunidade de servir ao Brasil como Secretário de Economia Verde, Descarbonização e Bioindústria do Ministério do Desenvolvimento, Indústria, Comércio e Serviços. Tenho certeza de que este Congresso, nos próximos 4 anos, enfrentará grandes desafios. Eu desejo que os novos Parlamentares estejam à altura das expectativas da população brasileira. Felizmente, tivemos um resultado positivo no segundo turno das eleições, o que permitiu a reeleição do Presidente Lula, a vitória da democracia e a garantia da soberania nacional. Eu espero, sinceramente, que este Congresso esteja à altura desses desafios, para que possamos aprofundar a democracia e garantir a soberania nacional. Muito obrigado a todas e a todos com quem tive a honra de conviver ao longo deste 1 ano e meio na Câmara dos Deputados."
+    },
+    {
+      "data": "2026-12-15T17:04",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. RODRIGO ROLLEMBERG (PSB - DF. Pela ordem. Sem revisão do orador.) - Querida Deputada Lídice da Mata, que privilégio tem sido conviver com V.Exa. no PSB, na Executiva Nacional do PSB, como Deputa",
+      "transcricao": "O SR. RODRIGO ROLLEMBERG (PSB - DF. Pela ordem. Sem revisão do orador.) - Querida Deputada Lídice da Mata, que privilégio tem sido conviver com V.Exa. no PSB, na Executiva Nacional do PSB, como Deputado, e como Senadores que fomos juntos, e acompanhar toda a sua coerência, todo o seu espírito de luta em defesa do povo baiano e do povo brasileiro! Mulheres como V.Exa., Deputada Lídice, como a Deputada Erundina, como a Deputada Bené, são mulheres que inspiram, e que inspiram aqueles que querem fazer política como missão. Dizia o educador Rubem Alves que a política como profissão é a mais vil, é a pior de todas as profissões, mas a política como vocação é a mais nobre de todas as vocações, porque, ao contrário do político profissional, que faz política por interesse pessoal, particular, o político vocacionado se alegra com os benefícios para o seu povo. V.Exa. é uma política vocacionada, V.Exa. se alegra com a alegria do seu povo, com as realizações do povo baiano, do povo brasileiro. Receba a nossa gratidão e a nossa admiração. Tenho certeza de que continuaremos caminhando juntos, sempre juntos, em defesa do povo brasileiro. Parabéns por sua trajetória tão linda e tão inspiradora!"
+    },
+    {
+      "data": "2026-12-15T16:24",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. RODRIGO ROLLEMBERG (PSB - DF. Pela ordem. Sem revisão do orador.) - Deputada Benedita da Silva, em nome da bancada do Partido Socialista Brasileiro, receba o nosso abraço, o nosso carinho e o no",
+      "transcricao": "O SR. RODRIGO ROLLEMBERG (PSB - DF. Pela ordem. Sem revisão do orador.) - Deputada Benedita da Silva, em nome da bancada do Partido Socialista Brasileiro, receba o nosso abraço, o nosso carinho e o nosso reconhecimento. Como foi dito aqui pelos que me antecederam, acho que poucas pessoas representaram tão bem a população do Rio de Janeiro, a população brasileira, com toda a sua diversidade, quanto a Deputada Benedita da Silva. Bené, você nos inspirou em muitos momentos nesta Casa, e certamente inspirará várias gerações, como já está fazendo, de Parlamentares, pela sua postura sempre muito digna e muito firme em defesa da população brasileira. Receba aqui todo o nosso reconhecimento e carinho de toda a bancada do Partido Socialista Brasileiro. Muito obrigado! Muita gratidão por tudo o que você fez e faz pelo Brasil!"
+    },
+    {
+      "data": "2026-12-15T12:36",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. RODRIGO ROLLEMBERG (PSB - DF. Pela ordem. Sem revisão do orador.) - Sr. Presidente, hoje, a Polícia Federal deflagrou a 12ª fase da Operação Compliance Zero. Eu quero lamentar que esta Casa não ",
+      "transcricao": "O SR. RODRIGO ROLLEMBERG (PSB - DF. Pela ordem. Sem revisão do orador.) - Sr. Presidente, hoje, a Polícia Federal deflagrou a 12ª fase da Operação Compliance Zero. Eu quero lamentar que esta Casa não tenha instalado a Comissão Parlamentar de Inquérito do Banco Master, como solicitei ainda em dezembro de 2025, para esclarecer todos esses fatos, apontar os responsáveis e buscar a punição para esses responsáveis. Hoje, a Polícia Federal indica que Daniel Vorcaro mandava dinheiro vivo de avião para entregar ao Governador Ibaneis. Todos nós sabemos a forma como o Governador Ibaneis, de forma enfática, defendeu essa operação como um garoto-propaganda. Ele pessoalmente negociou essa operação com Daniel Vorcaro e somente agora, ainda que tardiamente, a Polícia Federal cumpre a sua missão de buscar as provas para condenar aqueles que fizeram o maior roubo financeiro da história. Muito obrigado, Sr. Presidente."
+    },
     {
       "data": "2026-12-09T20:56",
       "fase": "Ordem do Dia",

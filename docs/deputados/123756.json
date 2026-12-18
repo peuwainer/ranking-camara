@@ -4,8 +4,8 @@
   "partido": "MDB",
   "uf": "AC",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/123756.jpg",
-  "score": 26.54,
-  "rank": 333,
+  "score": 26.97,
+  "rank": 322,
   "proposicoes": [
     {
       "id": 2660321,
@@ -35,7 +35,15 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664844"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-15T17:20",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "A SRA. ANTÔNIA LÚCIA (Bloco/MDB - AC. Pela ordem. Sem revisão da oradora.) - Eu sou a Deputada Antônia Lúcia e, em nome do Movimento Democrático Brasileiro, quero parabenizar nossa nobre Deputada Lídi",
+      "transcricao": "A SRA. ANTÔNIA LÚCIA (Bloco/MDB - AC. Pela ordem. Sem revisão da oradora.) - Eu sou a Deputada Antônia Lúcia e, em nome do Movimento Democrático Brasileiro, quero parabenizar nossa nobre Deputada Lídice da Mata, que deixa um legado muito importante a este Parlamento. Quero fazer menção ao excelente trabalho de V.Exa. desde o início da trajetória da sua história política, enquanto Vereadora. Tenho certeza de que V.Exa. inspirou diversas mulheres no Parlamento, como coordenadora e como Senadora. Eu quero salientar as suas bandeiras na educação, na cultura e em todas as áreas que V.Exa. defendeu como mulher aguerrida, mulher sábia, mulher íntegra e, principalmente, como mulher defensora de todas as categorias. Presidente, aproveitando este momento de despedida da nossa querida Deputada, eu gostaria de deixar um registro. Lá no meu Estado do Acre, um jovem peão do movimento das cavalgadas foi vítima de assassinato. Ele foi assassinado a pauladas em Xapuri simplesmente porque foi deixar uma criança no lar da sua mãezinha, e o companheiro dela achou por bem tirar a vida dele. Mas, graças a Deus, temos agora o nosso Ministro Geraldo Alckmin à frente de um Ministério que agirá em prol da segurança do nosso País. Eu sei que V.Exa. é mulher, tem filhos e deve ter netos. Quero deixar um registro: não há mais espaço para violências no nosso País, de forma alguma! Como a senhora é uma mulher defensora desta causa, da causa da democracia e da causa do desenvolvimento do nosso País, está de parabéns! Jamais o seu nome será esquecido neste Parlamento! Parabéns, Deputada!"
+    }
+  ],
   "orgaos": [
     {
       "nome": "Secretaria da Mulher",
