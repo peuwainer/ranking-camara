@@ -4,8 +4,8 @@
   "partido": "PSD",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160518.jpg",
-  "score": 24.15,
-  "rank": 400,
+  "score": 24.51,
+  "rank": 392,
   "proposicoes": [
     {
       "id": 2658872,
@@ -87,6 +87,15 @@
       "ementa": "Parecer pela aprovação do Projeto de Lei nº 3.828, de 2026, na forma do substitutivo.",
       "data": "2026-12-17T09:01",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667098"
+    },
+    {
+      "id": 2667470,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Parecer pela aprovação do Projeto de Lei nº 1.793, de 2025, na forma do Substitutivo.",
+      "data": "2026-12-18T11:52",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667470"
     }
   ],
   "discursos": [],

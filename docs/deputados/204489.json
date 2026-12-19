@@ -4,9 +4,19 @@
   "partido": "PSB",
   "uf": "CE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204489.jpg",
-  "score": 25.24,
-  "rank": 376,
-  "proposicoes": [],
+  "score": 25.6,
+  "rank": 364,
+  "proposicoes": [
+    {
+      "id": 2667541,
+      "tipo": "PL",
+      "numero": 6470,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 15.445, de 26 de junho de 2026, para incluir o Município de Marco, no Estado do Ceará, na Rota Turística da Fé.",
+      "data": "2026-12-18T13:33",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667541"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {
