@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T11:55:54.553581+00:00",
+  "atualizado_em": "2026-12-20T12:10:10.507367+00:00",
   "legislatura": 57,
   "deputados": [
     {
@@ -100,8 +100,8 @@
       "partido": "SOLIDARIEDADE",
       "uf": "RJ",
       "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160512.jpg",
-      "score": 46.42,
-      "proposicoes": 20,
+      "score": 46.05,
+      "proposicoes": 19,
       "presenca_votacoes": 83.0,
       "discursos": 2,
       "orgaos": 22
@@ -191,8 +191,8 @@
       "partido": "PCdoB",
       "uf": "RJ",
       "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/74848.jpg",
-      "score": 42.16,
-      "proposicoes": 13,
+      "score": 41.8,
+      "proposicoes": 12,
       "presenca_votacoes": 86.8,
       "discursos": 29,
       "orgaos": 8
@@ -204,24 +204,11 @@
       "partido": "MISSÃO",
       "uf": "SP",
       "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204536.jpg",
-      "score": 41.92,
-      "proposicoes": 17,
+      "score": 41.56,
+      "proposicoes": 16,
       "presenca_votacoes": 86.8,
       "discursos": 39,
       "orgaos": 2
-    },
-    {
-      "id": 220569,
-      "nome": "SILVYE ALVES DA SILVA",
-      "nome_urna": "Silvye Alves",
-      "partido": "UNIÃO",
-      "uf": "GO",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220569.jpg",
-      "score": 41.29,
-      "proposicoes": 27,
-      "presenca_votacoes": 83.0,
-      "discursos": 9,
-      "orgaos": 7
     },
     {
       "id": 220529,
@@ -276,6 +263,19 @@
       "orgaos": 10
     },
     {
+      "id": 220569,
+      "nome": "SILVYE ALVES DA SILVA",
+      "nome_urna": "Silvye Alves",
+      "partido": "UNIÃO",
+      "uf": "GO",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220569.jpg",
+      "score": 40.57,
+      "proposicoes": 25,
+      "presenca_votacoes": 83.0,
+      "discursos": 9,
+      "orgaos": 7
+    },
+    {
       "id": 73579,
       "nome": "JOÃO ALBERTO FRAGA SILVA",
       "nome_urna": "Alberto Fraga",
@@ -308,8 +308,8 @@
       "partido": "PT",
       "uf": "MA",
       "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178887.jpg",
-      "score": 39.91,
-      "proposicoes": 34,
+      "score": 39.19,
+      "proposicoes": 32,
       "presenca_votacoes": 81.1,
       "discursos": 5,
       "orgaos": 3
@@ -326,19 +326,6 @@
       "presenca_votacoes": 90.6,
       "discursos": 5,
       "orgaos": 4
-    },
-    {
-      "id": 160604,
-      "nome": "PEDRO FRANCISCO UCZAI",
-      "nome_urna": "Pedro Uczai",
-      "partido": "PT",
-      "uf": "SC",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160604.jpg",
-      "score": 38.94,
-      "proposicoes": 24,
-      "presenca_votacoes": 71.7,
-      "discursos": 19,
-      "orgaos": 9
     },
     {
       "id": 204557,
@@ -365,6 +352,19 @@
       "presenca_votacoes": 81.1,
       "discursos": 1,
       "orgaos": 13
+    },
+    {
+      "id": 160604,
+      "nome": "PEDRO FRANCISCO UCZAI",
+      "nome_urna": "Pedro Uczai",
+      "partido": "PT",
+      "uf": "SC",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160604.jpg",
+      "score": 38.58,
+      "proposicoes": 23,
+      "presenca_votacoes": 71.7,
+      "discursos": 19,
+      "orgaos": 9
     },
     {
       "id": 178829,
@@ -399,8 +399,8 @@
       "partido": "PCdoB",
       "uf": "BA",
       "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/74057.jpg",
-      "score": 38.38,
-      "proposicoes": 12,
+      "score": 38.02,
+      "proposicoes": 11,
       "presenca_votacoes": 86.8,
       "discursos": 5,
       "orgaos": 10
@@ -417,19 +417,6 @@
       "presenca_votacoes": 90.6,
       "discursos": 9,
       "orgaos": 5
-    },
-    {
-      "id": 220555,
-      "nome": "DAIANA SILVA DOS SANTOS",
-      "nome_urna": "Daiana Santos",
-      "partido": "PCdoB",
-      "uf": "RS",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220555.jpg",
-      "score": 37.95,
-      "proposicoes": 5,
-      "presenca_votacoes": 90.6,
-      "discursos": 2,
-      "orgaos": 12
     },
     {
       "id": 156190,
@@ -456,6 +443,19 @@
       "presenca_votacoes": 84.9,
       "discursos": 43,
       "orgaos": 3
+    },
+    {
+      "id": 220555,
+      "nome": "DAIANA SILVA DOS SANTOS",
+      "nome_urna": "Daiana Santos",
+      "partido": "PCdoB",
+      "uf": "RS",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220555.jpg",
+      "score": 37.59,
+      "proposicoes": 4,
+      "presenca_votacoes": 90.6,
+      "discursos": 2,
+      "orgaos": 12
     },
     {
       "id": 220553,
@@ -536,19 +536,6 @@
       "orgaos": 8
     },
     {
-      "id": 204534,
-      "nome": "TABATA CLAUDIA AMARAL DE PONTES",
-      "nome_urna": "Tabata Amaral",
-      "partido": "PSB",
-      "uf": "SP",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204534.jpg",
-      "score": 36.4,
-      "proposicoes": 10,
-      "presenca_votacoes": 88.7,
-      "discursos": 4,
-      "orgaos": 7
-    },
-    {
       "id": 73486,
       "nome": "DARCI POMPEO DE MATTOS",
       "nome_urna": "Pompeo de Mattos",
@@ -573,6 +560,19 @@
       "presenca_votacoes": 86.8,
       "discursos": 1,
       "orgaos": 10
+    },
+    {
+      "id": 204534,
+      "nome": "TABATA CLAUDIA AMARAL DE PONTES",
+      "nome_urna": "Tabata Amaral",
+      "partido": "PSB",
+      "uf": "SP",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204534.jpg",
+      "score": 36.04,
+      "proposicoes": 9,
+      "presenca_votacoes": 88.7,
+      "discursos": 4,
+      "orgaos": 7
     },
     {
       "id": 160556,
@@ -783,6 +783,19 @@
       "orgaos": 7
     },
     {
+      "id": 220695,
+      "nome": "ROGÉRIA DE ALMEIDA PEREIRA DOS SANTOS",
+      "nome_urna": "Rogéria Santos",
+      "partido": "REPUBLICANOS",
+      "uf": "BA",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220695.jpg",
+      "score": 34.14,
+      "proposicoes": 18,
+      "presenca_votacoes": 77.4,
+      "discursos": 0,
+      "orgaos": 7
+    },
+    {
       "id": 178947,
       "nome": "SOSTENES SILVA CAVALCANTE",
       "nome_urna": "Sóstenes Cavalcante",
@@ -859,19 +872,6 @@
       "presenca_votacoes": 84.9,
       "discursos": 0,
       "orgaos": 10
-    },
-    {
-      "id": 220695,
-      "nome": "ROGÉRIA DE ALMEIDA PEREIRA DOS SANTOS",
-      "nome_urna": "Rogéria Santos",
-      "partido": "REPUBLICANOS",
-      "uf": "BA",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220695.jpg",
-      "score": 33.78,
-      "proposicoes": 17,
-      "presenca_votacoes": 77.4,
-      "discursos": 0,
-      "orgaos": 7
     },
     {
       "id": 220641,
@@ -1069,19 +1069,6 @@
       "orgaos": 1
     },
     {
-      "id": 178987,
-      "nome": "ORLANDO SILVA DE JESUS JUNIOR",
-      "nome_urna": "Orlando Silva",
-      "partido": "PCdoB",
-      "uf": "SP",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178987.jpg",
-      "score": 33.07,
-      "proposicoes": 6,
-      "presenca_votacoes": 79.2,
-      "discursos": 4,
-      "orgaos": 10
-    },
-    {
       "id": 220559,
       "nome": "JULIA PEDROSO ZANATTA",
       "nome_urna": "Julia Zanatta",
@@ -1238,30 +1225,17 @@
       "orgaos": 5
     },
     {
-      "id": 220691,
-      "nome": "DIEGO HENRIQUE SILVA CERQUEIRA MARTINS",
-      "nome_urna": "Diego Coronel",
-      "partido": "REPUBLICANOS",
-      "uf": "BA",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220691.jpg",
-      "score": 32.51,
-      "proposicoes": 3,
-      "presenca_votacoes": 88.7,
-      "discursos": 0,
-      "orgaos": 6
-    },
-    {
-      "id": 74060,
-      "nome": "DANIEL GOMES DE ALMEIDA",
-      "nome_urna": "Daniel Almeida",
+      "id": 178987,
+      "nome": "ORLANDO SILVA DE JESUS JUNIOR",
+      "nome_urna": "Orlando Silva",
       "partido": "PCdoB",
-      "uf": "BA",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/74060.jpg",
-      "score": 32.49,
-      "proposicoes": 8,
-      "presenca_votacoes": 83.0,
-      "discursos": 2,
-      "orgaos": 6
+      "uf": "SP",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178987.jpg",
+      "score": 32.52,
+      "proposicoes": 5,
+      "presenca_votacoes": 79.2,
+      "discursos": 3,
+      "orgaos": 10
     },
     {
       "id": 204492,
@@ -1355,19 +1329,6 @@
       "orgaos": 7
     },
     {
-      "id": 204378,
-      "nome": "JOÃO CHRISÓSTOMO DE MOURA",
-      "nome_urna": "Coronel Chrisóstomo",
-      "partido": "PL",
-      "uf": "RO",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204378.jpg",
-      "score": 32.18,
-      "proposicoes": 2,
-      "presenca_votacoes": 81.1,
-      "discursos": 3,
-      "orgaos": 10
-    },
-    {
       "id": 220670,
       "nome": "IZA PAULA DE DEUS E MELLO ALBUQUERQUE ARRUDA",
       "nome_urna": "Iza Arruda",
@@ -1391,6 +1352,32 @@
       "proposicoes": 0,
       "presenca_votacoes": 90.6,
       "discursos": 0,
+      "orgaos": 6
+    },
+    {
+      "id": 220691,
+      "nome": "DIEGO HENRIQUE SILVA CERQUEIRA MARTINS",
+      "nome_urna": "Diego Coronel",
+      "partido": "REPUBLICANOS",
+      "uf": "BA",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220691.jpg",
+      "score": 32.15,
+      "proposicoes": 2,
+      "presenca_votacoes": 88.7,
+      "discursos": 0,
+      "orgaos": 6
+    },
+    {
+      "id": 74060,
+      "nome": "DANIEL GOMES DE ALMEIDA",
+      "nome_urna": "Daniel Almeida",
+      "partido": "PCdoB",
+      "uf": "BA",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/74060.jpg",
+      "score": 32.12,
+      "proposicoes": 7,
+      "presenca_votacoes": 83.0,
+      "discursos": 2,
       "orgaos": 6
     },
     {
@@ -1535,6 +1522,19 @@
       "presenca_votacoes": 88.7,
       "discursos": 2,
       "orgaos": 3
+    },
+    {
+      "id": 204378,
+      "nome": "JOÃO CHRISÓSTOMO DE MOURA",
+      "nome_urna": "Coronel Chrisóstomo",
+      "partido": "PL",
+      "uf": "RO",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204378.jpg",
+      "score": 31.81,
+      "proposicoes": 1,
+      "presenca_votacoes": 81.1,
+      "discursos": 3,
+      "orgaos": 10
     },
     {
       "id": 178992,
@@ -1992,19 +1992,6 @@
       "orgaos": 6
     },
     {
-      "id": 139285,
-      "nome": "LÍDICE DA MATA E SOUZA",
-      "nome_urna": "Lídice da Mata",
-      "partido": "PSB",
-      "uf": "BA",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/139285.jpg",
-      "score": 30.67,
-      "proposicoes": 2,
-      "presenca_votacoes": 71.7,
-      "discursos": 11,
-      "orgaos": 11
-    },
-    {
       "id": 209787,
       "nome": "NIKOLAS FERREIRA DE OLIVEIRA",
       "nome_urna": "Nikolas Ferreira",
@@ -2213,19 +2200,6 @@
       "orgaos": 3
     },
     {
-      "id": 160641,
-      "nome": "MARCIVANIA DO SOCORRO DA ROCHA FLEXA",
-      "nome_urna": "Professora Marcivania",
-      "partido": "PCdoB",
-      "uf": "AP",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160641.jpg",
-      "score": 30.21,
-      "proposicoes": 2,
-      "presenca_votacoes": 86.8,
-      "discursos": 0,
-      "orgaos": 4
-    },
-    {
       "id": 230768,
       "nome": "JOSE ADRIANO RIBEIRO DA SILVA",
       "nome_urna": "Zé Adriano",
@@ -2328,6 +2302,19 @@
       "presenca_votacoes": 86.8,
       "discursos": 0,
       "orgaos": 5
+    },
+    {
+      "id": 139285,
+      "nome": "LÍDICE DA MATA E SOUZA",
+      "nome_urna": "Lídice da Mata",
+      "partido": "PSB",
+      "uf": "BA",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/139285.jpg",
+      "score": 30.09,
+      "proposicoes": 2,
+      "presenca_votacoes": 71.7,
+      "discursos": 8,
+      "orgaos": 11
     },
     {
       "id": 204369,
@@ -2434,25 +2421,25 @@
       "orgaos": 5
     },
     {
-      "id": 215043,
-      "nome": "JOSIVALDO DOS SANTOS MELO",
-      "nome_urna": "Josivaldo JP",
-      "partido": "UNIÃO",
-      "uf": "MA",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/215043.jpg",
-      "score": 29.89,
-      "proposicoes": 3,
-      "presenca_votacoes": 83.0,
-      "discursos": 1,
-      "orgaos": 5
-    },
-    {
       "id": 121948,
       "nome": "ADRIANO ANTÔNIO AVELAR",
       "nome_urna": "Adriano do Baldy",
       "partido": "PP",
       "uf": "GO",
       "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/121948.jpg",
+      "score": 29.85,
+      "proposicoes": 1,
+      "presenca_votacoes": 86.8,
+      "discursos": 0,
+      "orgaos": 4
+    },
+    {
+      "id": 160641,
+      "nome": "MARCIVANIA DO SOCORRO DA ROCHA FLEXA",
+      "nome_urna": "Professora Marcivania",
+      "partido": "PCdoB",
+      "uf": "AP",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160641.jpg",
       "score": 29.85,
       "proposicoes": 1,
       "presenca_votacoes": 86.8,
@@ -2577,19 +2564,6 @@
       "orgaos": 4
     },
     {
-      "id": 220584,
-      "nome": "CÁSSIO MURILO GALDINO DE ARAÚJO",
-      "nome_urna": "Murilo Galdino",
-      "partido": "REPUBLICANOS",
-      "uf": "PB",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220584.jpg",
-      "score": 29.65,
-      "proposicoes": 4,
-      "presenca_votacoes": 83.0,
-      "discursos": 1,
-      "orgaos": 4
-    },
-    {
       "id": 233592,
       "nome": "PAULO CESAR LEMOS DE OLIVEIRA",
       "nome_urna": "Paulo Lemos",
@@ -2668,6 +2642,19 @@
       "orgaos": 5
     },
     {
+      "id": 215043,
+      "nome": "JOSIVALDO DOS SANTOS MELO",
+      "nome_urna": "Josivaldo JP",
+      "partido": "UNIÃO",
+      "uf": "MA",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/215043.jpg",
+      "score": 29.53,
+      "proposicoes": 2,
+      "presenca_votacoes": 83.0,
+      "discursos": 1,
+      "orgaos": 5
+    },
+    {
       "id": 220526,
       "nome": "GILVAN AGUIAR COSTA",
       "nome_urna": "Gilvan da Federal",
@@ -2690,19 +2677,6 @@
       "score": 29.49,
       "proposicoes": 0,
       "presenca_votacoes": 86.8,
-      "discursos": 0,
-      "orgaos": 4
-    },
-    {
-      "id": 220653,
-      "nome": "Fábio Eduardo de Oliveira Teruel",
-      "nome_urna": "Fábio Teruel",
-      "partido": "MDB",
-      "uf": "SP",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220653.jpg",
-      "score": 29.46,
-      "proposicoes": 4,
-      "presenca_votacoes": 83.0,
       "discursos": 0,
       "orgaos": 4
     },
@@ -2837,6 +2811,19 @@
       "orgaos": 11
     },
     {
+      "id": 220584,
+      "nome": "CÁSSIO MURILO GALDINO DE ARAÚJO",
+      "nome_urna": "Murilo Galdino",
+      "partido": "REPUBLICANOS",
+      "uf": "PB",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220584.jpg",
+      "score": 29.29,
+      "proposicoes": 3,
+      "presenca_votacoes": 83.0,
+      "discursos": 1,
+      "orgaos": 4
+    },
+    {
       "id": 160545,
       "nome": "ALEXANDRE LEITE DA SILVA",
       "nome_urna": "Alexandre Leite",
@@ -2954,6 +2941,19 @@
       "orgaos": 4
     },
     {
+      "id": 220653,
+      "nome": "Fábio Eduardo de Oliveira Teruel",
+      "nome_urna": "Fábio Teruel",
+      "partido": "MDB",
+      "uf": "SP",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220653.jpg",
+      "score": 29.1,
+      "proposicoes": 3,
+      "presenca_votacoes": 83.0,
+      "discursos": 0,
+      "orgaos": 4
+    },
+    {
       "id": 204518,
       "nome": "FREDERICO DE CASTRO ESCALEIRA",
       "nome_urna": "Dr. Frederico",
@@ -2978,19 +2978,6 @@
       "presenca_votacoes": 81.1,
       "discursos": 0,
       "orgaos": 4
-    },
-    {
-      "id": 198197,
-      "nome": "GREYCE DE QUEIROZ ELIAS",
-      "nome_urna": "Greyce Elias",
-      "partido": "PL",
-      "uf": "MG",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/198197.jpg",
-      "score": 28.99,
-      "proposicoes": 6,
-      "presenca_votacoes": 71.7,
-      "discursos": 1,
-      "orgaos": 9
     },
     {
       "id": 204425,
@@ -3097,19 +3084,6 @@
       "orgaos": 3
     },
     {
-      "id": 220538,
-      "nome": "JOSÉ FRANCISCO LOPES DE ALBUQUERQUE",
-      "nome_urna": "Albuquerque",
-      "partido": "REPUBLICANOS",
-      "uf": "RR",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220538.jpg",
-      "score": 28.84,
-      "proposicoes": 1,
-      "presenca_votacoes": 81.1,
-      "discursos": 0,
-      "orgaos": 6
-    },
-    {
       "id": 160666,
       "nome": "FELIX DE ALMEIDA MENDONÇA JÚNIOR",
       "nome_urna": "Félix Mendonça Júnior",
@@ -3147,19 +3121,6 @@
       "presenca_votacoes": 73.6,
       "discursos": 0,
       "orgaos": 3
-    },
-    {
-      "id": 81055,
-      "nome": "MÁRCIO JERRY SARAIVA BARROSO",
-      "nome_urna": "Márcio Jerry",
-      "partido": "PCdoB",
-      "uf": "MA",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/81055.jpg",
-      "score": 28.82,
-      "proposicoes": 2,
-      "presenca_votacoes": 79.2,
-      "discursos": 5,
-      "orgaos": 5
     },
     {
       "id": 220697,
@@ -3214,6 +3175,19 @@
       "orgaos": 7
     },
     {
+      "id": 198197,
+      "nome": "GREYCE DE QUEIROZ ELIAS",
+      "nome_urna": "Greyce Elias",
+      "partido": "PL",
+      "uf": "MG",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/198197.jpg",
+      "score": 28.63,
+      "proposicoes": 5,
+      "presenca_votacoes": 71.7,
+      "discursos": 1,
+      "orgaos": 9
+    },
+    {
       "id": 73604,
       "nome": "RUI GOETHE DA COSTA FALCÃO",
       "nome_urna": "Rui Falcão",
@@ -3225,19 +3199,6 @@
       "presenca_votacoes": 84.9,
       "discursos": 0,
       "orgaos": 2
-    },
-    {
-      "id": 220704,
-      "nome": "ANA CAROLINA MOURA MELO DARTORA",
-      "nome_urna": "Carol Dartora",
-      "partido": "PT",
-      "uf": "PR",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220704.jpg",
-      "score": 28.59,
-      "proposicoes": 4,
-      "presenca_votacoes": 73.6,
-      "discursos": 2,
-      "orgaos": 8
     },
     {
       "id": 178997,
@@ -3266,6 +3227,19 @@
       "orgaos": 9
     },
     {
+      "id": 220538,
+      "nome": "JOSÉ FRANCISCO LOPES DE ALBUQUERQUE",
+      "nome_urna": "Albuquerque",
+      "partido": "REPUBLICANOS",
+      "uf": "RR",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220538.jpg",
+      "score": 28.48,
+      "proposicoes": 0,
+      "presenca_votacoes": 81.1,
+      "discursos": 0,
+      "orgaos": 6
+    },
+    {
       "id": 220713,
       "nome": "SAULLO VELAME VIANNA",
       "nome_urna": "Saullo Vianna",
@@ -3279,6 +3253,19 @@
       "orgaos": 3
     },
     {
+      "id": 81055,
+      "nome": "MÁRCIO JERRY SARAIVA BARROSO",
+      "nome_urna": "Márcio Jerry",
+      "partido": "PCdoB",
+      "uf": "MA",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/81055.jpg",
+      "score": 28.46,
+      "proposicoes": 1,
+      "presenca_votacoes": 79.2,
+      "discursos": 5,
+      "orgaos": 5
+    },
+    {
       "id": 204541,
       "nome": "EDUARDO HENRIQUE MAIA BISMARCK",
       "nome_urna": "Eduardo Bismarck",
@@ -3290,19 +3277,6 @@
       "presenca_votacoes": 81.1,
       "discursos": 4,
       "orgaos": 4
-    },
-    {
-      "id": 204553,
-      "nome": "MANOEL ISIDORIO DE SANTANA JUNIOR",
-      "nome_urna": "Pastor Sargento Isidório",
-      "partido": "AVANTE",
-      "uf": "BA",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204553.jpg",
-      "score": 28.41,
-      "proposicoes": 3,
-      "presenca_votacoes": 79.2,
-      "discursos": 1,
-      "orgaos": 5
     },
     {
       "id": 220676,
@@ -3357,19 +3331,6 @@
       "orgaos": 10
     },
     {
-      "id": 74262,
-      "nome": "CARLOS HENRIQUE FOCESI SAMPAIO",
-      "nome_urna": "Carlos Sampaio",
-      "partido": "PSD",
-      "uf": "SP",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/74262.jpg",
-      "score": 28.24,
-      "proposicoes": 1,
-      "presenca_votacoes": 81.1,
-      "discursos": 0,
-      "orgaos": 5
-    },
-    {
       "id": 92102,
       "nome": "LEUR ANTONIO DE BRITTO LOMANTO JUNIOR",
       "nome_urna": "Leur Lomanto Júnior",
@@ -3406,6 +3367,19 @@
       "proposicoes": 2,
       "presenca_votacoes": 75.5,
       "discursos": 0,
+      "orgaos": 8
+    },
+    {
+      "id": 220704,
+      "nome": "ANA CAROLINA MOURA MELO DARTORA",
+      "nome_urna": "Carol Dartora",
+      "partido": "PT",
+      "uf": "PR",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220704.jpg",
+      "score": 28.23,
+      "proposicoes": 3,
+      "presenca_votacoes": 73.6,
+      "discursos": 2,
       "orgaos": 8
     },
     {
@@ -3498,6 +3472,19 @@
       "presenca_votacoes": 73.6,
       "discursos": 0,
       "orgaos": 6
+    },
+    {
+      "id": 204553,
+      "nome": "MANOEL ISIDORIO DE SANTANA JUNIOR",
+      "nome_urna": "Pastor Sargento Isidório",
+      "partido": "AVANTE",
+      "uf": "BA",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204553.jpg",
+      "score": 28.05,
+      "proposicoes": 2,
+      "presenca_votacoes": 79.2,
+      "discursos": 1,
+      "orgaos": 5
     },
     {
       "id": 74161,
@@ -3604,17 +3591,17 @@
       "orgaos": 6
     },
     {
-      "id": 204394,
-      "nome": "GERVÁSIO AGRIPINO MAIA",
-      "nome_urna": "Gervásio Maia",
-      "partido": "PCdoB",
-      "uf": "PB",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204394.jpg",
-      "score": 27.91,
-      "proposicoes": 1,
-      "presenca_votacoes": 84.9,
+      "id": 74262,
+      "nome": "CARLOS HENRIQUE FOCESI SAMPAIO",
+      "nome_urna": "Carlos Sampaio",
+      "partido": "PSD",
+      "uf": "SP",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/74262.jpg",
+      "score": 27.88,
+      "proposicoes": 0,
+      "presenca_votacoes": 81.1,
       "discursos": 0,
-      "orgaos": 2
+      "orgaos": 5
     },
     {
       "id": 220624,
@@ -3792,6 +3779,19 @@
       "partido": "MDB",
       "uf": "PA",
       "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220675.jpg",
+      "score": 27.55,
+      "proposicoes": 0,
+      "presenca_votacoes": 84.9,
+      "discursos": 0,
+      "orgaos": 2
+    },
+    {
+      "id": 204394,
+      "nome": "GERVÁSIO AGRIPINO MAIA",
+      "nome_urna": "Gervásio Maia",
+      "partido": "PCdoB",
+      "uf": "PB",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204394.jpg",
       "score": 27.55,
       "proposicoes": 0,
       "presenca_votacoes": 84.9,
@@ -4137,19 +4137,6 @@
       "orgaos": 9
     },
     {
-      "id": 204453,
-      "nome": "NATÁLIA BASTOS BONAVIDES",
-      "nome_urna": "Natália Bonavides",
-      "partido": "PT",
-      "uf": "RN",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204453.jpg",
-      "score": 27.05,
-      "proposicoes": 2,
-      "presenca_votacoes": 79.2,
-      "discursos": 2,
-      "orgaos": 3
-    },
-    {
       "id": 166402,
       "nome": "MAGDA MOFATTO HON",
       "nome_urna": "Magda Mofatto",
@@ -4212,19 +4199,6 @@
       "proposicoes": 2,
       "presenca_votacoes": 77.4,
       "discursos": 2,
-      "orgaos": 4
-    },
-    {
-      "id": 73801,
-      "nome": "RENILDO VASCONCELOS CALHEIROS",
-      "nome_urna": "Renildo Calheiros",
-      "partido": "PCdoB",
-      "uf": "PE",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/73801.jpg",
-      "score": 26.92,
-      "proposicoes": 3,
-      "presenca_votacoes": 77.4,
-      "discursos": 0,
       "orgaos": 4
     },
     {
@@ -4358,6 +4332,19 @@
       "orgaos": 0
     },
     {
+      "id": 204453,
+      "nome": "NATÁLIA BASTOS BONAVIDES",
+      "nome_urna": "Natália Bonavides",
+      "partido": "PT",
+      "uf": "RN",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204453.jpg",
+      "score": 26.69,
+      "proposicoes": 1,
+      "presenca_votacoes": 79.2,
+      "discursos": 2,
+      "orgaos": 3
+    },
+    {
       "id": 171623,
       "nome": "FABIO DE ALMEIDA REIS",
       "nome_urna": "Fabio Reis",
@@ -4407,6 +4394,19 @@
       "proposicoes": 0,
       "presenca_votacoes": 77.4,
       "discursos": 4,
+      "orgaos": 4
+    },
+    {
+      "id": 73801,
+      "nome": "RENILDO VASCONCELOS CALHEIROS",
+      "nome_urna": "Renildo Calheiros",
+      "partido": "PCdoB",
+      "uf": "PE",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/73801.jpg",
+      "score": 26.56,
+      "proposicoes": 2,
+      "presenca_votacoes": 77.4,
+      "discursos": 0,
       "orgaos": 4
     },
     {
@@ -5073,19 +5073,6 @@
       "orgaos": 5
     },
     {
-      "id": 220643,
-      "nome": "SONIA BONE DE SOUSA SILVA",
-      "nome_urna": "Sônia Guajajara",
-      "partido": "PSOL",
-      "uf": "SP",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220643.jpg",
-      "score": 24.53,
-      "proposicoes": 4,
-      "presenca_votacoes": 69.8,
-      "discursos": 1,
-      "orgaos": 4
-    },
-    {
       "id": 160518,
       "nome": "WELITON FERNANDES PRADO",
       "nome_urna": "Weliton Prado",
@@ -5177,19 +5164,6 @@
       "orgaos": 4
     },
     {
-      "id": 230765,
-      "nome": "REJANE DE ALMEIDA",
-      "nome_urna": "Enfermeira Rejane",
-      "partido": "PCdoB",
-      "uf": "RJ",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/230765.jpg",
-      "score": 24.33,
-      "proposicoes": 4,
-      "presenca_votacoes": 69.8,
-      "discursos": 0,
-      "orgaos": 4
-    },
-    {
       "id": 74398,
       "nome": "MARIA DO ROSÁRIO NUNES",
       "nome_urna": "Maria do Rosário",
@@ -5201,6 +5175,19 @@
       "presenca_votacoes": 52.8,
       "discursos": 5,
       "orgaos": 12
+    },
+    {
+      "id": 220643,
+      "nome": "SONIA BONE DE SOUSA SILVA",
+      "nome_urna": "Sônia Guajajara",
+      "partido": "PSOL",
+      "uf": "SP",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220643.jpg",
+      "score": 24.17,
+      "proposicoes": 3,
+      "presenca_votacoes": 69.8,
+      "discursos": 1,
+      "orgaos": 4
     },
     {
       "id": 204563,
@@ -5264,6 +5251,19 @@
       "score": 23.99,
       "proposicoes": 1,
       "presenca_votacoes": 71.7,
+      "discursos": 0,
+      "orgaos": 4
+    },
+    {
+      "id": 230765,
+      "nome": "REJANE DE ALMEIDA",
+      "nome_urna": "Enfermeira Rejane",
+      "partido": "PCdoB",
+      "uf": "RJ",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/230765.jpg",
+      "score": 23.97,
+      "proposicoes": 3,
+      "presenca_votacoes": 69.8,
       "discursos": 0,
       "orgaos": 4
     },
@@ -5762,19 +5762,6 @@
       "orgaos": 5
     },
     {
-      "id": 74295,
-      "nome": "INÁCIO FRANCISCO DE ASSIS NUNES ARRUDA",
-      "nome_urna": "Inácio Arruda",
-      "partido": "PCdoB",
-      "uf": "CE",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/74295.jpg",
-      "score": 22.02,
-      "proposicoes": 3,
-      "presenca_votacoes": 62.3,
-      "discursos": 5,
-      "orgaos": 4
-    },
-    {
       "id": 98615,
       "nome": "ISMAEL DOS SANTOS",
       "nome_urna": "Ismael",
@@ -5838,6 +5825,19 @@
       "presenca_votacoes": 64.2,
       "discursos": 0,
       "orgaos": 5
+    },
+    {
+      "id": 74295,
+      "nome": "INÁCIO FRANCISCO DE ASSIS NUNES ARRUDA",
+      "nome_urna": "Inácio Arruda",
+      "partido": "PCdoB",
+      "uf": "CE",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/74295.jpg",
+      "score": 21.66,
+      "proposicoes": 2,
+      "presenca_votacoes": 62.3,
+      "discursos": 5,
+      "orgaos": 4
     },
     {
       "id": 204412,
@@ -6542,19 +6542,6 @@
       "orgaos": 2
     },
     {
-      "id": 178975,
-      "nome": "LUIZ FELIPE BALEIA TENUTO ROSSI",
-      "nome_urna": "Baleia Rossi",
-      "partido": "MDB",
-      "uf": "SP",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178975.jpg",
-      "score": 11.94,
-      "proposicoes": 1,
-      "presenca_votacoes": 45.3,
-      "discursos": 0,
-      "orgaos": 1
-    },
-    {
       "id": 220693,
       "nome": "Roberta de Araujo Costa Roma",
       "nome_urna": "Roberta Roma",
@@ -6566,6 +6553,19 @@
       "presenca_votacoes": 34.0,
       "discursos": 0,
       "orgaos": 8
+    },
+    {
+      "id": 178975,
+      "nome": "LUIZ FELIPE BALEIA TENUTO ROSSI",
+      "nome_urna": "Baleia Rossi",
+      "partido": "MDB",
+      "uf": "SP",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178975.jpg",
+      "score": 11.58,
+      "proposicoes": 0,
+      "presenca_votacoes": 45.3,
+      "discursos": 0,
+      "orgaos": 1
     },
     {
       "id": 220610,
