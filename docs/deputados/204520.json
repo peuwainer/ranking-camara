@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204520.jpg",
-  "score": 32.89,
-  "rank": 87,
+  "score": 32.4,
+  "rank": 67,
   "proposicoes": [
     {
       "id": 2665373,
@@ -33,6 +33,15 @@
       "ementa": "Emenda de Plenário ao Projeto de Lei nº 2.338, de 2023.",
       "data": "2026-12-16T16:27",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666747"
+    },
+    {
+      "id": 2667662,
+      "tipo": "EMP",
+      "numero": 76,
+      "ano": 0,
+      "ementa": "Emenda de Plenário ao Projeto de Lei nº 2.338, de 2023.",
+      "data": "2026-12-21T10:18",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667662"
     }
   ],
   "discursos": [

@@ -4,8 +4,8 @@
   "partido": "PSD",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160518.jpg",
-  "score": 24.51,
-  "rank": 391,
+  "score": 22.98,
+  "rank": 419,
   "proposicoes": [
     {
       "id": 2658872,
@@ -96,6 +96,15 @@
       "ementa": "Parecer pela aprovação do Projeto de Lei nº 1.793, de 2025, na forma do Substitutivo.",
       "data": "2026-12-18T11:52",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667470"
+    },
+    {
+      "id": 2667790,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Parecer pela aprovação do Projeto de Lei nº 7.104, de 2025,  dos apensados e dos Substitutivos, na forma do Substitutivo em anexo.",
+      "data": "2026-12-21T16:02",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667790"
     }
   ],
   "discursos": [],

@@ -4,9 +4,19 @@
   "partido": "PSD",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220614.jpg",
-  "score": 26.46,
-  "rank": 341,
-  "proposicoes": [],
+  "score": 26.8,
+  "rank": 303,
+  "proposicoes": [
+    {
+      "id": 2667725,
+      "tipo": "PL",
+      "numero": 6487,
+      "ano": 2026,
+      "ementa": "Altera as Leis nº 6.015, de 31 de dezembro de 1973, e nº 12.662, de 5 de junho de 2012, para estabelecer a obrigatoriedade do registro do horário exato do nascimento, em horas e minutos, vedada a indicação de horário aproximado.",
+      "data": "2026-12-21T11:36",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667725"
+    }
+  ],
   "discursos": [
     {
       "data": "2026-12-15T15:44",

@@ -4,8 +4,8 @@
   "partido": "PP",
   "uf": "AC",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/104552.jpg",
-  "score": 32.07,
-  "rank": 109,
+  "score": 31.0,
+  "rank": 107,
   "proposicoes": [
     {
       "id": 2658888,
@@ -69,6 +69,24 @@
       "ementa": "Acrescenta dispositivos ao Projeto de Lei 2.338, de 2023, para prevenir e punir a criação e a divulgação de conteúdo sintético íntimo não consentido e de manipulações digitais ofensivas (deepfakes e deepnudes) contra mulheres",
       "data": "2026-12-16T23:09",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667060"
+    },
+    {
+      "id": 2667648,
+      "tipo": "PL",
+      "numero": 6482,
+      "ano": 2026,
+      "ementa": "Institui a Conferência Nacional dos Povos e Comunidades Tradicionais como instância periódica de participação social, debate e formulação de propostas para o aprimoramento das políticas públicas destinadas a esses povos e comunidades.",
+      "data": "2026-12-21T09:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667648"
+    },
+    {
+      "id": 2667649,
+      "tipo": "PL",
+      "numero": 6483,
+      "ano": 2026,
+      "ementa": "Institui o Dia Nacional dos Povos e Comunidades Tradicionais.",
+      "data": "2026-12-21T09:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667649"
     }
   ],
   "discursos": [],

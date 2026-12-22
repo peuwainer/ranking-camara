@@ -4,8 +4,8 @@
   "partido": "MDB",
   "uf": "SC",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/161440.jpg",
-  "score": 29.08,
-  "rank": 229,
+  "score": 28.43,
+  "rank": 231,
   "proposicoes": [
     {
       "id": 2658938,
@@ -51,6 +51,24 @@
       "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
       "data": "2026-12-15T12:33",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    },
+    {
+      "id": 2667639,
+      "tipo": "EMP",
+      "numero": 74,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-21T09:26",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667639"
+    },
+    {
+      "id": 2667640,
+      "tipo": "EMP",
+      "numero": 75,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-21T09:26",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667640"
     }
   ],
   "discursos": [],

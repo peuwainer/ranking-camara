@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "SE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/165470.jpg",
-  "score": 29.13,
-  "rank": 225,
+  "score": 25.04,
+  "rank": 363,
   "proposicoes": [
     {
       "id": 2658892,
@@ -195,6 +195,24 @@
       "ementa": "",
       "data": "2026-12-17T19:52",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667434"
+    },
+    {
+      "id": 2667639,
+      "tipo": "EMP",
+      "numero": 74,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-21T09:26",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667639"
+    },
+    {
+      "id": 2667640,
+      "tipo": "EMP",
+      "numero": 75,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-21T09:26",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667640"
     }
   ],
   "discursos": [],

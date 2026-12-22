@@ -4,7 +4,7 @@
   "partido": "PSD",
   "uf": "GO",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220571.jpg",
-  "score": 34.88,
+  "score": 33.58,
   "rank": 53,
   "proposicoes": [
     {
@@ -69,6 +69,15 @@
       "ementa": "Parecer do Relator, Dep. Daniel Agrobom (PSD-GO), pela aprovação, com substitutivo.",
       "data": "2026-12-15T14:58",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665590"
+    },
+    {
+      "id": 2667740,
+      "tipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Parecer ao PLP 226/2025 que Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências.",
+      "data": "2026-12-21T13:40",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667740"
     }
   ],
   "discursos": [],

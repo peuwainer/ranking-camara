@@ -4,8 +4,8 @@
   "partido": "PV",
   "uf": "CE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204541.jpg",
-  "score": 28.41,
-  "rank": 252,
+  "score": 28.53,
+  "rank": 225,
   "proposicoes": [
     {
       "id": 2661385,
@@ -18,6 +18,13 @@
     }
   ],
   "discursos": [
+    {
+      "data": "2026-12-16T20:04",
+      "fase": "Ordem do Dia",
+      "tipo": "QUESTÃO DE ORDEM",
+      "resumo": "O SR. EDUARDO BISMARCK (Bloco/PV - CE. Para uma questão de ordem. Sem revisão do orador.) - Peço que a Mesa possa acolher uma questão de ordem que quero fazer agora e em seguida responder. Está na pau",
+      "transcricao": "O SR. EDUARDO BISMARCK (Bloco/PV - CE. Para uma questão de ordem. Sem revisão do orador.) - Peço que a Mesa possa acolher uma questão de ordem que quero fazer agora e em seguida responder. Está na pauta do dia de hoje o Projeto de Lei nº 2.338, de 2023. A questão de ordem eu formulo com base no art. 143, inciso II, do Regimento Interno, combinado com o art. 65 da Constituição, referente ao Projeto de Lei nº 2.338, de 2023, que está na pauta. A dúvida é objetiva: quando o Senado incorpora em projeto próprio o conteúdo de um projeto já aprovado por esta Câmara e arquiva o nosso, a Câmara perde a condição de Casa iniciadora? Pergunto isso porque nós aprovamos aqui nesta Casa, quase por unanimidade, o Projeto de Lei nº 21, de 2020, de minha autoria, que trata de inteligência artificial. Esse projeto foi para o Senado Federal, que o declarou prejudicado e iniciou um novo projeto lá, mandando o mesmo tema aqui para esta Casa. Então, eu quero saber qual é a Casa revisora. Nós estamos agora revisando aquilo que nós mesmos mandamos, porque entre os projetos apensados ao Projeto de Lei nº 2.338, de 2023, não está o Projeto de Lei nº 21, de 2020. Então, a pergunta que faço é esta: nós vamos perder a condição de Casa iniciadora, depois de termos iniciado e aprovado por unanimidade nesta Casa o Projeto de Lei nº 21, de 2020? Esse projeto trata de um tema relevantíssimo, que é a inteligência artificial, sobre o qual o mundo inteiro está se debruçando e aprovando normas. Ainda não há uma decisão absolutamente unânime sobre o tema, visto que a inteligência artificial está o tempo todo se inovando. Essa é a questão de ordem que faço. Vou entregar à Secretaria-Geral da Mesa o texto completo para que possa, então, haver uma decisão desta Casa não sobre o texto, mas sobre a numeração do projeto de lei, que deveria estar nesta Casa com a numeração do projeto que nós iniciamos e mandamos, por precedência, à Casa revisora, que é o Senado Federal."
+    },
     {
       "data": "2026-12-08T16:40",
       "fase": "Breves Comunicações",

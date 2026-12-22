@@ -4,9 +4,19 @@
   "partido": "PSD",
   "uf": "PR",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178832.jpg",
-  "score": 26.61,
-  "rank": 338,
-  "proposicoes": [],
+  "score": 26.28,
+  "rank": 326,
+  "proposicoes": [
+    {
+      "id": 2667773,
+      "tipo": "PL",
+      "numero": 6495,
+      "ano": 2026,
+      "ementa": "Institui o Sistema Nacional de Cuidados da Pessoa Idosa (SNCPI) e altera as Leis nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa), e nº 15.069, de 23 de dezembro de 2024, que institui a Política Nacional de Cuidados.",
+      "data": "2026-12-21T14:36",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667773"
+    }
+  ],
   "discursos": [
     {
       "data": "2026-12-08T16:16",

@@ -4,8 +4,8 @@
   "partido": "UNIÃO",
   "uf": "BA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/92102.jpg",
-  "score": 28.24,
-  "rank": 257,
+  "score": 28.6,
+  "rank": 219,
   "proposicoes": [
     {
       "id": 2665442,
@@ -17,7 +17,22 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-16T19:44",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. LEUR LOMANTO JÚNIOR (Bloco/UNIÃO - BA. Pela ordem. Sem revisão do orador.) - Sr. Presidente, eu também não poderia deixar de trazer o nosso abraço ao querido amigo Deputado Pedro Paulo. Tive a o",
+      "transcricao": "O SR. LEUR LOMANTO JÚNIOR (Bloco/UNIÃO - BA. Pela ordem. Sem revisão do orador.) - Sr. Presidente, eu também não poderia deixar de trazer o nosso abraço ao querido amigo Deputado Pedro Paulo. Tive a oportunidade de ser colega do Deputado Pedro Paulo aqui no Parlamento e, mais ainda, no Democratas, onde tivemos ocasião de exercer o mandato parlamentar de Deputado Federal. Tenho a certeza de que o Congresso Nacional perde um grande Parlamentar, um Parlamentar atuante e competente. Também faço questão de ressaltar o brilhante trabalho que o Deputado Pedro Paulo fez na relatoria da reforma administrativa. Ele deixa um legado a esta Casa. Não tenho dúvida de que nós teremos a missão e a responsabilidade, na próxima legislatura, de aprovar essa matéria, que é de fundamental importância para o nosso País. Meu amigo, meu irmão, deixo aqui o meu abraço. Muito sucesso na sua jornada! Saiba que você tem aqui um amigo que estará sempre torcendo pelo seu sucesso. Forte abraço!"
+    },
+    {
+      "data": "2026-12-16T18:32",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. LEUR LOMANTO JÚNIOR (Bloco/UNIÃO - BA. Pela ordem. Sem revisão do orador.) - Sr. Presidente, também gostaria de deixar um abraço ao querido amigo Deputado Orlando Silva, que, sem sombra de dúvid",
+      "transcricao": "O SR. LEUR LOMANTO JÚNIOR (Bloco/UNIÃO - BA. Pela ordem. Sem revisão do orador.) - Sr. Presidente, também gostaria de deixar um abraço ao querido amigo Deputado Orlando Silva, que, sem sombra de dúvida, fará grande falta a este Parlamento. É um Deputado comprometido, atuante, competente, foi Ministro de Estado, é conterrâneo da nossa Bahia. Infelizmente, ninguém é perfeito, o Deputado torce pelo Vitória. Deixo aqui o meu abraço ao querido amigo Deputado Orlando Silva, com quem tive a alegria de participar da Comissão de Constituição e Justiça, sempre relatando matérias importantes. Sucesso para V.Exa.! Estou certo de que sua carreira não termina hoje. V.Exa., com certeza, assumirá novas missões para honrar o povo brasileiro. Parabéns, Deputado. Aqui fica a saudade. Um forte abraço do seu amigo."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Comissão Especial destinada a proferir parecer ao Projeto de Lei Complementar nº 234, de 2024, do Sr. Felipe Carreras, que \"dispõe sobre incentivos e benefícios para fomentar as atividades de caráter desportivo e dá outras providências\"",

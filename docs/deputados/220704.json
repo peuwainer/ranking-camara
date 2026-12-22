@@ -4,8 +4,8 @@
   "partido": "PT",
   "uf": "PR",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220704.jpg",
-  "score": 28.23,
-  "rank": 260,
+  "score": 28.25,
+  "rank": 238,
   "proposicoes": [
     {
       "id": 2659319,
@@ -33,6 +33,33 @@
       "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
       "data": "2026-12-15T12:33",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
+    },
+    {
+      "id": 2667647,
+      "tipo": "PL",
+      "numero": 6481,
+      "ano": 2026,
+      "ementa": "Institui o Programa Nacional de Educação em Navegação Fluvial (PNENF) e estabelece diretrizes para a formação e a qualificação de pessoas envolvidas na navegação interior.",
+      "data": "2026-12-21T09:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667647"
+    },
+    {
+      "id": 2667648,
+      "tipo": "PL",
+      "numero": 6482,
+      "ano": 2026,
+      "ementa": "Institui a Conferência Nacional dos Povos e Comunidades Tradicionais como instância periódica de participação social, debate e formulação de propostas para o aprimoramento das políticas públicas destinadas a esses povos e comunidades.",
+      "data": "2026-12-21T09:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667648"
+    },
+    {
+      "id": 2667649,
+      "tipo": "PL",
+      "numero": 6483,
+      "ano": 2026,
+      "ementa": "Institui o Dia Nacional dos Povos e Comunidades Tradicionais.",
+      "data": "2026-12-21T09:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667649"
     }
   ],
   "discursos": [

@@ -4,8 +4,8 @@
   "partido": "PT",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220632.jpg",
-  "score": 29.81,
-  "rank": 191,
+  "score": 28.2,
+  "rank": 242,
   "proposicoes": [
     {
       "id": 2662700,
@@ -62,7 +62,15 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667176"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-16T17:00",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "A SRA. ANA PIMENTEL (Bloco/PT - MG. Pela ordem. Sem revisão da oradora.) - Deputado Patrus, V.Exa. encarna, com a sua vida, com o seu corpo, os nossos melhores sonhos, as nossas melhores lutas, a gran",
+      "transcricao": "A SRA. ANA PIMENTEL (Bloco/PT - MG. Pela ordem. Sem revisão da oradora.) - Deputado Patrus, V.Exa. encarna, com a sua vida, com o seu corpo, os nossos melhores sonhos, as nossas melhores lutas, a grande tradição da defesa da soberania, da democracia e dos valores socialistas na nossa sociedade. V.Exa. trouxe concretamente projetos ousados que levaram à possibilidade de enfrentar a fome e a miséria. Fez uma gestão municipal que representou, para todo o nosso País, a possibilidade de construir justiça e dignidade para os mais pobres do nosso País. A sua história nos orgulha e nos honra. Nós, Deputados e Deputadas do Partido dos Trabalhadores de Minas Gerais, temos a honra de partilhar a sua história ao seu lado, compartilhar os seus valores de ética e de democracia. V.Exa. diz, com a sua história, que é possível, sim, fazer a grande política. Com a sua história, Deputado Patrus, e com a sua prática, V.Exa. demonstrou que é possível, acima de qualquer coisa, nós construirmos a grande política, sustentada nos valores da partilha, do amor e da generosidade. Obrigada, Deputado Patrus. É uma honra estar ao seu lado."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Secretaria da Mulher",

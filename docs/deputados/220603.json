@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220603.jpg",
-  "score": 30.67,
-  "rank": 153,
+  "score": 30.58,
+  "rank": 123,
   "proposicoes": [
     {
       "id": 2659011,
@@ -26,7 +26,15 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663018"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-16T18:40",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "A SRA. DANI CUNHA (PL - RJ. Pela ordem. Sem revisão da oradora.) - Sr. Presidente, Mesa, caros Parlamentares, eu quero aqui primeiro agradecer ao Senado pela votação e pela aprovação do projeto de min",
+      "transcricao": "A SRA. DANI CUNHA (PL - RJ. Pela ordem. Sem revisão da oradora.) - Sr. Presidente, Mesa, caros Parlamentares, eu quero aqui primeiro agradecer ao Senado pela votação e pela aprovação do projeto de minha autoria e de relatoria do meu sempre Líder Elmar Nascimento. O processo legislativo é assim mesmo, ele nunca sai da forma como começa, justamente porque o diálogo é a composição para a aprovação do que tem de ser respeitado. O meu mandato é de realização, e não de discussão. Estou aqui para legislar e cumprir o papel que o povo do Estado me delegou. Eu quero agradecer aqui a todos os Parlamentares, independentemente de lado e partido, por terem compreendido a importância dessa matéria, as consequências que poderiam ter acontecido caso esse projeto não fosse aprovado. Agradeço especialmente ao Deputado Orlando Silva pela sua perfeita explicação não só da importância do projeto, mas também da presunção de inocência. Por fim, agradeço ao Presidente Arthur Lira pela colocação em pauta em 2023 e ao Presidente Hugo Motta por ter trazido a matéria à pauta imediatamente após a votação no Senado, reconhecendo a importância e a sensibilidade dessa matéria. Muito obrigada a todos."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Secretaria da Mulher",

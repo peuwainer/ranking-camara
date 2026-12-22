@@ -4,8 +4,8 @@
   "partido": "PSDB",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160161.jpg",
-  "score": 29.7,
-  "rank": 196,
+  "score": 29.38,
+  "rank": 177,
   "proposicoes": [
     {
       "id": 2663409,
@@ -35,7 +35,15 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-16T19:48",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. MARCELO QUEIROZ (Bloco/PSDB - RJ. Pela ordem. Sem revisão do orador.) - Quero deixar registrado meu carinhoso abraço ao nosso querido Deputado Pedro Paulo, mas dar meu testemunho também. A gente",
+      "transcricao": "O SR. MARCELO QUEIROZ (Bloco/PSDB - RJ. Pela ordem. Sem revisão do orador.) - Quero deixar registrado meu carinhoso abraço ao nosso querido Deputado Pedro Paulo, mas dar meu testemunho também. A gente esteve junto no Executivo. Assim como o Deputado Pedro é um craque aqui em Brasília, também foi um craque na gestão do Prefeito Eduardo Paes. Ele é uma inspiração para todos nós. Eu fui Secretário de Administração, e V.Exa. sempre foi uma referência não só para mim, mas também para todo o grupo, composto de inúmeros quadros que conseguiram chegar aqui muito por conta da cessão política que V.Exa. fez. Eu acho que política de grupo é aprender a ceder, é aprender a fazer o que V.Exa. fez. Muito obrigado, Deputado Pedro. Conte com a gente. Daqui a pouco V.Exa. estará de volta."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Comissão de Legislação Participativa",

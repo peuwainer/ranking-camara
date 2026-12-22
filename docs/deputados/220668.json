@@ -4,9 +4,19 @@
   "partido": "PSB",
   "uf": "PE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220668.jpg",
-  "score": 29.54,
-  "rank": 203,
-  "proposicoes": [],
+  "score": 29.85,
+  "rank": 156,
+  "proposicoes": [
+    {
+      "id": 2667718,
+      "tipo": "EMP",
+      "numero": 82,
+      "ano": 0,
+      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+      "data": "2026-12-21T11:47",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667718"
+    }
+  ],
   "discursos": [
     {
       "data": "2026-11-23T20:40",
