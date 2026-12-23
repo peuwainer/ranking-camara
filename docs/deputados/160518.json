@@ -4,7 +4,7 @@
   "partido": "PSD",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160518.jpg",
-  "score": 22.98,
+  "score": 23.15,
   "rank": 419,
   "proposicoes": [
     {
@@ -105,9 +105,33 @@
       "ementa": "Parecer pela aprovação do Projeto de Lei nº 7.104, de 2025,  dos apensados e dos Substitutivos, na forma do Substitutivo em anexo.",
       "data": "2026-12-21T16:02",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667790"
+    },
+    {
+      "id": 2668448,
+      "tipo": "PEC",
+      "numero": 30,
+      "ano": 2026,
+      "ementa": "Dá nova redação ao inciso III do Título I do artigo 1º da Constituição Federal, para conferir dignidade aos seres não humanos, acrescenta o capítulo VI ao Título II e dá nova redação ao artigo 225 e seu parágrafo 4°, para conferir direitos fundamentais aos seres pertencentes à natureza e necessários para sua preservação.",
+      "data": "2026-12-22T20:35",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668448"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-21T15:52",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. WELITON PRADO (Bloco/PSD - MG. Pela ordem. Sem revisão do orador.) - Presidente, eu queria fazer um agradecimento ao encerrarmos esta legislatura. Nós aprovamos a primeira Política Nacional de P",
+      "transcricao": "O SR. WELITON PRADO (Bloco/PSD - MG. Pela ordem. Sem revisão do orador.) - Presidente, eu queria fazer um agradecimento ao encerrarmos esta legislatura. Nós aprovamos a primeira Política Nacional de Prevenção e Controle do Câncer do Brasil, que abrange desde a prevenção, diagnóstico e tratamento  com quimioterapia e radioterapia  até os cuidados paliativos e a nutrição especializada, que precisa ser regulamentada e já está sendo implementada em todo o País. Também aprovamos a incorporação de novos medicamentos, com um orçamento anual de mais de 2 bilhões de reais. A cirurgia robótica para o câncer de próstata, que é lei, tem que sair do papel; e a imunoterapia, de que todos duvidavam, hoje já se torna uma realidade para todo o Brasil. Conseguimos criar o primeiro hospital do câncer, o Hospital de Amor, em Minas Gerais, além dos dois primeiros centros de prevenção e das carretas de prevenção ao câncer, que vão de cidade em cidade. O Samu, hoje, em Uberlândia, é uma realidade. Quero aproveitar este momento para desejar um feliz Natal e um feliz Ano-Novo para toda a população brasileira, em especial para a população de Minas Gerais. Que Deus abençoe a todos! Por fim, quero parabenizar V.Exa. pela condução dos trabalhos."
+    },
+    {
+      "data": "2026-12-21T13:08",
+      "fase": "Breves Comunicações",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. WELITON PRADO (Bloco/PSD - MG. Pela ordem. Sem revisão do orador.) - Às vésperas do Natal, havia um presente para os cartórios: aumento do valor das taxas, com a possibilidade de se aumentar até",
+      "transcricao": "O SR. WELITON PRADO (Bloco/PSD - MG. Pela ordem. Sem revisão do orador.) - Às vésperas do Natal, havia um presente para os cartórios: aumento do valor das taxas, com a possibilidade de se aumentar até a dos contratos de aluguel. Se alguém fosse comprar ou vender imóvel, teria, com essa \"tokenização\", que pagar aos cartórios, que já faturam bilhões, bilhões e bilhões. Não há justificativa. É uma maldade contra o povo brasileiro. Ainda bem, graças a Deus, esta é uma grande vitória, não vamos votar o Projeto de Lei nº 3.024, de 2026. Se formos votá-lo no ano que vem, temos que aprovar a Emenda nº 8 e a Emenda nº 7, porque não podemos aceitar mais e mais cobranças. Há uma ganância muito grande, um lobby dos cartórios. Todos estão percorrendo os corredores e agindo também nos Estados. Não podemos admitir mais e mais taxas para os consumidores e, para se comprar, ter de haver registro num cartório. Hoje você tem o Pix, você tem outras formas, tudo de graça. Isso não se justifica."
+    }
+  ],
   "orgaos": [
     {
       "nome": "Grupo de Trabalho de Consolidação das Leis",

@@ -4,9 +4,19 @@
   "partido": "PSB",
   "uf": "ES",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160517.jpg",
-  "score": 6.5,
-  "rank": 510,
-  "proposicoes": [],
+  "score": 6.6,
+  "rank": 511,
+  "proposicoes": [
+    {
+      "id": 2668448,
+      "tipo": "PEC",
+      "numero": 30,
+      "ano": 2026,
+      "ementa": "Dá nova redação ao inciso III do Título I do artigo 1º da Constituição Federal, para conferir dignidade aos seres não humanos, acrescenta o capítulo VI ao Título II e dá nova redação ao artigo 225 e seu parágrafo 4°, para conferir direitos fundamentais aos seres pertencentes à natureza e necessários para sua preservação.",
+      "data": "2026-12-22T20:35",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668448"
+    }
+  ],
   "discursos": [],
   "orgaos": [
     {

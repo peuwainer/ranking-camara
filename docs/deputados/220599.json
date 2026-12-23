@@ -4,8 +4,8 @@
   "partido": "REPUBLICANOS",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220599.jpg",
-  "score": 29.93,
-  "rank": 152,
+  "score": 30.02,
+  "rank": 148,
   "proposicoes": [
     {
       "id": 2664031,
@@ -96,6 +96,33 @@
       "ementa": "Altera a Lei nº 13.105, de 16 de março de 2015, Código de Processo Civil, e o Decreto-Lei nº 3.689, de 3 de outubro de 1941, Código de Processo Penal, para disciplinar o marco inicial, a suspensão e a prorrogação excepcional do prazo para prolação de sentença após o encerramento da instrução.",
       "data": "2026-12-18T15:56",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667618"
+    },
+    {
+      "id": 2668206,
+      "tipo": "PL",
+      "numero": 6821,
+      "ano": 2026,
+      "ementa": "Altera o Decreto-Lei nº 5.452, de 1º de maio de 1943 (Consolidação das Leis do Trabalho), para coibir a utilização de pessoa jurídica ou de contrato de trabalho autônomo como meio de dissimular relação de emprego.",
+      "data": "2026-12-22T12:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668206"
+    },
+    {
+      "id": 2668209,
+      "tipo": "PL",
+      "numero": 6822,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 4.737, de 15 de julho de 1965 – Código Eleitoral, e a Lei nº 9.504, de 30 de setembro de 1997 – “Lei das Eleições”, para prevenir e reprimir a manipulação artificial da distribuição de conteúdo político-eleitoral em aplicações de internet, estabelecer deveres de transparência e de preservação de registros aos provedores de aplicação e tipificar o crime de manipulação artificial da distribuição de conteúdo eleitoral.",
+      "data": "2026-12-22T12:13",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668209"
+    },
+    {
+      "id": 2668210,
+      "tipo": "PL",
+      "numero": 6823,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.656, de 3 de junho de 1998, para assegurar a autonomia técnica dos profissionais de saúde e vedar a interferência econômica indevida nas decisões clínicas; altera a Lei nº 9.961, de 28 de janeiro de 2000, para dispor sobre a proteção da autonomia técnica dos profissionais de saúde; e acrescenta o art. 282-A ao Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de interferência ilícita na autonomia técnica do profissional de saúde.",
+      "data": "2026-12-22T12:14",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668210"
     }
   ],
   "discursos": [],

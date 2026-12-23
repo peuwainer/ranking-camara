@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "SC",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220559.jpg",
-  "score": 30.42,
-  "rank": 129,
+  "score": 30.19,
+  "rank": 139,
   "proposicoes": [
     {
       "id": 2658938,
@@ -87,6 +87,15 @@
       "ementa": "Altera a Lei nº 12.865, de 9 de outubro de 2013, para vedar a imposição de restrições gerais e compulsórias à utilização de recursos financeiros próprios em razão do momento ou do valor de seu recebimento.",
       "data": "2026-12-19T17:44",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667634"
+    },
+    {
+      "id": 2668236,
+      "tipo": "PRC",
+      "numero": 64,
+      "ano": 2026,
+      "ementa": "Altera o Regimento Interno da Câmara dos Deputados, aprovado pela Resolução nº 17, de 1989, para instituir a votação ostensiva e nominal na eleição dos membros da Mesa.",
+      "data": "2026-12-22T16:09",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668236"
     }
   ],
   "discursos": [

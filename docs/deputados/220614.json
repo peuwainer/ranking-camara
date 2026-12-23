@@ -4,8 +4,8 @@
   "partido": "PSD",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220614.jpg",
-  "score": 26.8,
-  "rank": 303,
+  "score": 26.96,
+  "rank": 293,
   "proposicoes": [
     {
       "id": 2667725,
@@ -15,6 +15,24 @@
       "ementa": "Altera as Leis nº 6.015, de 31 de dezembro de 1973, e nº 12.662, de 5 de junho de 2012, para estabelecer a obrigatoriedade do registro do horário exato do nascimento, em horas e minutos, vedada a indicação de horário aproximado.",
       "data": "2026-12-21T11:36",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667725"
+    },
+    {
+      "id": 2668199,
+      "tipo": "PLP",
+      "numero": 375,
+      "ano": 2026,
+      "ementa": "Acrescenta o art. 16-B à Lei Complementar nº 97, de 9 de junho de 1999, para dispor sobre a atuação subsidiária das Forças Armadas na proteção das organizações militares e da respectiva área de proteção.",
+      "data": "2026-12-22T11:46",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668199"
+    },
+    {
+      "id": 2668202,
+      "tipo": "PL",
+      "numero": 6819,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.445, de 24 de maio de 2017 (Lei de Migração), para assegurar autorização de residência por prazo indeterminado ao imigrante investidor.",
+      "data": "2026-12-22T11:46",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668202"
     }
   ],
   "discursos": [

@@ -4,7 +4,7 @@
   "partido": "PL",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178937.jpg",
-  "score": 12.51,
+  "score": 12.64,
   "rank": 503,
   "proposicoes": [
     {
@@ -17,7 +17,15 @@
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665442"
     }
   ],
-  "discursos": [],
+  "discursos": [
+    {
+      "data": "2026-12-17T19:08",
+      "fase": "Ordem do Dia",
+      "tipo": "PELA ORDEM",
+      "resumo": "O SR. ALTINEU CÔRTES (PL - RJ. Pela ordem. Sem revisão do orador.)  Presidente, é só para fazer um registro. Nos últimos dois anos, eu ocupei a Primeira Vice-Presidência da Câmara e a Primeira Vice-P",
+      "transcricao": "O SR. ALTINEU CÔRTES (PL - RJ. Pela ordem. Sem revisão do orador.)  Presidente, é só para fazer um registro. Nos últimos dois anos, eu ocupei a Primeira Vice-Presidência da Câmara e a Primeira Vice-Presidência do Congresso Nacional. Eu quero agradecer ao nosso gabinete aqui da Primeira Vice-Presidência, na pessoa do Gustavo, nosso Chefe de Gabinete, agradecer a toda a Mesa Diretora da Câmara dos Deputados, agradecer a V. Exa., ao Presidente Hugo Motta, por eu ter ocupado este espaço. Foi muita honra para o nosso partido, para o Partido Liberal, ter ocupado a Primeira Vice-Presidência. Quero deixar aqui meus agradecimentos. Quero desejar a todos um feliz Natal e um feliz Ano-Novo. Que Deus abençoe o Brasil neste próximo ano!"
+    }
+  ],
   "orgaos": [
     {
       "nome": "Mesa Diretora da Câmara dos Deputados",

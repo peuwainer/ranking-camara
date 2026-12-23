@@ -4,8 +4,8 @@
   "partido": "MDB",
   "uf": "SC",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/161440.jpg",
-  "score": 28.43,
-  "rank": 231,
+  "score": 28.48,
+  "rank": 224,
   "proposicoes": [
     {
       "id": 2658938,
@@ -69,6 +69,24 @@
       "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
       "data": "2026-12-21T09:26",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667640"
+    },
+    {
+      "id": 2668204,
+      "tipo": "PL",
+      "numero": 6820,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 14.705, de 25 de outubro de 2023, para aperfeiçoar a assistência às pessoas com fibromialgia no âmbito do Sistema Único de Saúde (SUS).",
+      "data": "2026-12-22T11:50",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668204"
+    },
+    {
+      "id": 2668205,
+      "tipo": "PLP",
+      "numero": 376,
+      "ano": 2026,
+      "ementa": "\"Altera as Leis Complementares nº 214, de 16 de janeiro de 2025, e nº 123, de 14 de dezembro de 2006, e revoga dispositivo da Lei Complementar nº 227, de 13 de janeiro de 2026, para extinguir o recolhimento de tributos na liquidação financeira das operações (split payment).\"",
+      "data": "2026-12-22T11:57",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668205"
     }
   ],
   "discursos": [],

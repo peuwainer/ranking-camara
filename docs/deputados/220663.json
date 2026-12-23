@@ -4,9 +4,28 @@
   "partido": "PSB",
   "uf": "PE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220663.jpg",
-  "score": 23.6,
-  "rank": 404,
-  "proposicoes": [],
+  "score": 23.8,
+  "rank": 397,
+  "proposicoes": [
+    {
+      "id": 2668234,
+      "tipo": "PL",
+      "numero": 6832,
+      "ano": 2026,
+      "ementa": "Dispõe sobre a prevenção de ataques de cães contra pessoas e animais de criação ou de companhia nas áreas urbanas e rurais, estabelece normas de guarda responsável, responsabilização civil e administrativa e manejo populacional ético de cães errantes e altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e a Lei nº 9.099, de 26 de setembro de 1995.",
+      "data": "2026-12-22T15:50",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668234"
+    },
+    {
+      "id": 2668235,
+      "tipo": "PL",
+      "numero": 6837,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007, para estabelecer o abatimento proporcional e o desconto compensatório na cobrança pelo serviço público de abastecimento de água em caso de interrupção do fornecimento",
+      "data": "2026-12-22T15:54",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668235"
+    }
+  ],
   "discursos": [
     {
       "data": "2026-11-25T20:12",
