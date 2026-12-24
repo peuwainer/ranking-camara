@@ -4,18 +4,9 @@
   "partido": "PSOL",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204464.jpg",
-  "score": 35.16,
-  "rank": 32,
+  "score": 34.24,
+  "rank": 33,
   "proposicoes": [
-    {
-      "id": 2657784,
-      "tipo": "PLP",
-      "numero": 316,
-      "ano": 2026,
-      "ementa": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, e a Lei Complementar nº 101, de 4 de maio de 2000, para excluir as despesas das Universidades Públicas Federais e dos Institutos Federais de Educação, Ciência e Tecnologia dos limites de despesas primárias e das metas de resultado primário do Regime Fiscal Sustentável, bem como vedar o contingenciamento, o bloqueio e a limitação de empenho e movimentação financeira dessas despesas.",
-      "data": "2026-11-23T14:18",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2657784"
-    },
     {
       "id": 2661427,
       "tipo": "PRC",
@@ -69,6 +60,15 @@
       "ementa": "Dá nova redação ao inciso III do Título I do artigo 1º da Constituição Federal, para conferir dignidade aos seres não humanos, acrescenta o capítulo VI ao Título II e dá nova redação ao artigo 225 e seu parágrafo 4°, para conferir direitos fundamentais aos seres pertencentes à natureza e necessários para sua preservação.",
       "data": "2026-12-22T20:35",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668448"
+    },
+    {
+      "id": 2668549,
+      "tipo": "PL",
+      "numero": 6936,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.096, de 19 de setembro de 1995 (Lei dos Partidos Políticos), para dispor sobre a prevenção e o enfrentamento da violência política de gênero e de raça no âmbito intrapartidário, e a Lei nº 15.409, de 20 de maio de 2026, para incluir os condenados por violência política contra a mulher no Cadastro Nacional de Pessoas Condenadas por Violência contra a Mulher (CNVM), e a Lei nº 4.737, de 15 de julho de 1965, para incluir dirigentes e pré-candidatas na tipificação do crime de violência política contra a mulher.",
+      "data": "2026-12-22T22:37",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668549"
     }
   ],
   "discursos": [
