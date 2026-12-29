@@ -4,8 +4,8 @@
   "partido": "PT",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204501.jpg",
-  "score": 32.4,
-  "rank": 62,
+  "score": 32.79,
+  "rank": 53,
   "proposicoes": [
     {
       "id": 2661794,
@@ -140,6 +140,12 @@
       "sigla": "CPASF",
       "cargo": "Suplente",
       "desde": "2026-12-02T00:00"
+    },
+    {
+      "nome": "Comissão Representativa do Congresso Nacional prevista no § 4º do art. 58 da Constituição Federal (período de 23 de dezembro de 2026 a 31 de janeiro de 2027)",
+      "sigla": "REP-1226",
+      "cargo": "Titular",
+      "desde": "2026-12-23T00:00"
     }
   ],
   "url_votacoes": "https://www.camara.leg.br/deputados/204501/votacoes-nominais-plenario/2026"

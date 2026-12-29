@@ -4,8 +4,8 @@
   "partido": "PODE",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220622.jpg",
-  "score": 32.52,
-  "rank": 59,
+  "score": 32.86,
+  "rank": 50,
   "proposicoes": [
     {
       "id": 2661123,
@@ -56,15 +56,15 @@
       "desde": "2026-03-19T00:00"
     },
     {
-      "nome": "Comissão de Defesa dos Direitos da Pessoa Idosa",
-      "sigla": "CIDOSO",
-      "cargo": "Suplente",
-      "desde": "2026-03-19T00:00"
-    },
-    {
       "nome": "Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B",
       "sigla": "BANEGRA",
       "cargo": "Titular",
+      "desde": "2026-03-19T00:00"
+    },
+    {
+      "nome": "Comissão de Defesa dos Direitos da Pessoa Idosa",
+      "sigla": "CIDOSO",
+      "cargo": "Suplente",
       "desde": "2026-03-19T00:00"
     },
     {
@@ -96,6 +96,12 @@
       "sigla": "SUBPL657",
       "cargo": "Suplente",
       "desde": "2026-07-23T00:00"
+    },
+    {
+      "nome": "Comissão Representativa do Congresso Nacional prevista no § 4º do art. 58 da Constituição Federal (período de 23 de dezembro de 2026 a 31 de janeiro de 2027)",
+      "sigla": "REP-1226",
+      "cargo": "Suplente",
+      "desde": "2026-12-23T00:00"
     }
   ],
   "url_votacoes": "https://www.camara.leg.br/deputados/220622/votacoes-nominais-plenario/2026"

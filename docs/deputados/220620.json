@@ -4,8 +4,8 @@
   "partido": "PL",
   "uf": "MG",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220620.jpg",
-  "score": 30.86,
-  "rank": 107,
+  "score": 31.2,
+  "rank": 91,
   "proposicoes": [
     {
       "id": 2662724,
@@ -78,6 +78,12 @@
       "sigla": "CSAUDE",
       "cargo": "1º Vice-Presidente",
       "desde": "2026-03-11T00:00"
+    },
+    {
+      "nome": "Comissão Representativa do Congresso Nacional prevista no § 4º do art. 58 da Constituição Federal (período de 23 de dezembro de 2026 a 31 de janeiro de 2027)",
+      "sigla": "REP-1226",
+      "cargo": "Suplente",
+      "desde": "2026-12-23T00:00"
     }
   ],
   "url_votacoes": "https://www.camara.leg.br/deputados/220620/votacoes-nominais-plenario/2026"

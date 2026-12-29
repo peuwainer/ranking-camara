@@ -4,8 +4,8 @@
   "partido": "PSDB",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220616.jpg",
-  "score": 26.59,
-  "rank": 313,
+  "score": 27.08,
+  "rank": 293,
   "proposicoes": [
     {
       "id": 2664842,
@@ -57,6 +57,12 @@
       "sigla": "CEXDATAS",
       "cargo": "Titular",
       "desde": "2026-12-02T00:00"
+    },
+    {
+      "nome": "Comissão Representativa do Congresso Nacional prevista no § 4º do art. 58 da Constituição Federal (período de 23 de dezembro de 2026 a 31 de janeiro de 2027)",
+      "sigla": "REP-1226",
+      "cargo": "Titular",
+      "desde": "2026-12-23T00:00"
     }
   ],
   "url_votacoes": "https://www.camara.leg.br/deputados/220616/votacoes-nominais-plenario/2026"

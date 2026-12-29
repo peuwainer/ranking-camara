@@ -4,8 +4,8 @@
   "partido": "PP",
   "uf": "CE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204549.jpg",
-  "score": 27.46,
-  "rank": 266,
+  "score": 27.87,
+  "rank": 243,
   "proposicoes": [],
   "discursos": [],
   "orgaos": [
@@ -50,6 +50,12 @@
       "sigla": "CMO",
       "cargo": "Titular",
       "desde": "2026-06-15T00:00"
+    },
+    {
+      "nome": "Comissão Representativa do Congresso Nacional prevista no § 4º do art. 58 da Constituição Federal (período de 23 de dezembro de 2026 a 31 de janeiro de 2027)",
+      "sigla": "REP-1226",
+      "cargo": "Suplente",
+      "desde": "2026-12-23T00:00"
     }
   ],
   "url_votacoes": "https://www.camara.leg.br/deputados/204549/votacoes-nominais-plenario/2026"

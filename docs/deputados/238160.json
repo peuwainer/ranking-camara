@@ -4,8 +4,8 @@
   "partido": "MDB",
   "uf": "CE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/238160.jpg",
-  "score": 18.29,
-  "rank": 486,
+  "score": 18.84,
+  "rank": 481,
   "proposicoes": [
     {
       "id": 2665760,
@@ -80,6 +80,12 @@
       "sigla": "BANEGRA",
       "cargo": "Titular",
       "desde": "2026-12-10T00:00"
+    },
+    {
+      "nome": "Comissão Representativa do Congresso Nacional prevista no § 4º do art. 58 da Constituição Federal (período de 23 de dezembro de 2026 a 31 de janeiro de 2027)",
+      "sigla": "REP-1226",
+      "cargo": "Suplente",
+      "desde": "2026-12-23T00:00"
     }
   ],
   "url_votacoes": "https://www.camara.leg.br/deputados/238160/votacoes-nominais-plenario/2026"

@@ -4,8 +4,8 @@
   "partido": "PDT",
   "uf": "CE",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/133439.jpg",
-  "score": 35.63,
-  "rank": 25,
+  "score": 35.97,
+  "rank": 22,
   "proposicoes": [
     {
       "id": 2661512,
@@ -389,6 +389,12 @@
       "sigla": "PLP10821",
       "cargo": "Suplente",
       "desde": "2026-06-09T00:00"
+    },
+    {
+      "nome": "Comissão Representativa do Congresso Nacional prevista no § 4º do art. 58 da Constituição Federal (período de 23 de dezembro de 2026 a 31 de janeiro de 2027)",
+      "sigla": "REP-1226",
+      "cargo": "Titular",
+      "desde": "2026-12-23T00:00"
     }
   ],
   "url_votacoes": "https://www.camara.leg.br/deputados/133439/votacoes-nominais-plenario/2026"

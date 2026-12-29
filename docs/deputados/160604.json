@@ -4,8 +4,8 @@
   "partido": "PT",
   "uf": "SC",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160604.jpg",
-  "score": 36.07,
-  "rank": 20,
+  "score": 36.41,
+  "rank": 17,
   "proposicoes": [
     {
       "id": 2660864,
@@ -516,6 +516,12 @@
       "sigla": "CREDN",
       "cargo": "Titular",
       "desde": "2026-12-21T00:00"
+    },
+    {
+      "nome": "Comissão Representativa do Congresso Nacional prevista no § 4º do art. 58 da Constituição Federal (período de 23 de dezembro de 2026 a 31 de janeiro de 2027)",
+      "sigla": "REP-1226",
+      "cargo": "Titular",
+      "desde": "2026-12-23T00:00"
     }
   ],
   "url_votacoes": "https://www.camara.leg.br/deputados/160604/votacoes-nominais-plenario/2026"
