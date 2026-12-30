@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T15:04:46.919540+00:00",
+  "atualizado_em": "2026-12-30T14:15:25.180223+00:00",
   "legislatura": 57,
   "deputados": [
     {
@@ -105,19 +105,6 @@
       "presenca_votacoes": 81.0,
       "discursos": 4,
       "orgaos": 22
-    },
-    {
-      "id": 178884,
-      "nome": "HILDO AUGUSTO DA ROCHA NETO",
-      "nome_urna": "Hildo Rocha",
-      "partido": "MDB",
-      "uf": "MA",
-      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178884.jpg",
-      "score": 40.55,
-      "proposicoes": 6,
-      "presenca_votacoes": 92.9,
-      "discursos": 30,
-      "orgaos": 8
     },
     {
       "id": 74848,
@@ -6657,6 +6644,19 @@
       "presenca_votacoes": 7.1,
       "discursos": 0,
       "orgaos": 5
+    },
+    {
+      "id": 73806,
+      "nome": "Roseana Sarney Murad",
+      "nome_urna": "Roseana Sarney",
+      "partido": "MDB",
+      "uf": "MA",
+      "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/73806.jpg",
+      "score": 0.58,
+      "proposicoes": 0,
+      "presenca_votacoes": 0.0,
+      "discursos": 0,
+      "orgaos": 1
     },
     {
       "id": 74383,
