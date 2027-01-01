@@ -4,18 +4,9 @@
   "partido": "PL",
   "uf": "BA",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220690.jpg",
-  "score": 36.36,
+  "score": 36.27,
   "rank": 16,
   "proposicoes": [
-    {
-      "id": 2660883,
-      "tipo": "SBT",
-      "numero": 2,
-      "ano": 0,
-      "ementa": "Institui o Protocolo Nacional de Atendimento e Abordagem Policial à Pessoa com Transtorno do Espectro Autista (TEA) e dá outras providências.",
-      "data": "2026-12-01T15:03",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660883"
-    },
     {
       "id": 2661430,
       "tipo": "EMP",
@@ -292,5 +283,5 @@
       "desde": "2026-11-24T00:00"
     }
   ],
-  "url_votacoes": "https://www.camara.leg.br/deputados/220690/votacoes-nominais-plenario/2026"
+  "url_votacoes": "https://www.camara.leg.br/deputados/220690/votacoes-nominais-plenario/2027"
 }

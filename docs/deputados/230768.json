@@ -4,18 +4,9 @@
   "partido": "PP",
   "uf": "AC",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/230768.jpg",
-  "score": 28.91,
-  "rank": 192,
+  "score": 28.82,
+  "rank": 197,
   "proposicoes": [
-    {
-      "id": 2661061,
-      "tipo": "EMC",
-      "numero": 3,
-      "ano": 2026,
-      "ementa": "Disciplina a relação de revenda e distribuição entre fornecedores e distribuidores",
-      "data": "2026-12-01T18:17",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661061"
-    },
     {
       "id": 2662404,
       "tipo": "SBT",
@@ -71,5 +62,5 @@
       "desde": "2026-05-18T00:00"
     }
   ],
-  "url_votacoes": "https://www.camara.leg.br/deputados/230768/votacoes-nominais-plenario/2026"
+  "url_votacoes": "https://www.camara.leg.br/deputados/230768/votacoes-nominais-plenario/2027"
 }

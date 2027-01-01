@@ -4,18 +4,9 @@
   "partido": "PT",
   "uf": "SC",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/160604.jpg",
-  "score": 36.41,
+  "score": 36.32,
   "rank": 15,
   "proposicoes": [
-    {
-      "id": 2660864,
-      "tipo": "SBT",
-      "numero": 1,
-      "ano": 0,
-      "ementa": "Dispõe sobre o incentivo à valorização econômica dos saberes e dos produtos dos povos e das comunidades tradicionais.",
-      "data": "2026-12-01T13:51",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660864"
-    },
     {
       "id": 2661656,
       "tipo": "EMP",
@@ -524,5 +515,5 @@
       "desde": "2026-12-23T00:00"
     }
   ],
-  "url_votacoes": "https://www.camara.leg.br/deputados/160604/votacoes-nominais-plenario/2026"
+  "url_votacoes": "https://www.camara.leg.br/deputados/160604/votacoes-nominais-plenario/2027"
 }

@@ -4,18 +4,9 @@
   "partido": "REPUBLICANOS",
   "uf": "TO",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220543.jpg",
-  "score": 34.27,
-  "rank": 32,
+  "score": 34.18,
+  "rank": 33,
   "proposicoes": [
-    {
-      "id": 2660919,
-      "tipo": "SBT",
-      "numero": 3,
-      "ano": 0,
-      "ementa": "Altera a Lei nº 10.741, de 1º de outubro de 2003, para assegurar, no sistema de transporte coletivo interestadual, a alocação da pessoa idosa em assento acessível e compatível com sua condição de mobilidade.",
-      "data": "2026-12-01T16:14",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660919"
-    },
     {
       "id": 2660987,
       "tipo": "SBT",
@@ -182,5 +173,5 @@
       "desde": "2026-02-09T00:00"
     }
   ],
-  "url_votacoes": "https://www.camara.leg.br/deputados/220543/votacoes-nominais-plenario/2026"
+  "url_votacoes": "https://www.camara.leg.br/deputados/220543/votacoes-nominais-plenario/2027"
 }

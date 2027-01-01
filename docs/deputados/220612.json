@@ -4,18 +4,9 @@
   "partido": "PP",
   "uf": "RJ",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/220612.jpg",
-  "score": 32.05,
-  "rank": 68,
+  "score": 31.96,
+  "rank": 70,
   "proposicoes": [
-    {
-      "id": 2660915,
-      "tipo": "SBT",
-      "numero": 1,
-      "ano": 0,
-      "ementa": "Institui, no âmbito do Programa Antes Que Aconteça, o Programa Nacional de Monitoramento de Agressores com Uso de Tecnologia por Inteligência Artificial (PNM-IA), com a finalidade de prevenir a violência doméstica, assegurar a efetividade das medidas protetivas de urgência, ampliar a proteção das vítimas por meio do uso de tecnologias digitais e de inteligência artificial, e subsidiar a atuação preventiva e repressiva dos órgãos de segurança pública, do Ministério Público e do Poder Judiciário.",
-      "data": "2026-12-01T16:00",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660915"
-    },
     {
       "id": 2662203,
       "tipo": "SBT",
@@ -126,5 +117,5 @@
       "desde": "2026-02-27T00:00"
     }
   ],
-  "url_votacoes": "https://www.camara.leg.br/deputados/220612/votacoes-nominais-plenario/2026"
+  "url_votacoes": "https://www.camara.leg.br/deputados/220612/votacoes-nominais-plenario/2027"
 }

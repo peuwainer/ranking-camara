@@ -4,18 +4,9 @@
   "partido": "REPUBLICANOS",
   "uf": "ES",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/178871.jpg",
-  "score": 29.82,
-  "rank": 138,
+  "score": 29.73,
+  "rank": 144,
   "proposicoes": [
-    {
-      "id": 2660848,
-      "tipo": "SBT",
-      "numero": 1,
-      "ano": 0,
-      "ementa": "Altera os arts. 1º, 5º e 7º da Lei nº 11.473, de 10 de maio de 2007, para incluir as Guardas ou Polícias Municipais entre as instituições com possibilidade de compor a Força Nacional de Segurança Pública.",
-      "data": "2026-12-01T11:59",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660848"
-    },
     {
       "id": 2661183,
       "tipo": "SBT",
@@ -554,5 +545,5 @@
       "desde": "2026-04-08T00:00"
     }
   ],
-  "url_votacoes": "https://www.camara.leg.br/deputados/178871/votacoes-nominais-plenario/2026"
+  "url_votacoes": "https://www.camara.leg.br/deputados/178871/votacoes-nominais-plenario/2027"
 }

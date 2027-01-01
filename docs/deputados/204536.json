@@ -4,27 +4,9 @@
   "partido": "MISSÃO",
   "uf": "SP",
   "foto_url": "https://www.camara.leg.br/internet/deputado/bandep/204536.jpg",
-  "score": 39.73,
+  "score": 39.55,
   "rank": 10,
   "proposicoes": [
-    {
-      "id": 2660858,
-      "tipo": "PL",
-      "numero": 6028,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para reduzir a penalidade pelo não pagamento de pedágio no sistema de livre passagem (Free Flow), afastar a atribuição de pontos à habilitação e estabelecer requisitos de sinalização e notificação dos usuários.",
-      "data": "2026-12-01T12:14",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660858"
-    },
-    {
-      "id": 2660930,
-      "tipo": "PL",
-      "numero": 6036,
-      "ano": 2026,
-      "ementa": "Revoga a Lei nº 3.373, de 12 de março de 1958, que dispõe sobre o Plano de Assistência ao Funcionário e sua Família.",
-      "data": "2026-12-01T16:23",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660930"
-    },
     {
       "id": 2661430,
       "tipo": "EMP",
@@ -498,5 +480,5 @@
       "desde": "2026-04-28T00:00"
     }
   ],
-  "url_votacoes": "https://www.camara.leg.br/deputados/204536/votacoes-nominais-plenario/2026"
+  "url_votacoes": "https://www.camara.leg.br/deputados/204536/votacoes-nominais-plenario/2027"
 }
